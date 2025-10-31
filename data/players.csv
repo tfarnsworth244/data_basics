@@ -1,0 +1,4819 @@
+country,year,age_group,region,player_count
+Brazil,1975,15-20,São Paulo,71
+Brazil,1975,15-20,Rio de Janeiro,23
+Brazil,1975,15-20,Minas Gerais,24
+Brazil,1975,15-20,Rio Grande do Sul,12
+Brazil,1975,15-20,Paraná,23
+Brazil,1975,15-20,Bahia,3
+Brazil,1975,15-20,Pernambuco,71
+Brazil,1975,15-20,Santa Catarina,16
+Brazil,1975,21-25,São Paulo,92
+Brazil,1975,21-25,Rio de Janeiro,43
+Brazil,1975,21-25,Minas Gerais,53
+Brazil,1975,21-25,Rio Grande do Sul,25
+Brazil,1975,21-25,Paraná,59
+Brazil,1975,21-25,Bahia,38
+Brazil,1975,21-25,Pernambuco,302
+Brazil,1975,21-25,Santa Catarina,189
+Brazil,1975,26-30,São Paulo,314
+Brazil,1975,26-30,Rio de Janeiro,150
+Brazil,1975,26-30,Minas Gerais,54
+Brazil,1975,26-30,Rio Grande do Sul,42
+Brazil,1975,26-30,Paraná,144
+Brazil,1975,26-30,Bahia,55
+Brazil,1975,26-30,Pernambuco,62
+Brazil,1975,26-30,Santa Catarina,54
+Brazil,1975,31-35,São Paulo,53
+Brazil,1975,31-35,Rio de Janeiro,78
+Brazil,1975,31-35,Minas Gerais,36
+Brazil,1975,31-35,Rio Grande do Sul,62
+Brazil,1975,31-35,Paraná,33
+Brazil,1975,31-35,Bahia,46
+Brazil,1975,31-35,Pernambuco,129
+Brazil,1975,31-35,Santa Catarina,81
+Brazil,1975,36-40,São Paulo,58
+Brazil,1975,36-40,Rio de Janeiro,21
+Brazil,1975,36-40,Minas Gerais,14
+Brazil,1975,36-40,Rio Grande do Sul,23
+Brazil,1975,36-40,Paraná,26
+Brazil,1975,36-40,Bahia,12
+Brazil,1975,36-40,Pernambuco,42
+Brazil,1975,36-40,Santa Catarina,30
+Brazil,1975,41-45,São Paulo,4
+Brazil,1975,41-45,Rio de Janeiro,13
+Brazil,1975,41-45,Minas Gerais,4
+Brazil,1975,41-45,Rio Grande do Sul,9
+Brazil,1975,41-45,Paraná,17
+Brazil,1975,41-45,Bahia,10
+Brazil,1975,41-45,Pernambuco,5
+Brazil,1975,41-45,Santa Catarina,8
+Brazil,1976,15-20,São Paulo,12
+Brazil,1976,15-20,Rio de Janeiro,28
+Brazil,1976,15-20,Minas Gerais,56
+Brazil,1976,15-20,Rio Grande do Sul,12
+Brazil,1976,15-20,Paraná,30
+Brazil,1976,15-20,Bahia,29
+Brazil,1976,15-20,Pernambuco,40
+Brazil,1976,15-20,Santa Catarina,16
+Brazil,1976,21-25,São Paulo,190
+Brazil,1976,21-25,Rio de Janeiro,13
+Brazil,1976,21-25,Minas Gerais,74
+Brazil,1976,21-25,Rio Grande do Sul,126
+Brazil,1976,21-25,Paraná,83
+Brazil,1976,21-25,Bahia,118
+Brazil,1976,21-25,Pernambuco,170
+Brazil,1976,21-25,Santa Catarina,23
+Brazil,1976,26-30,São Paulo,180
+Brazil,1976,26-30,Rio de Janeiro,161
+Brazil,1976,26-30,Minas Gerais,88
+Brazil,1976,26-30,Rio Grande do Sul,30
+Brazil,1976,26-30,Paraná,40
+Brazil,1976,26-30,Bahia,222
+Brazil,1976,26-30,Pernambuco,111
+Brazil,1976,26-30,Santa Catarina,195
+Brazil,1976,31-35,São Paulo,37
+Brazil,1976,31-35,Rio de Janeiro,99
+Brazil,1976,31-35,Minas Gerais,133
+Brazil,1976,31-35,Rio Grande do Sul,27
+Brazil,1976,31-35,Paraná,17
+Brazil,1976,31-35,Bahia,8
+Brazil,1976,31-35,Pernambuco,144
+Brazil,1976,31-35,Santa Catarina,67
+Brazil,1976,36-40,São Paulo,6
+Brazil,1976,36-40,Rio de Janeiro,57
+Brazil,1976,36-40,Minas Gerais,28
+Brazil,1976,36-40,Rio Grande do Sul,22
+Brazil,1976,36-40,Paraná,6
+Brazil,1976,36-40,Bahia,21
+Brazil,1976,36-40,Pernambuco,20
+Brazil,1976,36-40,Santa Catarina,84
+Brazil,1976,41-45,São Paulo,22
+Brazil,1976,41-45,Rio de Janeiro,6
+Brazil,1976,41-45,Minas Gerais,2
+Brazil,1976,41-45,Rio Grande do Sul,4
+Brazil,1976,41-45,Paraná,4
+Brazil,1976,41-45,Bahia,12
+Brazil,1976,41-45,Pernambuco,3
+Brazil,1976,41-45,Santa Catarina,15
+Brazil,1977,15-20,São Paulo,14
+Brazil,1977,15-20,Rio de Janeiro,52
+Brazil,1977,15-20,Minas Gerais,17
+Brazil,1977,15-20,Rio Grande do Sul,31
+Brazil,1977,15-20,Paraná,20
+Brazil,1977,15-20,Bahia,40
+Brazil,1977,15-20,Pernambuco,32
+Brazil,1977,15-20,Santa Catarina,40
+Brazil,1977,21-25,São Paulo,73
+Brazil,1977,21-25,Rio de Janeiro,147
+Brazil,1977,21-25,Minas Gerais,4
+Brazil,1977,21-25,Rio Grande do Sul,286
+Brazil,1977,21-25,Paraná,102
+Brazil,1977,21-25,Bahia,100
+Brazil,1977,21-25,Pernambuco,35
+Brazil,1977,21-25,Santa Catarina,69
+Brazil,1977,26-30,São Paulo,193
+Brazil,1977,26-30,Rio de Janeiro,69
+Brazil,1977,26-30,Minas Gerais,74
+Brazil,1977,26-30,Rio Grande do Sul,72
+Brazil,1977,26-30,Paraná,146
+Brazil,1977,26-30,Bahia,122
+Brazil,1977,26-30,Pernambuco,102
+Brazil,1977,26-30,Santa Catarina,113
+Brazil,1977,31-35,São Paulo,48
+Brazil,1977,31-35,Rio de Janeiro,141
+Brazil,1977,31-35,Minas Gerais,99
+Brazil,1977,31-35,Rio Grande do Sul,50
+Brazil,1977,31-35,Paraná,82
+Brazil,1977,31-35,Bahia,20
+Brazil,1977,31-35,Pernambuco,41
+Brazil,1977,31-35,Santa Catarina,132
+Brazil,1977,36-40,São Paulo,38
+Brazil,1977,36-40,Rio de Janeiro,5
+Brazil,1977,36-40,Minas Gerais,14
+Brazil,1977,36-40,Rio Grande do Sul,43
+Brazil,1977,36-40,Paraná,21
+Brazil,1977,36-40,Bahia,84
+Brazil,1977,36-40,Pernambuco,36
+Brazil,1977,36-40,Santa Catarina,6
+Brazil,1977,41-45,São Paulo,8
+Brazil,1977,41-45,Rio de Janeiro,9
+Brazil,1977,41-45,Minas Gerais,3
+Brazil,1977,41-45,Rio Grande do Sul,15
+Brazil,1977,41-45,Paraná,11
+Brazil,1977,41-45,Bahia,9
+Brazil,1977,41-45,Pernambuco,15
+Brazil,1977,41-45,Santa Catarina,1
+Brazil,1978,15-20,São Paulo,11
+Brazil,1978,15-20,Rio de Janeiro,30
+Brazil,1978,15-20,Minas Gerais,46
+Brazil,1978,15-20,Rio Grande do Sul,8
+Brazil,1978,15-20,Paraná,19
+Brazil,1978,15-20,Bahia,60
+Brazil,1978,15-20,Pernambuco,6
+Brazil,1978,15-20,Santa Catarina,42
+Brazil,1978,21-25,São Paulo,76
+Brazil,1978,21-25,Rio de Janeiro,41
+Brazil,1978,21-25,Minas Gerais,73
+Brazil,1978,21-25,Rio Grande do Sul,145
+Brazil,1978,21-25,Paraná,36
+Brazil,1978,21-25,Bahia,65
+Brazil,1978,21-25,Pernambuco,207
+Brazil,1978,21-25,Santa Catarina,110
+Brazil,1978,26-30,São Paulo,80
+Brazil,1978,26-30,Rio de Janeiro,20
+Brazil,1978,26-30,Minas Gerais,279
+Brazil,1978,26-30,Rio Grande do Sul,36
+Brazil,1978,26-30,Paraná,107
+Brazil,1978,26-30,Bahia,228
+Brazil,1978,26-30,Pernambuco,200
+Brazil,1978,26-30,Santa Catarina,88
+Brazil,1978,31-35,São Paulo,78
+Brazil,1978,31-35,Rio de Janeiro,68
+Brazil,1978,31-35,Minas Gerais,58
+Brazil,1978,31-35,Rio Grande do Sul,18
+Brazil,1978,31-35,Paraná,102
+Brazil,1978,31-35,Bahia,48
+Brazil,1978,31-35,Pernambuco,81
+Brazil,1978,31-35,Santa Catarina,95
+Brazil,1978,36-40,São Paulo,17
+Brazil,1978,36-40,Rio de Janeiro,10
+Brazil,1978,36-40,Minas Gerais,62
+Brazil,1978,36-40,Rio Grande do Sul,35
+Brazil,1978,36-40,Paraná,3
+Brazil,1978,36-40,Bahia,48
+Brazil,1978,36-40,Pernambuco,32
+Brazil,1978,36-40,Santa Catarina,43
+Brazil,1978,41-45,São Paulo,10
+Brazil,1978,41-45,Rio de Janeiro,6
+Brazil,1978,41-45,Minas Gerais,24
+Brazil,1978,41-45,Rio Grande do Sul,6
+Brazil,1978,41-45,Paraná,25
+Brazil,1978,41-45,Bahia,6
+Brazil,1978,41-45,Pernambuco,7
+Brazil,1978,41-45,Santa Catarina,3
+Brazil,1979,15-20,São Paulo,12
+Brazil,1979,15-20,Rio de Janeiro,3
+Brazil,1979,15-20,Minas Gerais,8
+Brazil,1979,15-20,Rio Grande do Sul,21
+Brazil,1979,15-20,Paraná,12
+Brazil,1979,15-20,Bahia,101
+Brazil,1979,15-20,Pernambuco,14
+Brazil,1979,15-20,Santa Catarina,55
+Brazil,1979,21-25,São Paulo,187
+Brazil,1979,21-25,Rio de Janeiro,38
+Brazil,1979,21-25,Minas Gerais,41
+Brazil,1979,21-25,Rio Grande do Sul,167
+Brazil,1979,21-25,Paraná,40
+Brazil,1979,21-25,Bahia,41
+Brazil,1979,21-25,Pernambuco,103
+Brazil,1979,21-25,Santa Catarina,180
+Brazil,1979,26-30,São Paulo,375
+Brazil,1979,26-30,Rio de Janeiro,177
+Brazil,1979,26-30,Minas Gerais,251
+Brazil,1979,26-30,Rio Grande do Sul,19
+Brazil,1979,26-30,Paraná,36
+Brazil,1979,26-30,Bahia,57
+Brazil,1979,26-30,Pernambuco,118
+Brazil,1979,26-30,Santa Catarina,55
+Brazil,1979,31-35,São Paulo,59
+Brazil,1979,31-35,Rio de Janeiro,116
+Brazil,1979,31-35,Minas Gerais,55
+Brazil,1979,31-35,Rio Grande do Sul,77
+Brazil,1979,31-35,Paraná,64
+Brazil,1979,31-35,Bahia,52
+Brazil,1979,31-35,Pernambuco,90
+Brazil,1979,31-35,Santa Catarina,57
+Brazil,1979,36-40,São Paulo,25
+Brazil,1979,36-40,Rio de Janeiro,16
+Brazil,1979,36-40,Minas Gerais,46
+Brazil,1979,36-40,Rio Grande do Sul,46
+Brazil,1979,36-40,Paraná,61
+Brazil,1979,36-40,Bahia,8
+Brazil,1979,36-40,Pernambuco,58
+Brazil,1979,36-40,Santa Catarina,9
+Brazil,1979,41-45,São Paulo,9
+Brazil,1979,41-45,Rio de Janeiro,21
+Brazil,1979,41-45,Minas Gerais,11
+Brazil,1979,41-45,Rio Grande do Sul,8
+Brazil,1979,41-45,Paraná,5
+Brazil,1979,41-45,Bahia,8
+Brazil,1979,41-45,Pernambuco,8
+Brazil,1979,41-45,Santa Catarina,4
+Brazil,1980,15-20,São Paulo,43
+Brazil,1980,15-20,Rio de Janeiro,21
+Brazil,1980,15-20,Minas Gerais,30
+Brazil,1980,15-20,Rio Grande do Sul,3
+Brazil,1980,15-20,Paraná,23
+Brazil,1980,15-20,Bahia,10
+Brazil,1980,15-20,Pernambuco,28
+Brazil,1980,15-20,Santa Catarina,71
+Brazil,1980,21-25,São Paulo,214
+Brazil,1980,21-25,Rio de Janeiro,142
+Brazil,1980,21-25,Minas Gerais,82
+Brazil,1980,21-25,Rio Grande do Sul,49
+Brazil,1980,21-25,Paraná,73
+Brazil,1980,21-25,Bahia,115
+Brazil,1980,21-25,Pernambuco,27
+Brazil,1980,21-25,Santa Catarina,231
+Brazil,1980,26-30,São Paulo,130
+Brazil,1980,26-30,Rio de Janeiro,88
+Brazil,1980,26-30,Minas Gerais,149
+Brazil,1980,26-30,Rio Grande do Sul,164
+Brazil,1980,26-30,Paraná,246
+Brazil,1980,26-30,Bahia,152
+Brazil,1980,26-30,Pernambuco,140
+Brazil,1980,26-30,Santa Catarina,55
+Brazil,1980,31-35,São Paulo,104
+Brazil,1980,31-35,Rio de Janeiro,52
+Brazil,1980,31-35,Minas Gerais,65
+Brazil,1980,31-35,Rio Grande do Sul,12
+Brazil,1980,31-35,Paraná,65
+Brazil,1980,31-35,Bahia,4
+Brazil,1980,31-35,Pernambuco,164
+Brazil,1980,31-35,Santa Catarina,129
+Brazil,1980,36-40,São Paulo,21
+Brazil,1980,36-40,Rio de Janeiro,19
+Brazil,1980,36-40,Minas Gerais,112
+Brazil,1980,36-40,Rio Grande do Sul,26
+Brazil,1980,36-40,Paraná,12
+Brazil,1980,36-40,Bahia,27
+Brazil,1980,36-40,Pernambuco,22
+Brazil,1980,36-40,Santa Catarina,14
+Brazil,1980,41-45,São Paulo,4
+Brazil,1980,41-45,Rio de Janeiro,11
+Brazil,1980,41-45,Minas Gerais,19
+Brazil,1980,41-45,Rio Grande do Sul,14
+Brazil,1980,41-45,Paraná,8
+Brazil,1980,41-45,Bahia,4
+Brazil,1980,41-45,Pernambuco,14
+Brazil,1980,41-45,Santa Catarina,12
+Brazil,1981,15-20,São Paulo,16
+Brazil,1981,15-20,Rio de Janeiro,29
+Brazil,1981,15-20,Minas Gerais,20
+Brazil,1981,15-20,Rio Grande do Sul,58
+Brazil,1981,15-20,Paraná,6
+Brazil,1981,15-20,Bahia,9
+Brazil,1981,15-20,Pernambuco,84
+Brazil,1981,15-20,Santa Catarina,14
+Brazil,1981,21-25,São Paulo,100
+Brazil,1981,21-25,Rio de Janeiro,107
+Brazil,1981,21-25,Minas Gerais,79
+Brazil,1981,21-25,Rio Grande do Sul,18
+Brazil,1981,21-25,Paraná,65
+Brazil,1981,21-25,Bahia,271
+Brazil,1981,21-25,Pernambuco,115
+Brazil,1981,21-25,Santa Catarina,200
+Brazil,1981,26-30,São Paulo,30
+Brazil,1981,26-30,Rio de Janeiro,98
+Brazil,1981,26-30,Minas Gerais,234
+Brazil,1981,26-30,Rio Grande do Sul,49
+Brazil,1981,26-30,Paraná,213
+Brazil,1981,26-30,Bahia,88
+Brazil,1981,26-30,Pernambuco,202
+Brazil,1981,26-30,Santa Catarina,125
+Brazil,1981,31-35,São Paulo,128
+Brazil,1981,31-35,Rio de Janeiro,55
+Brazil,1981,31-35,Minas Gerais,26
+Brazil,1981,31-35,Rio Grande do Sul,22
+Brazil,1981,31-35,Paraná,164
+Brazil,1981,31-35,Bahia,72
+Brazil,1981,31-35,Pernambuco,105
+Brazil,1981,31-35,Santa Catarina,79
+Brazil,1981,36-40,São Paulo,7
+Brazil,1981,36-40,Rio de Janeiro,41
+Brazil,1981,36-40,Minas Gerais,6
+Brazil,1981,36-40,Rio Grande do Sul,47
+Brazil,1981,36-40,Paraná,59
+Brazil,1981,36-40,Bahia,33
+Brazil,1981,36-40,Pernambuco,61
+Brazil,1981,36-40,Santa Catarina,19
+Brazil,1981,41-45,São Paulo,4
+Brazil,1981,41-45,Rio de Janeiro,11
+Brazil,1981,41-45,Minas Gerais,6
+Brazil,1981,41-45,Rio Grande do Sul,12
+Brazil,1981,41-45,Paraná,8
+Brazil,1981,41-45,Bahia,24
+Brazil,1981,41-45,Pernambuco,5
+Brazil,1981,41-45,Santa Catarina,14
+Brazil,1982,15-20,São Paulo,11
+Brazil,1982,15-20,Rio de Janeiro,36
+Brazil,1982,15-20,Minas Gerais,16
+Brazil,1982,15-20,Rio Grande do Sul,43
+Brazil,1982,15-20,Paraná,13
+Brazil,1982,15-20,Bahia,28
+Brazil,1982,15-20,Pernambuco,103
+Brazil,1982,15-20,Santa Catarina,20
+Brazil,1982,21-25,São Paulo,98
+Brazil,1982,21-25,Rio de Janeiro,147
+Brazil,1982,21-25,Minas Gerais,32
+Brazil,1982,21-25,Rio Grande do Sul,116
+Brazil,1982,21-25,Paraná,48
+Brazil,1982,21-25,Bahia,88
+Brazil,1982,21-25,Pernambuco,119
+Brazil,1982,21-25,Santa Catarina,265
+Brazil,1982,26-30,São Paulo,163
+Brazil,1982,26-30,Rio de Janeiro,240
+Brazil,1982,26-30,Minas Gerais,177
+Brazil,1982,26-30,Rio Grande do Sul,278
+Brazil,1982,26-30,Paraná,95
+Brazil,1982,26-30,Bahia,35
+Brazil,1982,26-30,Pernambuco,22
+Brazil,1982,26-30,Santa Catarina,25
+Brazil,1982,31-35,São Paulo,40
+Brazil,1982,31-35,Rio de Janeiro,148
+Brazil,1982,31-35,Minas Gerais,102
+Brazil,1982,31-35,Rio Grande do Sul,101
+Brazil,1982,31-35,Paraná,39
+Brazil,1982,31-35,Bahia,13
+Brazil,1982,31-35,Pernambuco,9
+Brazil,1982,31-35,Santa Catarina,128
+Brazil,1982,36-40,São Paulo,59
+Brazil,1982,36-40,Rio de Janeiro,32
+Brazil,1982,36-40,Minas Gerais,52
+Brazil,1982,36-40,Rio Grande do Sul,33
+Brazil,1982,36-40,Paraná,58
+Brazil,1982,36-40,Bahia,18
+Brazil,1982,36-40,Pernambuco,16
+Brazil,1982,36-40,Santa Catarina,5
+Brazil,1982,41-45,São Paulo,13
+Brazil,1982,41-45,Rio de Janeiro,4
+Brazil,1982,41-45,Minas Gerais,8
+Brazil,1982,41-45,Rio Grande do Sul,10
+Brazil,1982,41-45,Paraná,2
+Brazil,1982,41-45,Bahia,13
+Brazil,1982,41-45,Pernambuco,11
+Brazil,1982,41-45,Santa Catarina,25
+Brazil,1983,15-20,São Paulo,64
+Brazil,1983,15-20,Rio de Janeiro,37
+Brazil,1983,15-20,Minas Gerais,41
+Brazil,1983,15-20,Rio Grande do Sul,8
+Brazil,1983,15-20,Paraná,22
+Brazil,1983,15-20,Bahia,48
+Brazil,1983,15-20,Pernambuco,50
+Brazil,1983,15-20,Santa Catarina,17
+Brazil,1983,21-25,São Paulo,39
+Brazil,1983,21-25,Rio de Janeiro,309
+Brazil,1983,21-25,Minas Gerais,129
+Brazil,1983,21-25,Rio Grande do Sul,111
+Brazil,1983,21-25,Paraná,85
+Brazil,1983,21-25,Bahia,73
+Brazil,1983,21-25,Pernambuco,51
+Brazil,1983,21-25,Santa Catarina,22
+Brazil,1983,26-30,São Paulo,182
+Brazil,1983,26-30,Rio de Janeiro,69
+Brazil,1983,26-30,Minas Gerais,264
+Brazil,1983,26-30,Rio Grande do Sul,285
+Brazil,1983,26-30,Paraná,168
+Brazil,1983,26-30,Bahia,86
+Brazil,1983,26-30,Pernambuco,49
+Brazil,1983,26-30,Santa Catarina,73
+Brazil,1983,31-35,São Paulo,77
+Brazil,1983,31-35,Rio de Janeiro,13
+Brazil,1983,31-35,Minas Gerais,7
+Brazil,1983,31-35,Rio Grande do Sul,85
+Brazil,1983,31-35,Paraná,190
+Brazil,1983,31-35,Bahia,88
+Brazil,1983,31-35,Pernambuco,97
+Brazil,1983,31-35,Santa Catarina,68
+Brazil,1983,36-40,São Paulo,13
+Brazil,1983,36-40,Rio de Janeiro,32
+Brazil,1983,36-40,Minas Gerais,73
+Brazil,1983,36-40,Rio Grande do Sul,9
+Brazil,1983,36-40,Paraná,19
+Brazil,1983,36-40,Bahia,32
+Brazil,1983,36-40,Pernambuco,53
+Brazil,1983,36-40,Santa Catarina,16
+Brazil,1983,41-45,São Paulo,11
+Brazil,1983,41-45,Rio de Janeiro,15
+Brazil,1983,41-45,Minas Gerais,18
+Brazil,1983,41-45,Rio Grande do Sul,4
+Brazil,1983,41-45,Paraná,2
+Brazil,1983,41-45,Bahia,1
+Brazil,1983,41-45,Pernambuco,13
+Brazil,1983,41-45,Santa Catarina,12
+Brazil,1984,15-20,São Paulo,21
+Brazil,1984,15-20,Rio de Janeiro,41
+Brazil,1984,15-20,Minas Gerais,20
+Brazil,1984,15-20,Rio Grande do Sul,65
+Brazil,1984,15-20,Paraná,44
+Brazil,1984,15-20,Bahia,45
+Brazil,1984,15-20,Pernambuco,9
+Brazil,1984,15-20,Santa Catarina,22
+Brazil,1984,21-25,São Paulo,231
+Brazil,1984,21-25,Rio de Janeiro,155
+Brazil,1984,21-25,Minas Gerais,107
+Brazil,1984,21-25,Rio Grande do Sul,195
+Brazil,1984,21-25,Paraná,110
+Brazil,1984,21-25,Bahia,31
+Brazil,1984,21-25,Pernambuco,65
+Brazil,1984,21-25,Santa Catarina,94
+Brazil,1984,26-30,São Paulo,244
+Brazil,1984,26-30,Rio de Janeiro,176
+Brazil,1984,26-30,Minas Gerais,2
+Brazil,1984,26-30,Rio Grande do Sul,210
+Brazil,1984,26-30,Paraná,249
+Brazil,1984,26-30,Bahia,50
+Brazil,1984,26-30,Pernambuco,93
+Brazil,1984,26-30,Santa Catarina,160
+Brazil,1984,31-35,São Paulo,57
+Brazil,1984,31-35,Rio de Janeiro,76
+Brazil,1984,31-35,Minas Gerais,109
+Brazil,1984,31-35,Rio Grande do Sul,97
+Brazil,1984,31-35,Paraná,187
+Brazil,1984,31-35,Bahia,22
+Brazil,1984,31-35,Pernambuco,26
+Brazil,1984,31-35,Santa Catarina,81
+Brazil,1984,36-40,São Paulo,65
+Brazil,1984,36-40,Rio de Janeiro,61
+Brazil,1984,36-40,Minas Gerais,25
+Brazil,1984,36-40,Rio Grande do Sul,35
+Brazil,1984,36-40,Paraná,38
+Brazil,1984,36-40,Bahia,12
+Brazil,1984,36-40,Pernambuco,14
+Brazil,1984,36-40,Santa Catarina,34
+Brazil,1984,41-45,São Paulo,8
+Brazil,1984,41-45,Rio de Janeiro,3
+Brazil,1984,41-45,Minas Gerais,7
+Brazil,1984,41-45,Rio Grande do Sul,25
+Brazil,1984,41-45,Paraná,22
+Brazil,1984,41-45,Bahia,7
+Brazil,1984,41-45,Pernambuco,4
+Brazil,1984,41-45,Santa Catarina,17
+Brazil,1985,15-20,São Paulo,26
+Brazil,1985,15-20,Rio de Janeiro,54
+Brazil,1985,15-20,Minas Gerais,35
+Brazil,1985,15-20,Rio Grande do Sul,50
+Brazil,1985,15-20,Paraná,9
+Brazil,1985,15-20,Bahia,30
+Brazil,1985,15-20,Pernambuco,23
+Brazil,1985,15-20,Santa Catarina,30
+Brazil,1985,21-25,São Paulo,25
+Brazil,1985,21-25,Rio de Janeiro,39
+Brazil,1985,21-25,Minas Gerais,36
+Brazil,1985,21-25,Rio Grande do Sul,138
+Brazil,1985,21-25,Paraná,208
+Brazil,1985,21-25,Bahia,156
+Brazil,1985,21-25,Pernambuco,186
+Brazil,1985,21-25,Santa Catarina,48
+Brazil,1985,26-30,São Paulo,118
+Brazil,1985,26-30,Rio de Janeiro,42
+Brazil,1985,26-30,Minas Gerais,58
+Brazil,1985,26-30,Rio Grande do Sul,98
+Brazil,1985,26-30,Paraná,249
+Brazil,1985,26-30,Bahia,300
+Brazil,1985,26-30,Pernambuco,45
+Brazil,1985,26-30,Santa Catarina,124
+Brazil,1985,31-35,São Paulo,35
+Brazil,1985,31-35,Rio de Janeiro,10
+Brazil,1985,31-35,Minas Gerais,75
+Brazil,1985,31-35,Rio Grande do Sul,72
+Brazil,1985,31-35,Paraná,165
+Brazil,1985,31-35,Bahia,55
+Brazil,1985,31-35,Pernambuco,79
+Brazil,1985,31-35,Santa Catarina,111
+Brazil,1985,36-40,São Paulo,60
+Brazil,1985,36-40,Rio de Janeiro,55
+Brazil,1985,36-40,Minas Gerais,41
+Brazil,1985,36-40,Rio Grande do Sul,33
+Brazil,1985,36-40,Paraná,30
+Brazil,1985,36-40,Bahia,30
+Brazil,1985,36-40,Pernambuco,33
+Brazil,1985,36-40,Santa Catarina,7
+Brazil,1985,41-45,São Paulo,9
+Brazil,1985,41-45,Rio de Janeiro,37
+Brazil,1985,41-45,Minas Gerais,13
+Brazil,1985,41-45,Rio Grande do Sul,10
+Brazil,1985,41-45,Paraná,7
+Brazil,1985,41-45,Bahia,2
+Brazil,1985,41-45,Pernambuco,6
+Brazil,1985,41-45,Santa Catarina,3
+Brazil,1986,15-20,São Paulo,50
+Brazil,1986,15-20,Rio de Janeiro,77
+Brazil,1986,15-20,Minas Gerais,37
+Brazil,1986,15-20,Rio Grande do Sul,78
+Brazil,1986,15-20,Paraná,7
+Brazil,1986,15-20,Bahia,10
+Brazil,1986,15-20,Pernambuco,14
+Brazil,1986,15-20,Santa Catarina,5
+Brazil,1986,21-25,São Paulo,135
+Brazil,1986,21-25,Rio de Janeiro,11
+Brazil,1986,21-25,Minas Gerais,121
+Brazil,1986,21-25,Rio Grande do Sul,32
+Brazil,1986,21-25,Paraná,237
+Brazil,1986,21-25,Bahia,142
+Brazil,1986,21-25,Pernambuco,181
+Brazil,1986,21-25,Santa Catarina,105
+Brazil,1986,26-30,São Paulo,213
+Brazil,1986,26-30,Rio de Janeiro,297
+Brazil,1986,26-30,Minas Gerais,80
+Brazil,1986,26-30,Rio Grande do Sul,3
+Brazil,1986,26-30,Paraná,244
+Brazil,1986,26-30,Bahia,66
+Brazil,1986,26-30,Pernambuco,124
+Brazil,1986,26-30,Santa Catarina,160
+Brazil,1986,31-35,São Paulo,93
+Brazil,1986,31-35,Rio de Janeiro,51
+Brazil,1986,31-35,Minas Gerais,26
+Brazil,1986,31-35,Rio Grande do Sul,203
+Brazil,1986,31-35,Paraná,169
+Brazil,1986,31-35,Bahia,68
+Brazil,1986,31-35,Pernambuco,42
+Brazil,1986,31-35,Santa Catarina,12
+Brazil,1986,36-40,São Paulo,20
+Brazil,1986,36-40,Rio de Janeiro,60
+Brazil,1986,36-40,Minas Gerais,28
+Brazil,1986,36-40,Rio Grande do Sul,17
+Brazil,1986,36-40,Paraná,45
+Brazil,1986,36-40,Bahia,41
+Brazil,1986,36-40,Pernambuco,32
+Brazil,1986,36-40,Santa Catarina,14
+Brazil,1986,41-45,São Paulo,8
+Brazil,1986,41-45,Rio de Janeiro,7
+Brazil,1986,41-45,Minas Gerais,7
+Brazil,1986,41-45,Rio Grande do Sul,11
+Brazil,1986,41-45,Paraná,24
+Brazil,1986,41-45,Bahia,7
+Brazil,1986,41-45,Santa Catarina,16
+Brazil,1987,15-20,São Paulo,38
+Brazil,1987,15-20,Rio de Janeiro,33
+Brazil,1987,15-20,Minas Gerais,29
+Brazil,1987,15-20,Rio Grande do Sul,19
+Brazil,1987,15-20,Paraná,11
+Brazil,1987,15-20,Bahia,47
+Brazil,1987,15-20,Pernambuco,33
+Brazil,1987,15-20,Santa Catarina,41
+Brazil,1987,21-25,São Paulo,76
+Brazil,1987,21-25,Rio de Janeiro,70
+Brazil,1987,21-25,Minas Gerais,57
+Brazil,1987,21-25,Rio Grande do Sul,150
+Brazil,1987,21-25,Paraná,164
+Brazil,1987,21-25,Bahia,106
+Brazil,1987,21-25,Pernambuco,54
+Brazil,1987,21-25,Santa Catarina,197
+Brazil,1987,26-30,São Paulo,323
+Brazil,1987,26-30,Rio de Janeiro,93
+Brazil,1987,26-30,Minas Gerais,182
+Brazil,1987,26-30,Rio Grande do Sul,99
+Brazil,1987,26-30,Paraná,164
+Brazil,1987,26-30,Bahia,93
+Brazil,1987,26-30,Pernambuco,112
+Brazil,1987,26-30,Santa Catarina,42
+Brazil,1987,31-35,São Paulo,98
+Brazil,1987,31-35,Rio de Janeiro,72
+Brazil,1987,31-35,Minas Gerais,19
+Brazil,1987,31-35,Rio Grande do Sul,170
+Brazil,1987,31-35,Paraná,86
+Brazil,1987,31-35,Bahia,114
+Brazil,1987,31-35,Pernambuco,48
+Brazil,1987,31-35,Santa Catarina,100
+Brazil,1987,36-40,São Paulo,8
+Brazil,1987,36-40,Rio de Janeiro,78
+Brazil,1987,36-40,Minas Gerais,51
+Brazil,1987,36-40,Rio Grande do Sul,11
+Brazil,1987,36-40,Paraná,38
+Brazil,1987,36-40,Bahia,63
+Brazil,1987,36-40,Pernambuco,24
+Brazil,1987,36-40,Santa Catarina,22
+Brazil,1987,41-45,São Paulo,5
+Brazil,1987,41-45,Rio de Janeiro,28
+Brazil,1987,41-45,Minas Gerais,2
+Brazil,1987,41-45,Rio Grande do Sul,8
+Brazil,1987,41-45,Paraná,20
+Brazil,1987,41-45,Bahia,3
+Brazil,1987,41-45,Pernambuco,10
+Brazil,1987,41-45,Santa Catarina,17
+Brazil,1988,15-20,São Paulo,95
+Brazil,1988,15-20,Rio de Janeiro,10
+Brazil,1988,15-20,Minas Gerais,31
+Brazil,1988,15-20,Rio Grande do Sul,64
+Brazil,1988,15-20,Paraná,26
+Brazil,1988,15-20,Bahia,17
+Brazil,1988,15-20,Pernambuco,48
+Brazil,1988,15-20,Santa Catarina,13
+Brazil,1988,21-25,São Paulo,191
+Brazil,1988,21-25,Rio de Janeiro,79
+Brazil,1988,21-25,Minas Gerais,71
+Brazil,1988,21-25,Rio Grande do Sul,274
+Brazil,1988,21-25,Paraná,74
+Brazil,1988,21-25,Bahia,192
+Brazil,1988,21-25,Pernambuco,67
+Brazil,1988,21-25,Santa Catarina,43
+Brazil,1988,26-30,São Paulo,117
+Brazil,1988,26-30,Rio de Janeiro,66
+Brazil,1988,26-30,Minas Gerais,135
+Brazil,1988,26-30,Rio Grande do Sul,230
+Brazil,1988,26-30,Paraná,185
+Brazil,1988,26-30,Bahia,187
+Brazil,1988,26-30,Pernambuco,26
+Brazil,1988,26-30,Santa Catarina,154
+Brazil,1988,31-35,São Paulo,80
+Brazil,1988,31-35,Rio de Janeiro,80
+Brazil,1988,31-35,Minas Gerais,164
+Brazil,1988,31-35,Rio Grande do Sul,105
+Brazil,1988,31-35,Paraná,45
+Brazil,1988,31-35,Bahia,31
+Brazil,1988,31-35,Pernambuco,46
+Brazil,1988,31-35,Santa Catarina,82
+Brazil,1988,36-40,São Paulo,26
+Brazil,1988,36-40,Rio de Janeiro,71
+Brazil,1988,36-40,Minas Gerais,24
+Brazil,1988,36-40,Rio Grande do Sul,49
+Brazil,1988,36-40,Paraná,22
+Brazil,1988,36-40,Bahia,5
+Brazil,1988,36-40,Pernambuco,30
+Brazil,1988,36-40,Santa Catarina,78
+Brazil,1988,41-45,São Paulo,4
+Brazil,1988,41-45,Rio de Janeiro,18
+Brazil,1988,41-45,Minas Gerais,28
+Brazil,1988,41-45,Rio Grande do Sul,8
+Brazil,1988,41-45,Paraná,8
+Brazil,1988,41-45,Bahia,9
+Brazil,1988,41-45,Pernambuco,20
+Brazil,1988,41-45,Santa Catarina,4
+Brazil,1989,15-20,São Paulo,24
+Brazil,1989,15-20,Rio de Janeiro,32
+Brazil,1989,15-20,Minas Gerais,98
+Brazil,1989,15-20,Rio Grande do Sul,53
+Brazil,1989,15-20,Paraná,15
+Brazil,1989,15-20,Bahia,74
+Brazil,1989,15-20,Pernambuco,7
+Brazil,1989,15-20,Santa Catarina,8
+Brazil,1989,21-25,São Paulo,178
+Brazil,1989,21-25,Rio de Janeiro,89
+Brazil,1989,21-25,Minas Gerais,106
+Brazil,1989,21-25,Rio Grande do Sul,304
+Brazil,1989,21-25,Paraná,54
+Brazil,1989,21-25,Bahia,29
+Brazil,1989,21-25,Pernambuco,72
+Brazil,1989,21-25,Santa Catarina,56
+Brazil,1989,26-30,São Paulo,190
+Brazil,1989,26-30,Rio de Janeiro,42
+Brazil,1989,26-30,Minas Gerais,116
+Brazil,1989,26-30,Rio Grande do Sul,137
+Brazil,1989,26-30,Paraná,286
+Brazil,1989,26-30,Bahia,84
+Brazil,1989,26-30,Pernambuco,180
+Brazil,1989,26-30,Santa Catarina,118
+Brazil,1989,31-35,São Paulo,84
+Brazil,1989,31-35,Rio de Janeiro,54
+Brazil,1989,31-35,Minas Gerais,104
+Brazil,1989,31-35,Rio Grande do Sul,59
+Brazil,1989,31-35,Paraná,24
+Brazil,1989,31-35,Bahia,133
+Brazil,1989,31-35,Pernambuco,158
+Brazil,1989,31-35,Santa Catarina,73
+Brazil,1989,36-40,São Paulo,33
+Brazil,1989,36-40,Rio de Janeiro,16
+Brazil,1989,36-40,Minas Gerais,38
+Brazil,1989,36-40,Rio Grande do Sul,13
+Brazil,1989,36-40,Paraná,23
+Brazil,1989,36-40,Bahia,43
+Brazil,1989,36-40,Pernambuco,26
+Brazil,1989,36-40,Santa Catarina,66
+Brazil,1989,41-45,São Paulo,2
+Brazil,1989,41-45,Rio de Janeiro,27
+Brazil,1989,41-45,Minas Gerais,17
+Brazil,1989,41-45,Rio Grande do Sul,4
+Brazil,1989,41-45,Paraná,15
+Brazil,1989,41-45,Bahia,12
+Brazil,1989,41-45,Pernambuco,1
+Brazil,1989,41-45,Santa Catarina,15
+Brazil,1990,15-20,São Paulo,16
+Brazil,1990,15-20,Rio de Janeiro,58
+Brazil,1990,15-20,Minas Gerais,74
+Brazil,1990,15-20,Rio Grande do Sul,17
+Brazil,1990,15-20,Paraná,15
+Brazil,1990,15-20,Bahia,60
+Brazil,1990,15-20,Pernambuco,58
+Brazil,1990,15-20,Santa Catarina,6
+Brazil,1990,21-25,São Paulo,47
+Brazil,1990,21-25,Rio de Janeiro,175
+Brazil,1990,21-25,Minas Gerais,185
+Brazil,1990,21-25,Rio Grande do Sul,31
+Brazil,1990,21-25,Paraná,72
+Brazil,1990,21-25,Bahia,207
+Brazil,1990,21-25,Pernambuco,217
+Brazil,1990,21-25,Santa Catarina,15
+Brazil,1990,26-30,São Paulo,80
+Brazil,1990,26-30,Rio de Janeiro,533
+Brazil,1990,26-30,Minas Gerais,110
+Brazil,1990,26-30,Rio Grande do Sul,162
+Brazil,1990,26-30,Paraná,109
+Brazil,1990,26-30,Bahia,59
+Brazil,1990,26-30,Pernambuco,120
+Brazil,1990,26-30,Santa Catarina,24
+Brazil,1990,31-35,São Paulo,55
+Brazil,1990,31-35,Rio de Janeiro,122
+Brazil,1990,31-35,Minas Gerais,56
+Brazil,1990,31-35,Rio Grande do Sul,68
+Brazil,1990,31-35,Paraná,103
+Brazil,1990,31-35,Bahia,24
+Brazil,1990,31-35,Pernambuco,83
+Brazil,1990,31-35,Santa Catarina,117
+Brazil,1990,36-40,São Paulo,49
+Brazil,1990,36-40,Rio de Janeiro,10
+Brazil,1990,36-40,Minas Gerais,15
+Brazil,1990,36-40,Rio Grande do Sul,66
+Brazil,1990,36-40,Paraná,5
+Brazil,1990,36-40,Bahia,28
+Brazil,1990,36-40,Pernambuco,42
+Brazil,1990,36-40,Santa Catarina,63
+Brazil,1990,41-45,São Paulo,7
+Brazil,1990,41-45,Rio de Janeiro,9
+Brazil,1990,41-45,Minas Gerais,13
+Brazil,1990,41-45,Rio Grande do Sul,15
+Brazil,1990,41-45,Paraná,13
+Brazil,1990,41-45,Bahia,7
+Brazil,1990,41-45,Pernambuco,16
+Brazil,1990,41-45,Santa Catarina,8
+Brazil,1991,15-20,São Paulo,39
+Brazil,1991,15-20,Rio de Janeiro,53
+Brazil,1991,15-20,Minas Gerais,9
+Brazil,1991,15-20,Rio Grande do Sul,19
+Brazil,1991,15-20,Paraná,48
+Brazil,1991,15-20,Bahia,2
+Brazil,1991,15-20,Pernambuco,90
+Brazil,1991,15-20,Santa Catarina,30
+Brazil,1991,21-25,São Paulo,124
+Brazil,1991,21-25,Rio de Janeiro,129
+Brazil,1991,21-25,Minas Gerais,223
+Brazil,1991,21-25,Rio Grande do Sul,143
+Brazil,1991,21-25,Paraná,105
+Brazil,1991,21-25,Bahia,74
+Brazil,1991,21-25,Pernambuco,196
+Brazil,1991,21-25,Santa Catarina,85
+Brazil,1991,26-30,São Paulo,201
+Brazil,1991,26-30,Rio de Janeiro,70
+Brazil,1991,26-30,Minas Gerais,200
+Brazil,1991,26-30,Rio Grande do Sul,160
+Brazil,1991,26-30,Paraná,183
+Brazil,1991,26-30,Bahia,180
+Brazil,1991,26-30,Pernambuco,244
+Brazil,1991,26-30,Santa Catarina,56
+Brazil,1991,31-35,São Paulo,97
+Brazil,1991,31-35,Rio de Janeiro,46
+Brazil,1991,31-35,Minas Gerais,74
+Brazil,1991,31-35,Rio Grande do Sul,11
+Brazil,1991,31-35,Paraná,97
+Brazil,1991,31-35,Bahia,132
+Brazil,1991,31-35,Pernambuco,158
+Brazil,1991,31-35,Santa Catarina,16
+Brazil,1991,36-40,São Paulo,19
+Brazil,1991,36-40,Rio de Janeiro,32
+Brazil,1991,36-40,Minas Gerais,61
+Brazil,1991,36-40,Rio Grande do Sul,8
+Brazil,1991,36-40,Paraná,33
+Brazil,1991,36-40,Bahia,6
+Brazil,1991,36-40,Pernambuco,83
+Brazil,1991,36-40,Santa Catarina,37
+Brazil,1991,41-45,São Paulo,21
+Brazil,1991,41-45,Rio de Janeiro,12
+Brazil,1991,41-45,Minas Gerais,7
+Brazil,1991,41-45,Rio Grande do Sul,15
+Brazil,1991,41-45,Paraná,15
+Brazil,1991,41-45,Bahia,14
+Brazil,1991,41-45,Pernambuco,7
+Brazil,1991,41-45,Santa Catarina,5
+Brazil,1992,15-20,São Paulo,24
+Brazil,1992,15-20,Rio de Janeiro,19
+Brazil,1992,15-20,Minas Gerais,33
+Brazil,1992,15-20,Rio Grande do Sul,15
+Brazil,1992,15-20,Paraná,72
+Brazil,1992,15-20,Bahia,56
+Brazil,1992,15-20,Pernambuco,22
+Brazil,1992,15-20,Santa Catarina,29
+Brazil,1992,21-25,São Paulo,139
+Brazil,1992,21-25,Rio de Janeiro,88
+Brazil,1992,21-25,Minas Gerais,44
+Brazil,1992,21-25,Rio Grande do Sul,184
+Brazil,1992,21-25,Paraná,137
+Brazil,1992,21-25,Bahia,140
+Brazil,1992,21-25,Pernambuco,165
+Brazil,1992,21-25,Santa Catarina,77
+Brazil,1992,26-30,São Paulo,170
+Brazil,1992,26-30,Rio de Janeiro,102
+Brazil,1992,26-30,Minas Gerais,162
+Brazil,1992,26-30,Rio Grande do Sul,148
+Brazil,1992,26-30,Paraná,37
+Brazil,1992,26-30,Bahia,37
+Brazil,1992,26-30,Pernambuco,336
+Brazil,1992,26-30,Santa Catarina,113
+Brazil,1992,31-35,São Paulo,153
+Brazil,1992,31-35,Rio de Janeiro,70
+Brazil,1992,31-35,Minas Gerais,16
+Brazil,1992,31-35,Rio Grande do Sul,133
+Brazil,1992,31-35,Paraná,35
+Brazil,1992,31-35,Bahia,161
+Brazil,1992,31-35,Pernambuco,34
+Brazil,1992,31-35,Santa Catarina,118
+Brazil,1992,36-40,São Paulo,10
+Brazil,1992,36-40,Rio de Janeiro,68
+Brazil,1992,36-40,Minas Gerais,13
+Brazil,1992,36-40,Rio Grande do Sul,22
+Brazil,1992,36-40,Paraná,52
+Brazil,1992,36-40,Bahia,2
+Brazil,1992,36-40,Pernambuco,59
+Brazil,1992,36-40,Santa Catarina,63
+Brazil,1992,41-45,São Paulo,2
+Brazil,1992,41-45,Rio de Janeiro,18
+Brazil,1992,41-45,Minas Gerais,11
+Brazil,1992,41-45,Rio Grande do Sul,8
+Brazil,1992,41-45,Paraná,13
+Brazil,1992,41-45,Bahia,12
+Brazil,1992,41-45,Pernambuco,9
+Brazil,1992,41-45,Santa Catarina,23
+Brazil,1993,15-20,São Paulo,49
+Brazil,1993,15-20,Rio de Janeiro,6
+Brazil,1993,15-20,Minas Gerais,40
+Brazil,1993,15-20,Rio Grande do Sul,40
+Brazil,1993,15-20,Paraná,18
+Brazil,1993,15-20,Bahia,21
+Brazil,1993,15-20,Pernambuco,73
+Brazil,1993,15-20,Santa Catarina,22
+Brazil,1993,21-25,São Paulo,106
+Brazil,1993,21-25,Rio de Janeiro,124
+Brazil,1993,21-25,Minas Gerais,32
+Brazil,1993,21-25,Rio Grande do Sul,62
+Brazil,1993,21-25,Paraná,247
+Brazil,1993,21-25,Bahia,157
+Brazil,1993,21-25,Pernambuco,150
+Brazil,1993,21-25,Santa Catarina,227
+Brazil,1993,26-30,São Paulo,238
+Brazil,1993,26-30,Rio de Janeiro,124
+Brazil,1993,26-30,Minas Gerais,192
+Brazil,1993,26-30,Rio Grande do Sul,235
+Brazil,1993,26-30,Paraná,55
+Brazil,1993,26-30,Bahia,133
+Brazil,1993,26-30,Pernambuco,151
+Brazil,1993,26-30,Santa Catarina,29
+Brazil,1993,31-35,São Paulo,71
+Brazil,1993,31-35,Rio de Janeiro,204
+Brazil,1993,31-35,Minas Gerais,20
+Brazil,1993,31-35,Rio Grande do Sul,66
+Brazil,1993,31-35,Paraná,57
+Brazil,1993,31-35,Bahia,125
+Brazil,1993,31-35,Pernambuco,16
+Brazil,1993,31-35,Santa Catarina,115
+Brazil,1993,36-40,São Paulo,29
+Brazil,1993,36-40,Rio de Janeiro,26
+Brazil,1993,36-40,Minas Gerais,26
+Brazil,1993,36-40,Rio Grande do Sul,39
+Brazil,1993,36-40,Paraná,24
+Brazil,1993,36-40,Bahia,8
+Brazil,1993,36-40,Pernambuco,65
+Brazil,1993,36-40,Santa Catarina,57
+Brazil,1993,41-45,São Paulo,8
+Brazil,1993,41-45,Rio de Janeiro,10
+Brazil,1993,41-45,Minas Gerais,3
+Brazil,1993,41-45,Rio Grande do Sul,16
+Brazil,1993,41-45,Paraná,7
+Brazil,1993,41-45,Bahia,12
+Brazil,1993,41-45,Pernambuco,38
+Brazil,1993,41-45,Santa Catarina,8
+Brazil,1994,15-20,São Paulo,14
+Brazil,1994,15-20,Rio de Janeiro,10
+Brazil,1994,15-20,Minas Gerais,56
+Brazil,1994,15-20,Rio Grande do Sul,79
+Brazil,1994,15-20,Paraná,70
+Brazil,1994,15-20,Bahia,10
+Brazil,1994,15-20,Pernambuco,28
+Brazil,1994,15-20,Santa Catarina,31
+Brazil,1994,21-25,São Paulo,77
+Brazil,1994,21-25,Rio de Janeiro,176
+Brazil,1994,21-25,Minas Gerais,373
+Brazil,1994,21-25,Rio Grande do Sul,22
+Brazil,1994,21-25,Paraná,49
+Brazil,1994,21-25,Bahia,30
+Brazil,1994,21-25,Pernambuco,93
+Brazil,1994,21-25,Santa Catarina,205
+Brazil,1994,26-30,São Paulo,184
+Brazil,1994,26-30,Rio de Janeiro,38
+Brazil,1994,26-30,Minas Gerais,101
+Brazil,1994,26-30,Rio Grande do Sul,188
+Brazil,1994,26-30,Paraná,137
+Brazil,1994,26-30,Bahia,225
+Brazil,1994,26-30,Pernambuco,91
+Brazil,1994,26-30,Santa Catarina,264
+Brazil,1994,31-35,São Paulo,20
+Brazil,1994,31-35,Rio de Janeiro,164
+Brazil,1994,31-35,Minas Gerais,167
+Brazil,1994,31-35,Rio Grande do Sul,86
+Brazil,1994,31-35,Paraná,72
+Brazil,1994,31-35,Bahia,132
+Brazil,1994,31-35,Pernambuco,48
+Brazil,1994,31-35,Santa Catarina,48
+Brazil,1994,36-40,São Paulo,85
+Brazil,1994,36-40,Rio de Janeiro,66
+Brazil,1994,36-40,Minas Gerais,14
+Brazil,1994,36-40,Rio Grande do Sul,12
+Brazil,1994,36-40,Paraná,25
+Brazil,1994,36-40,Bahia,13
+Brazil,1994,36-40,Pernambuco,97
+Brazil,1994,36-40,Santa Catarina,6
+Brazil,1994,41-45,São Paulo,6
+Brazil,1994,41-45,Rio de Janeiro,18
+Brazil,1994,41-45,Minas Gerais,20
+Brazil,1994,41-45,Rio Grande do Sul,2
+Brazil,1994,41-45,Paraná,9
+Brazil,1994,41-45,Bahia,15
+Brazil,1994,41-45,Pernambuco,19
+Brazil,1994,41-45,Santa Catarina,10
+Brazil,1995,15-20,São Paulo,61
+Brazil,1995,15-20,Rio de Janeiro,32
+Brazil,1995,15-20,Minas Gerais,24
+Brazil,1995,15-20,Rio Grande do Sul,56
+Brazil,1995,15-20,Paraná,11
+Brazil,1995,15-20,Bahia,71
+Brazil,1995,15-20,Pernambuco,66
+Brazil,1995,15-20,Santa Catarina,1
+Brazil,1995,21-25,São Paulo,133
+Brazil,1995,21-25,Rio de Janeiro,111
+Brazil,1995,21-25,Minas Gerais,133
+Brazil,1995,21-25,Rio Grande do Sul,31
+Brazil,1995,21-25,Paraná,105
+Brazil,1995,21-25,Bahia,203
+Brazil,1995,21-25,Pernambuco,146
+Brazil,1995,21-25,Santa Catarina,232
+Brazil,1995,26-30,São Paulo,269
+Brazil,1995,26-30,Rio de Janeiro,80
+Brazil,1995,26-30,Minas Gerais,157
+Brazil,1995,26-30,Rio Grande do Sul,71
+Brazil,1995,26-30,Paraná,79
+Brazil,1995,26-30,Bahia,113
+Brazil,1995,26-30,Pernambuco,340
+Brazil,1995,26-30,Santa Catarina,208
+Brazil,1995,31-35,São Paulo,54
+Brazil,1995,31-35,Rio de Janeiro,21
+Brazil,1995,31-35,Minas Gerais,201
+Brazil,1995,31-35,Rio Grande do Sul,60
+Brazil,1995,31-35,Paraná,16
+Brazil,1995,31-35,Bahia,83
+Brazil,1995,31-35,Pernambuco,59
+Brazil,1995,31-35,Santa Catarina,201
+Brazil,1995,36-40,São Paulo,87
+Brazil,1995,36-40,Rio de Janeiro,26
+Brazil,1995,36-40,Minas Gerais,21
+Brazil,1995,36-40,Rio Grande do Sul,9
+Brazil,1995,36-40,Paraná,35
+Brazil,1995,36-40,Bahia,91
+Brazil,1995,36-40,Pernambuco,20
+Brazil,1995,36-40,Santa Catarina,12
+Brazil,1995,41-45,São Paulo,4
+Brazil,1995,41-45,Rio de Janeiro,9
+Brazil,1995,41-45,Minas Gerais,8
+Brazil,1995,41-45,Rio Grande do Sul,11
+Brazil,1995,41-45,Paraná,24
+Brazil,1995,41-45,Bahia,13
+Brazil,1995,41-45,Pernambuco,17
+Brazil,1995,41-45,Santa Catarina,6
+Brazil,1996,15-20,São Paulo,59
+Brazil,1996,15-20,Rio de Janeiro,73
+Brazil,1996,15-20,Minas Gerais,66
+Brazil,1996,15-20,Rio Grande do Sul,52
+Brazil,1996,15-20,Paraná,7
+Brazil,1996,15-20,Bahia,27
+Brazil,1996,15-20,Pernambuco,40
+Brazil,1996,15-20,Santa Catarina,15
+Brazil,1996,21-25,São Paulo,314
+Brazil,1996,21-25,Rio de Janeiro,160
+Brazil,1996,21-25,Minas Gerais,100
+Brazil,1996,21-25,Rio Grande do Sul,159
+Brazil,1996,21-25,Paraná,42
+Brazil,1996,21-25,Bahia,103
+Brazil,1996,21-25,Pernambuco,92
+Brazil,1996,21-25,Santa Catarina,95
+Brazil,1996,26-30,São Paulo,239
+Brazil,1996,26-30,Rio de Janeiro,135
+Brazil,1996,26-30,Minas Gerais,125
+Brazil,1996,26-30,Rio Grande do Sul,236
+Brazil,1996,26-30,Paraná,56
+Brazil,1996,26-30,Bahia,175
+Brazil,1996,26-30,Pernambuco,202
+Brazil,1996,26-30,Santa Catarina,73
+Brazil,1996,31-35,São Paulo,31
+Brazil,1996,31-35,Rio de Janeiro,110
+Brazil,1996,31-35,Minas Gerais,180
+Brazil,1996,31-35,Rio Grande do Sul,98
+Brazil,1996,31-35,Paraná,96
+Brazil,1996,31-35,Bahia,96
+Brazil,1996,31-35,Pernambuco,21
+Brazil,1996,31-35,Santa Catarina,35
+Brazil,1996,36-40,São Paulo,35
+Brazil,1996,36-40,Rio de Janeiro,5
+Brazil,1996,36-40,Minas Gerais,42
+Brazil,1996,36-40,Rio Grande do Sul,73
+Brazil,1996,36-40,Paraná,54
+Brazil,1996,36-40,Bahia,62
+Brazil,1996,36-40,Pernambuco,13
+Brazil,1996,36-40,Santa Catarina,51
+Brazil,1996,41-45,São Paulo,15
+Brazil,1996,41-45,Rio de Janeiro,9
+Brazil,1996,41-45,Minas Gerais,12
+Brazil,1996,41-45,Rio Grande do Sul,13
+Brazil,1996,41-45,Paraná,7
+Brazil,1996,41-45,Bahia,8
+Brazil,1996,41-45,Pernambuco,34
+Brazil,1996,41-45,Santa Catarina,10
+Brazil,1997,15-20,São Paulo,40
+Brazil,1997,15-20,Rio de Janeiro,55
+Brazil,1997,15-20,Minas Gerais,56
+Brazil,1997,15-20,Rio Grande do Sul,20
+Brazil,1997,15-20,Paraná,18
+Brazil,1997,15-20,Bahia,4
+Brazil,1997,15-20,Pernambuco,73
+Brazil,1997,15-20,Santa Catarina,28
+Brazil,1997,21-25,São Paulo,247
+Brazil,1997,21-25,Rio de Janeiro,132
+Brazil,1997,21-25,Minas Gerais,103
+Brazil,1997,21-25,Rio Grande do Sul,58
+Brazil,1997,21-25,Paraná,162
+Brazil,1997,21-25,Bahia,96
+Brazil,1997,21-25,Pernambuco,168
+Brazil,1997,21-25,Santa Catarina,191
+Brazil,1997,26-30,São Paulo,51
+Brazil,1997,26-30,Rio de Janeiro,184
+Brazil,1997,26-30,Minas Gerais,136
+Brazil,1997,26-30,Rio Grande do Sul,381
+Brazil,1997,26-30,Paraná,99
+Brazil,1997,26-30,Bahia,171
+Brazil,1997,26-30,Pernambuco,135
+Brazil,1997,26-30,Santa Catarina,27
+Brazil,1997,31-35,São Paulo,14
+Brazil,1997,31-35,Rio de Janeiro,33
+Brazil,1997,31-35,Minas Gerais,108
+Brazil,1997,31-35,Rio Grande do Sul,196
+Brazil,1997,31-35,Paraná,176
+Brazil,1997,31-35,Bahia,71
+Brazil,1997,31-35,Pernambuco,54
+Brazil,1997,31-35,Santa Catarina,21
+Brazil,1997,36-40,São Paulo,45
+Brazil,1997,36-40,Rio de Janeiro,59
+Brazil,1997,36-40,Minas Gerais,21
+Brazil,1997,36-40,Rio Grande do Sul,38
+Brazil,1997,36-40,Paraná,49
+Brazil,1997,36-40,Bahia,41
+Brazil,1997,36-40,Pernambuco,22
+Brazil,1997,36-40,Santa Catarina,15
+Brazil,1997,41-45,São Paulo,20
+Brazil,1997,41-45,Rio de Janeiro,15
+Brazil,1997,41-45,Minas Gerais,15
+Brazil,1997,41-45,Rio Grande do Sul,24
+Brazil,1997,41-45,Paraná,6
+Brazil,1997,41-45,Bahia,5
+Brazil,1997,41-45,Pernambuco,10
+Brazil,1997,41-45,Santa Catarina,11
+Brazil,1998,15-20,São Paulo,53
+Brazil,1998,15-20,Rio de Janeiro,73
+Brazil,1998,15-20,Minas Gerais,53
+Brazil,1998,15-20,Rio Grande do Sul,44
+Brazil,1998,15-20,Paraná,29
+Brazil,1998,15-20,Bahia,19
+Brazil,1998,15-20,Pernambuco,28
+Brazil,1998,15-20,Santa Catarina,44
+Brazil,1998,21-25,São Paulo,61
+Brazil,1998,21-25,Rio de Janeiro,166
+Brazil,1998,21-25,Minas Gerais,36
+Brazil,1998,21-25,Rio Grande do Sul,160
+Brazil,1998,21-25,Paraná,168
+Brazil,1998,21-25,Bahia,145
+Brazil,1998,21-25,Pernambuco,271
+Brazil,1998,21-25,Santa Catarina,111
+Brazil,1998,26-30,São Paulo,309
+Brazil,1998,26-30,Rio de Janeiro,65
+Brazil,1998,26-30,Minas Gerais,178
+Brazil,1998,26-30,Rio Grande do Sul,158
+Brazil,1998,26-30,Paraná,143
+Brazil,1998,26-30,Bahia,211
+Brazil,1998,26-30,Pernambuco,153
+Brazil,1998,26-30,Santa Catarina,113
+Brazil,1998,31-35,São Paulo,29
+Brazil,1998,31-35,Rio de Janeiro,34
+Brazil,1998,31-35,Minas Gerais,46
+Brazil,1998,31-35,Rio Grande do Sul,93
+Brazil,1998,31-35,Paraná,172
+Brazil,1998,31-35,Bahia,41
+Brazil,1998,31-35,Pernambuco,248
+Brazil,1998,31-35,Santa Catarina,52
+Brazil,1998,36-40,São Paulo,54
+Brazil,1998,36-40,Rio de Janeiro,7
+Brazil,1998,36-40,Minas Gerais,63
+Brazil,1998,36-40,Rio Grande do Sul,12
+Brazil,1998,36-40,Paraná,49
+Brazil,1998,36-40,Bahia,61
+Brazil,1998,36-40,Pernambuco,44
+Brazil,1998,36-40,Santa Catarina,12
+Brazil,1998,41-45,São Paulo,22
+Brazil,1998,41-45,Rio de Janeiro,11
+Brazil,1998,41-45,Minas Gerais,1
+Brazil,1998,41-45,Rio Grande do Sul,14
+Brazil,1998,41-45,Paraná,7
+Brazil,1998,41-45,Bahia,11
+Brazil,1998,41-45,Pernambuco,11
+Brazil,1998,41-45,Santa Catarina,15
+Brazil,1999,15-20,São Paulo,53
+Brazil,1999,15-20,Rio de Janeiro,31
+Brazil,1999,15-20,Minas Gerais,22
+Brazil,1999,15-20,Rio Grande do Sul,77
+Brazil,1999,15-20,Paraná,20
+Brazil,1999,15-20,Bahia,11
+Brazil,1999,15-20,Pernambuco,56
+Brazil,1999,15-20,Santa Catarina,83
+Brazil,1999,21-25,São Paulo,132
+Brazil,1999,21-25,Rio de Janeiro,296
+Brazil,1999,21-25,Minas Gerais,170
+Brazil,1999,21-25,Rio Grande do Sul,94
+Brazil,1999,21-25,Paraná,85
+Brazil,1999,21-25,Bahia,41
+Brazil,1999,21-25,Pernambuco,229
+Brazil,1999,21-25,Santa Catarina,110
+Brazil,1999,26-30,São Paulo,261
+Brazil,1999,26-30,Rio de Janeiro,181
+Brazil,1999,26-30,Minas Gerais,115
+Brazil,1999,26-30,Rio Grande do Sul,70
+Brazil,1999,26-30,Paraná,182
+Brazil,1999,26-30,Bahia,107
+Brazil,1999,26-30,Pernambuco,260
+Brazil,1999,26-30,Santa Catarina,254
+Brazil,1999,31-35,São Paulo,98
+Brazil,1999,31-35,Rio de Janeiro,127
+Brazil,1999,31-35,Minas Gerais,149
+Brazil,1999,31-35,Rio Grande do Sul,27
+Brazil,1999,31-35,Paraná,118
+Brazil,1999,31-35,Bahia,78
+Brazil,1999,31-35,Pernambuco,44
+Brazil,1999,31-35,Santa Catarina,64
+Brazil,1999,36-40,São Paulo,6
+Brazil,1999,36-40,Rio de Janeiro,53
+Brazil,1999,36-40,Minas Gerais,6
+Brazil,1999,36-40,Rio Grande do Sul,77
+Brazil,1999,36-40,Paraná,17
+Brazil,1999,36-40,Bahia,32
+Brazil,1999,36-40,Pernambuco,46
+Brazil,1999,36-40,Santa Catarina,63
+Brazil,1999,41-45,São Paulo,22
+Brazil,1999,41-45,Rio de Janeiro,7
+Brazil,1999,41-45,Minas Gerais,17
+Brazil,1999,41-45,Rio Grande do Sul,26
+Brazil,1999,41-45,Paraná,9
+Brazil,1999,41-45,Bahia,12
+Brazil,1999,41-45,Pernambuco,12
+Brazil,1999,41-45,Santa Catarina,7
+Brazil,2000,15-20,São Paulo,9
+Brazil,2000,15-20,Rio de Janeiro,46
+Brazil,2000,15-20,Minas Gerais,9
+Brazil,2000,15-20,Rio Grande do Sul,37
+Brazil,2000,15-20,Paraná,22
+Brazil,2000,15-20,Bahia,28
+Brazil,2000,15-20,Pernambuco,137
+Brazil,2000,15-20,Santa Catarina,19
+Brazil,2000,21-25,São Paulo,131
+Brazil,2000,21-25,Rio de Janeiro,81
+Brazil,2000,21-25,Minas Gerais,180
+Brazil,2000,21-25,Rio Grande do Sul,88
+Brazil,2000,21-25,Paraná,138
+Brazil,2000,21-25,Bahia,231
+Brazil,2000,21-25,Pernambuco,239
+Brazil,2000,21-25,Santa Catarina,75
+Brazil,2000,26-30,São Paulo,19
+Brazil,2000,26-30,Rio de Janeiro,103
+Brazil,2000,26-30,Minas Gerais,47
+Brazil,2000,26-30,Rio Grande do Sul,9
+Brazil,2000,26-30,Paraná,309
+Brazil,2000,26-30,Bahia,233
+Brazil,2000,26-30,Pernambuco,326
+Brazil,2000,26-30,Santa Catarina,159
+Brazil,2000,31-35,São Paulo,107
+Brazil,2000,31-35,Rio de Janeiro,28
+Brazil,2000,31-35,Minas Gerais,258
+Brazil,2000,31-35,Rio Grande do Sul,106
+Brazil,2000,31-35,Paraná,19
+Brazil,2000,31-35,Bahia,49
+Brazil,2000,31-35,Pernambuco,92
+Brazil,2000,31-35,Santa Catarina,87
+Brazil,2000,36-40,São Paulo,22
+Brazil,2000,36-40,Rio de Janeiro,145
+Brazil,2000,36-40,Minas Gerais,2
+Brazil,2000,36-40,Rio Grande do Sul,54
+Brazil,2000,36-40,Paraná,8
+Brazil,2000,36-40,Bahia,37
+Brazil,2000,36-40,Pernambuco,41
+Brazil,2000,36-40,Santa Catarina,21
+Brazil,2000,41-45,São Paulo,6
+Brazil,2000,41-45,Rio de Janeiro,19
+Brazil,2000,41-45,Minas Gerais,9
+Brazil,2000,41-45,Rio Grande do Sul,14
+Brazil,2000,41-45,Paraná,10
+Brazil,2000,41-45,Bahia,24
+Brazil,2000,41-45,Pernambuco,22
+Brazil,2000,41-45,Santa Catarina,13
+Brazil,2001,15-20,São Paulo,48
+Brazil,2001,15-20,Rio de Janeiro,51
+Brazil,2001,15-20,Minas Gerais,34
+Brazil,2001,15-20,Rio Grande do Sul,13
+Brazil,2001,15-20,Paraná,69
+Brazil,2001,15-20,Bahia,38
+Brazil,2001,15-20,Pernambuco,22
+Brazil,2001,15-20,Santa Catarina,20
+Brazil,2001,21-25,São Paulo,35
+Brazil,2001,21-25,Rio de Janeiro,81
+Brazil,2001,21-25,Minas Gerais,37
+Brazil,2001,21-25,Rio Grande do Sul,146
+Brazil,2001,21-25,Paraná,65
+Brazil,2001,21-25,Bahia,84
+Brazil,2001,21-25,Pernambuco,477
+Brazil,2001,21-25,Santa Catarina,176
+Brazil,2001,26-30,São Paulo,34
+Brazil,2001,26-30,Rio de Janeiro,125
+Brazil,2001,26-30,Minas Gerais,192
+Brazil,2001,26-30,Rio Grande do Sul,72
+Brazil,2001,26-30,Paraná,362
+Brazil,2001,26-30,Bahia,106
+Brazil,2001,26-30,Pernambuco,203
+Brazil,2001,26-30,Santa Catarina,110
+Brazil,2001,31-35,São Paulo,69
+Brazil,2001,31-35,Rio de Janeiro,129
+Brazil,2001,31-35,Minas Gerais,86
+Brazil,2001,31-35,Rio Grande do Sul,190
+Brazil,2001,31-35,Paraná,68
+Brazil,2001,31-35,Bahia,76
+Brazil,2001,31-35,Pernambuco,73
+Brazil,2001,31-35,Santa Catarina,94
+Brazil,2001,36-40,São Paulo,49
+Brazil,2001,36-40,Rio de Janeiro,57
+Brazil,2001,36-40,Minas Gerais,76
+Brazil,2001,36-40,Rio Grande do Sul,79
+Brazil,2001,36-40,Paraná,14
+Brazil,2001,36-40,Bahia,11
+Brazil,2001,36-40,Pernambuco,19
+Brazil,2001,36-40,Santa Catarina,12
+Brazil,2001,41-45,São Paulo,17
+Brazil,2001,41-45,Rio de Janeiro,9
+Brazil,2001,41-45,Minas Gerais,13
+Brazil,2001,41-45,Rio Grande do Sul,3
+Brazil,2001,41-45,Paraná,11
+Brazil,2001,41-45,Bahia,24
+Brazil,2001,41-45,Pernambuco,18
+Brazil,2001,41-45,Santa Catarina,4
+Brazil,2002,15-20,São Paulo,87
+Brazil,2002,15-20,Rio de Janeiro,23
+Brazil,2002,15-20,Minas Gerais,43
+Brazil,2002,15-20,Rio Grande do Sul,18
+Brazil,2002,15-20,Paraná,19
+Brazil,2002,15-20,Bahia,34
+Brazil,2002,15-20,Pernambuco,85
+Brazil,2002,15-20,Santa Catarina,49
+Brazil,2002,21-25,São Paulo,21
+Brazil,2002,21-25,Rio de Janeiro,204
+Brazil,2002,21-25,Minas Gerais,117
+Brazil,2002,21-25,Rio Grande do Sul,161
+Brazil,2002,21-25,Paraná,126
+Brazil,2002,21-25,Bahia,182
+Brazil,2002,21-25,Pernambuco,134
+Brazil,2002,21-25,Santa Catarina,98
+Brazil,2002,26-30,São Paulo,123
+Brazil,2002,26-30,Rio de Janeiro,128
+Brazil,2002,26-30,Minas Gerais,64
+Brazil,2002,26-30,Rio Grande do Sul,157
+Brazil,2002,26-30,Paraná,418
+Brazil,2002,26-30,Bahia,175
+Brazil,2002,26-30,Pernambuco,109
+Brazil,2002,26-30,Santa Catarina,160
+Brazil,2002,31-35,São Paulo,43
+Brazil,2002,31-35,Rio de Janeiro,202
+Brazil,2002,31-35,Minas Gerais,87
+Brazil,2002,31-35,Rio Grande do Sul,13
+Brazil,2002,31-35,Paraná,57
+Brazil,2002,31-35,Bahia,148
+Brazil,2002,31-35,Pernambuco,37
+Brazil,2002,31-35,Santa Catarina,125
+Brazil,2002,36-40,São Paulo,58
+Brazil,2002,36-40,Rio de Janeiro,24
+Brazil,2002,36-40,Minas Gerais,36
+Brazil,2002,36-40,Rio Grande do Sul,36
+Brazil,2002,36-40,Paraná,34
+Brazil,2002,36-40,Bahia,22
+Brazil,2002,36-40,Pernambuco,33
+Brazil,2002,36-40,Santa Catarina,87
+Brazil,2002,41-45,São Paulo,18
+Brazil,2002,41-45,Rio de Janeiro,5
+Brazil,2002,41-45,Minas Gerais,10
+Brazil,2002,41-45,Rio Grande do Sul,15
+Brazil,2002,41-45,Paraná,20
+Brazil,2002,41-45,Bahia,15
+Brazil,2002,41-45,Pernambuco,22
+Brazil,2002,41-45,Santa Catarina,1
+Brazil,2003,15-20,São Paulo,13
+Brazil,2003,15-20,Rio de Janeiro,155
+Brazil,2003,15-20,Minas Gerais,23
+Brazil,2003,15-20,Rio Grande do Sul,9
+Brazil,2003,15-20,Paraná,54
+Brazil,2003,15-20,Bahia,34
+Brazil,2003,15-20,Pernambuco,20
+Brazil,2003,15-20,Santa Catarina,49
+Brazil,2003,21-25,São Paulo,232
+Brazil,2003,21-25,Rio de Janeiro,76
+Brazil,2003,21-25,Minas Gerais,89
+Brazil,2003,21-25,Rio Grande do Sul,124
+Brazil,2003,21-25,Paraná,88
+Brazil,2003,21-25,Bahia,217
+Brazil,2003,21-25,Pernambuco,131
+Brazil,2003,21-25,Santa Catarina,113
+Brazil,2003,26-30,São Paulo,110
+Brazil,2003,26-30,Rio de Janeiro,292
+Brazil,2003,26-30,Minas Gerais,212
+Brazil,2003,26-30,Rio Grande do Sul,89
+Brazil,2003,26-30,Paraná,215
+Brazil,2003,26-30,Bahia,21
+Brazil,2003,26-30,Pernambuco,356
+Brazil,2003,26-30,Santa Catarina,73
+Brazil,2003,31-35,São Paulo,73
+Brazil,2003,31-35,Rio de Janeiro,123
+Brazil,2003,31-35,Minas Gerais,236
+Brazil,2003,31-35,Rio Grande do Sul,169
+Brazil,2003,31-35,Paraná,24
+Brazil,2003,31-35,Bahia,123
+Brazil,2003,31-35,Pernambuco,27
+Brazil,2003,31-35,Santa Catarina,64
+Brazil,2003,36-40,São Paulo,29
+Brazil,2003,36-40,Rio de Janeiro,50
+Brazil,2003,36-40,Minas Gerais,21
+Brazil,2003,36-40,Rio Grande do Sul,78
+Brazil,2003,36-40,Paraná,44
+Brazil,2003,36-40,Bahia,39
+Brazil,2003,36-40,Pernambuco,36
+Brazil,2003,36-40,Santa Catarina,55
+Brazil,2003,41-45,São Paulo,13
+Brazil,2003,41-45,Rio de Janeiro,9
+Brazil,2003,41-45,Minas Gerais,12
+Brazil,2003,41-45,Rio Grande do Sul,12
+Brazil,2003,41-45,Paraná,13
+Brazil,2003,41-45,Bahia,18
+Brazil,2003,41-45,Pernambuco,18
+Brazil,2003,41-45,Santa Catarina,10
+Brazil,2004,15-20,São Paulo,87
+Brazil,2004,15-20,Rio de Janeiro,31
+Brazil,2004,15-20,Minas Gerais,60
+Brazil,2004,15-20,Rio Grande do Sul,24
+Brazil,2004,15-20,Paraná,23
+Brazil,2004,15-20,Bahia,62
+Brazil,2004,15-20,Pernambuco,19
+Brazil,2004,15-20,Santa Catarina,4
+Brazil,2004,21-25,São Paulo,83
+Brazil,2004,21-25,Rio de Janeiro,359
+Brazil,2004,21-25,Minas Gerais,187
+Brazil,2004,21-25,Rio Grande do Sul,101
+Brazil,2004,21-25,Paraná,82
+Brazil,2004,21-25,Bahia,107
+Brazil,2004,21-25,Pernambuco,167
+Brazil,2004,21-25,Santa Catarina,64
+Brazil,2004,26-30,São Paulo,177
+Brazil,2004,26-30,Rio de Janeiro,89
+Brazil,2004,26-30,Minas Gerais,177
+Brazil,2004,26-30,Rio Grande do Sul,196
+Brazil,2004,26-30,Paraná,40
+Brazil,2004,26-30,Bahia,84
+Brazil,2004,26-30,Pernambuco,254
+Brazil,2004,26-30,Santa Catarina,289
+Brazil,2004,31-35,São Paulo,98
+Brazil,2004,31-35,Rio de Janeiro,167
+Brazil,2004,31-35,Minas Gerais,211
+Brazil,2004,31-35,Rio Grande do Sul,31
+Brazil,2004,31-35,Paraná,87
+Brazil,2004,31-35,Bahia,7
+Brazil,2004,31-35,Pernambuco,60
+Brazil,2004,31-35,Santa Catarina,71
+Brazil,2004,36-40,São Paulo,49
+Brazil,2004,36-40,Rio de Janeiro,16
+Brazil,2004,36-40,Minas Gerais,21
+Brazil,2004,36-40,Rio Grande do Sul,57
+Brazil,2004,36-40,Paraná,87
+Brazil,2004,36-40,Bahia,57
+Brazil,2004,36-40,Pernambuco,57
+Brazil,2004,36-40,Santa Catarina,15
+Brazil,2004,41-45,São Paulo,28
+Brazil,2004,41-45,Rio de Janeiro,18
+Brazil,2004,41-45,Minas Gerais,14
+Brazil,2004,41-45,Rio Grande do Sul,4
+Brazil,2004,41-45,Paraná,5
+Brazil,2004,41-45,Bahia,26
+Brazil,2004,41-45,Pernambuco,8
+Brazil,2004,41-45,Santa Catarina,1
+Brazil,2005,15-20,São Paulo,32
+Brazil,2005,15-20,Rio de Janeiro,24
+Brazil,2005,15-20,Minas Gerais,19
+Brazil,2005,15-20,Rio Grande do Sul,14
+Brazil,2005,15-20,Paraná,86
+Brazil,2005,15-20,Bahia,103
+Brazil,2005,15-20,Pernambuco,35
+Brazil,2005,15-20,Santa Catarina,15
+Brazil,2005,21-25,São Paulo,193
+Brazil,2005,21-25,Rio de Janeiro,74
+Brazil,2005,21-25,Minas Gerais,215
+Brazil,2005,21-25,Rio Grande do Sul,174
+Brazil,2005,21-25,Paraná,183
+Brazil,2005,21-25,Bahia,156
+Brazil,2005,21-25,Pernambuco,64
+Brazil,2005,21-25,Santa Catarina,75
+Brazil,2005,26-30,São Paulo,442
+Brazil,2005,26-30,Rio de Janeiro,62
+Brazil,2005,26-30,Minas Gerais,104
+Brazil,2005,26-30,Rio Grande do Sul,249
+Brazil,2005,26-30,Paraná,147
+Brazil,2005,26-30,Bahia,247
+Brazil,2005,26-30,Pernambuco,59
+Brazil,2005,26-30,Santa Catarina,104
+Brazil,2005,31-35,São Paulo,83
+Brazil,2005,31-35,Rio de Janeiro,117
+Brazil,2005,31-35,Minas Gerais,6
+Brazil,2005,31-35,Rio Grande do Sul,145
+Brazil,2005,31-35,Paraná,60
+Brazil,2005,31-35,Bahia,66
+Brazil,2005,31-35,Pernambuco,201
+Brazil,2005,31-35,Santa Catarina,185
+Brazil,2005,36-40,São Paulo,33
+Brazil,2005,36-40,Rio de Janeiro,58
+Brazil,2005,36-40,Minas Gerais,56
+Brazil,2005,36-40,Rio Grande do Sul,11
+Brazil,2005,36-40,Paraná,32
+Brazil,2005,36-40,Bahia,52
+Brazil,2005,36-40,Pernambuco,45
+Brazil,2005,36-40,Santa Catarina,43
+Brazil,2005,41-45,São Paulo,22
+Brazil,2005,41-45,Rio de Janeiro,32
+Brazil,2005,41-45,Minas Gerais,3
+Brazil,2005,41-45,Rio Grande do Sul,8
+Brazil,2005,41-45,Paraná,3
+Brazil,2005,41-45,Bahia,10
+Brazil,2005,41-45,Pernambuco,3
+Brazil,2005,41-45,Santa Catarina,18
+Brazil,2006,15-20,São Paulo,40
+Brazil,2006,15-20,Rio de Janeiro,13
+Brazil,2006,15-20,Minas Gerais,10
+Brazil,2006,15-20,Rio Grande do Sul,37
+Brazil,2006,15-20,Paraná,68
+Brazil,2006,15-20,Bahia,18
+Brazil,2006,15-20,Pernambuco,109
+Brazil,2006,15-20,Santa Catarina,50
+Brazil,2006,21-25,São Paulo,48
+Brazil,2006,21-25,Rio de Janeiro,281
+Brazil,2006,21-25,Minas Gerais,97
+Brazil,2006,21-25,Rio Grande do Sul,344
+Brazil,2006,21-25,Paraná,79
+Brazil,2006,21-25,Bahia,93
+Brazil,2006,21-25,Pernambuco,74
+Brazil,2006,21-25,Santa Catarina,107
+Brazil,2006,26-30,São Paulo,13
+Brazil,2006,26-30,Rio de Janeiro,72
+Brazil,2006,26-30,Minas Gerais,110
+Brazil,2006,26-30,Rio Grande do Sul,254
+Brazil,2006,26-30,Paraná,454
+Brazil,2006,26-30,Bahia,66
+Brazil,2006,26-30,Pernambuco,149
+Brazil,2006,26-30,Santa Catarina,189
+Brazil,2006,31-35,São Paulo,134
+Brazil,2006,31-35,Rio de Janeiro,163
+Brazil,2006,31-35,Minas Gerais,41
+Brazil,2006,31-35,Rio Grande do Sul,21
+Brazil,2006,31-35,Paraná,196
+Brazil,2006,31-35,Bahia,115
+Brazil,2006,31-35,Pernambuco,110
+Brazil,2006,31-35,Santa Catarina,32
+Brazil,2006,36-40,São Paulo,27
+Brazil,2006,36-40,Rio de Janeiro,57
+Brazil,2006,36-40,Minas Gerais,27
+Brazil,2006,36-40,Rio Grande do Sul,11
+Brazil,2006,36-40,Paraná,73
+Brazil,2006,36-40,Bahia,41
+Brazil,2006,36-40,Pernambuco,69
+Brazil,2006,36-40,Santa Catarina,45
+Brazil,2006,41-45,São Paulo,29
+Brazil,2006,41-45,Rio de Janeiro,17
+Brazil,2006,41-45,Minas Gerais,12
+Brazil,2006,41-45,Rio Grande do Sul,15
+Brazil,2006,41-45,Paraná,13
+Brazil,2006,41-45,Bahia,18
+Brazil,2006,41-45,Pernambuco,6
+Brazil,2006,41-45,Santa Catarina,13
+Brazil,2007,15-20,São Paulo,33
+Brazil,2007,15-20,Rio de Janeiro,59
+Brazil,2007,15-20,Minas Gerais,61
+Brazil,2007,15-20,Rio Grande do Sul,30
+Brazil,2007,15-20,Paraná,80
+Brazil,2007,15-20,Bahia,7
+Brazil,2007,15-20,Pernambuco,37
+Brazil,2007,15-20,Santa Catarina,66
+Brazil,2007,21-25,São Paulo,189
+Brazil,2007,21-25,Rio de Janeiro,116
+Brazil,2007,21-25,Minas Gerais,63
+Brazil,2007,21-25,Rio Grande do Sul,85
+Brazil,2007,21-25,Paraná,39
+Brazil,2007,21-25,Bahia,454
+Brazil,2007,21-25,Pernambuco,128
+Brazil,2007,21-25,Santa Catarina,43
+Brazil,2007,26-30,São Paulo,239
+Brazil,2007,26-30,Rio de Janeiro,136
+Brazil,2007,26-30,Minas Gerais,437
+Brazil,2007,26-30,Rio Grande do Sul,182
+Brazil,2007,26-30,Paraná,79
+Brazil,2007,26-30,Bahia,211
+Brazil,2007,26-30,Pernambuco,22
+Brazil,2007,26-30,Santa Catarina,130
+Brazil,2007,31-35,São Paulo,132
+Brazil,2007,31-35,Rio de Janeiro,6
+Brazil,2007,31-35,Minas Gerais,146
+Brazil,2007,31-35,Rio Grande do Sul,168
+Brazil,2007,31-35,Paraná,50
+Brazil,2007,31-35,Bahia,63
+Brazil,2007,31-35,Pernambuco,182
+Brazil,2007,31-35,Santa Catarina,108
+Brazil,2007,36-40,São Paulo,57
+Brazil,2007,36-40,Rio de Janeiro,75
+Brazil,2007,36-40,Minas Gerais,16
+Brazil,2007,36-40,Rio Grande do Sul,53
+Brazil,2007,36-40,Paraná,27
+Brazil,2007,36-40,Bahia,6
+Brazil,2007,36-40,Pernambuco,22
+Brazil,2007,36-40,Santa Catarina,76
+Brazil,2007,41-45,São Paulo,17
+Brazil,2007,41-45,Rio de Janeiro,17
+Brazil,2007,41-45,Minas Gerais,6
+Brazil,2007,41-45,Rio Grande do Sul,17
+Brazil,2007,41-45,Paraná,18
+Brazil,2007,41-45,Pernambuco,5
+Brazil,2007,41-45,Santa Catarina,36
+Brazil,2008,15-20,São Paulo,75
+Brazil,2008,15-20,Rio de Janeiro,10
+Brazil,2008,15-20,Minas Gerais,65
+Brazil,2008,15-20,Rio Grande do Sul,5
+Brazil,2008,15-20,Paraná,139
+Brazil,2008,15-20,Bahia,8
+Brazil,2008,15-20,Pernambuco,68
+Brazil,2008,15-20,Santa Catarina,17
+Brazil,2008,21-25,São Paulo,258
+Brazil,2008,21-25,Rio de Janeiro,130
+Brazil,2008,21-25,Minas Gerais,37
+Brazil,2008,21-25,Rio Grande do Sul,100
+Brazil,2008,21-25,Paraná,134
+Brazil,2008,21-25,Bahia,464
+Brazil,2008,21-25,Pernambuco,14
+Brazil,2008,21-25,Santa Catarina,101
+Brazil,2008,26-30,São Paulo,70
+Brazil,2008,26-30,Rio de Janeiro,146
+Brazil,2008,26-30,Minas Gerais,233
+Brazil,2008,26-30,Rio Grande do Sul,6
+Brazil,2008,26-30,Paraná,294
+Brazil,2008,26-30,Bahia,176
+Brazil,2008,26-30,Pernambuco,423
+Brazil,2008,26-30,Santa Catarina,107
+Brazil,2008,31-35,São Paulo,32
+Brazil,2008,31-35,Rio de Janeiro,39
+Brazil,2008,31-35,Minas Gerais,251
+Brazil,2008,31-35,Rio Grande do Sul,164
+Brazil,2008,31-35,Paraná,71
+Brazil,2008,31-35,Bahia,19
+Brazil,2008,31-35,Pernambuco,155
+Brazil,2008,31-35,Santa Catarina,48
+Brazil,2008,36-40,São Paulo,33
+Brazil,2008,36-40,Rio de Janeiro,73
+Brazil,2008,36-40,Minas Gerais,52
+Brazil,2008,36-40,Rio Grande do Sul,42
+Brazil,2008,36-40,Paraná,58
+Brazil,2008,36-40,Bahia,27
+Brazil,2008,36-40,Pernambuco,29
+Brazil,2008,36-40,Santa Catarina,51
+Brazil,2008,41-45,São Paulo,35
+Brazil,2008,41-45,Rio de Janeiro,10
+Brazil,2008,41-45,Minas Gerais,5
+Brazil,2008,41-45,Rio Grande do Sul,21
+Brazil,2008,41-45,Paraná,10
+Brazil,2008,41-45,Bahia,10
+Brazil,2008,41-45,Pernambuco,16
+Brazil,2008,41-45,Santa Catarina,16
+Brazil,2009,15-20,São Paulo,57
+Brazil,2009,15-20,Rio de Janeiro,21
+Brazil,2009,15-20,Minas Gerais,43
+Brazil,2009,15-20,Rio Grande do Sul,10
+Brazil,2009,15-20,Paraná,101
+Brazil,2009,15-20,Bahia,73
+Brazil,2009,15-20,Pernambuco,20
+Brazil,2009,15-20,Santa Catarina,25
+Brazil,2009,21-25,São Paulo,185
+Brazil,2009,21-25,Rio de Janeiro,165
+Brazil,2009,21-25,Minas Gerais,123
+Brazil,2009,21-25,Rio Grande do Sul,189
+Brazil,2009,21-25,Paraná,55
+Brazil,2009,21-25,Bahia,132
+Brazil,2009,21-25,Pernambuco,164
+Brazil,2009,21-25,Santa Catarina,159
+Brazil,2009,26-30,São Paulo,117
+Brazil,2009,26-30,Rio de Janeiro,257
+Brazil,2009,26-30,Minas Gerais,66
+Brazil,2009,26-30,Rio Grande do Sul,431
+Brazil,2009,26-30,Paraná,73
+Brazil,2009,26-30,Bahia,192
+Brazil,2009,26-30,Pernambuco,170
+Brazil,2009,26-30,Santa Catarina,242
+Brazil,2009,31-35,São Paulo,71
+Brazil,2009,31-35,Rio de Janeiro,102
+Brazil,2009,31-35,Minas Gerais,162
+Brazil,2009,31-35,Rio Grande do Sul,146
+Brazil,2009,31-35,Paraná,75
+Brazil,2009,31-35,Bahia,84
+Brazil,2009,31-35,Pernambuco,178
+Brazil,2009,31-35,Santa Catarina,74
+Brazil,2009,36-40,São Paulo,9
+Brazil,2009,36-40,Rio de Janeiro,41
+Brazil,2009,36-40,Minas Gerais,16
+Brazil,2009,36-40,Rio Grande do Sul,144
+Brazil,2009,36-40,Paraná,21
+Brazil,2009,36-40,Bahia,45
+Brazil,2009,36-40,Pernambuco,14
+Brazil,2009,36-40,Santa Catarina,90
+Brazil,2009,41-45,São Paulo,17
+Brazil,2009,41-45,Rio de Janeiro,7
+Brazil,2009,41-45,Minas Gerais,19
+Brazil,2009,41-45,Rio Grande do Sul,23
+Brazil,2009,41-45,Paraná,8
+Brazil,2009,41-45,Bahia,11
+Brazil,2009,41-45,Pernambuco,12
+Brazil,2009,41-45,Santa Catarina,9
+Brazil,2010,15-20,São Paulo,77
+Brazil,2010,15-20,Rio de Janeiro,14
+Brazil,2010,15-20,Minas Gerais,41
+Brazil,2010,15-20,Rio Grande do Sul,47
+Brazil,2010,15-20,Paraná,25
+Brazil,2010,15-20,Bahia,101
+Brazil,2010,15-20,Pernambuco,29
+Brazil,2010,15-20,Santa Catarina,16
+Brazil,2010,21-25,São Paulo,428
+Brazil,2010,21-25,Rio de Janeiro,14
+Brazil,2010,21-25,Minas Gerais,150
+Brazil,2010,21-25,Rio Grande do Sul,235
+Brazil,2010,21-25,Paraná,122
+Brazil,2010,21-25,Bahia,99
+Brazil,2010,21-25,Pernambuco,37
+Brazil,2010,21-25,Santa Catarina,72
+Brazil,2010,26-30,São Paulo,204
+Brazil,2010,26-30,Rio de Janeiro,127
+Brazil,2010,26-30,Minas Gerais,236
+Brazil,2010,26-30,Rio Grande do Sul,44
+Brazil,2010,26-30,Paraná,32
+Brazil,2010,26-30,Bahia,128
+Brazil,2010,26-30,Pernambuco,96
+Brazil,2010,26-30,Santa Catarina,465
+Brazil,2010,31-35,São Paulo,57
+Brazil,2010,31-35,Rio de Janeiro,118
+Brazil,2010,31-35,Minas Gerais,94
+Brazil,2010,31-35,Rio Grande do Sul,47
+Brazil,2010,31-35,Paraná,171
+Brazil,2010,31-35,Bahia,40
+Brazil,2010,31-35,Pernambuco,229
+Brazil,2010,31-35,Santa Catarina,154
+Brazil,2010,36-40,São Paulo,39
+Brazil,2010,36-40,Rio de Janeiro,23
+Brazil,2010,36-40,Minas Gerais,31
+Brazil,2010,36-40,Rio Grande do Sul,74
+Brazil,2010,36-40,Paraná,17
+Brazil,2010,36-40,Bahia,118
+Brazil,2010,36-40,Pernambuco,49
+Brazil,2010,36-40,Santa Catarina,33
+Brazil,2010,41-45,São Paulo,10
+Brazil,2010,41-45,Rio de Janeiro,5
+Brazil,2010,41-45,Minas Gerais,4
+Brazil,2010,41-45,Rio Grande do Sul,16
+Brazil,2010,41-45,Paraná,6
+Brazil,2010,41-45,Bahia,15
+Brazil,2010,41-45,Pernambuco,31
+Brazil,2010,41-45,Santa Catarina,20
+Brazil,2011,15-20,São Paulo,33
+Brazil,2011,15-20,Rio de Janeiro,132
+Brazil,2011,15-20,Minas Gerais,50
+Brazil,2011,15-20,Rio Grande do Sul,27
+Brazil,2011,15-20,Paraná,21
+Brazil,2011,15-20,Bahia,90
+Brazil,2011,15-20,Pernambuco,3
+Brazil,2011,15-20,Santa Catarina,31
+Brazil,2011,21-25,São Paulo,116
+Brazil,2011,21-25,Rio de Janeiro,105
+Brazil,2011,21-25,Minas Gerais,348
+Brazil,2011,21-25,Rio Grande do Sul,78
+Brazil,2011,21-25,Paraná,39
+Brazil,2011,21-25,Bahia,187
+Brazil,2011,21-25,Pernambuco,232
+Brazil,2011,21-25,Santa Catarina,184
+Brazil,2011,26-30,São Paulo,201
+Brazil,2011,26-30,Rio de Janeiro,369
+Brazil,2011,26-30,Minas Gerais,38
+Brazil,2011,26-30,Rio Grande do Sul,202
+Brazil,2011,26-30,Paraná,300
+Brazil,2011,26-30,Bahia,51
+Brazil,2011,26-30,Pernambuco,59
+Brazil,2011,26-30,Santa Catarina,205
+Brazil,2011,31-35,São Paulo,32
+Brazil,2011,31-35,Rio de Janeiro,51
+Brazil,2011,31-35,Minas Gerais,47
+Brazil,2011,31-35,Rio Grande do Sul,244
+Brazil,2011,31-35,Paraná,154
+Brazil,2011,31-35,Bahia,76
+Brazil,2011,31-35,Pernambuco,21
+Brazil,2011,31-35,Santa Catarina,205
+Brazil,2011,36-40,São Paulo,21
+Brazil,2011,36-40,Rio de Janeiro,65
+Brazil,2011,36-40,Minas Gerais,35
+Brazil,2011,36-40,Rio Grande do Sul,37
+Brazil,2011,36-40,Paraná,47
+Brazil,2011,36-40,Bahia,22
+Brazil,2011,36-40,Pernambuco,56
+Brazil,2011,36-40,Santa Catarina,93
+Brazil,2011,41-45,São Paulo,11
+Brazil,2011,41-45,Rio de Janeiro,5
+Brazil,2011,41-45,Minas Gerais,25
+Brazil,2011,41-45,Rio Grande do Sul,8
+Brazil,2011,41-45,Paraná,5
+Brazil,2011,41-45,Bahia,43
+Brazil,2011,41-45,Pernambuco,26
+Brazil,2011,41-45,Santa Catarina,4
+Brazil,2012,15-20,São Paulo,32
+Brazil,2012,15-20,Rio de Janeiro,47
+Brazil,2012,15-20,Minas Gerais,35
+Brazil,2012,15-20,Rio Grande do Sul,62
+Brazil,2012,15-20,Paraná,30
+Brazil,2012,15-20,Bahia,24
+Brazil,2012,15-20,Pernambuco,78
+Brazil,2012,15-20,Santa Catarina,84
+Brazil,2012,21-25,São Paulo,81
+Brazil,2012,21-25,Rio de Janeiro,178
+Brazil,2012,21-25,Minas Gerais,172
+Brazil,2012,21-25,Rio Grande do Sul,380
+Brazil,2012,21-25,Paraná,56
+Brazil,2012,21-25,Bahia,314
+Brazil,2012,21-25,Pernambuco,33
+Brazil,2012,21-25,Santa Catarina,33
+Brazil,2012,26-30,São Paulo,246
+Brazil,2012,26-30,Rio de Janeiro,96
+Brazil,2012,26-30,Minas Gerais,7
+Brazil,2012,26-30,Rio Grande do Sul,84
+Brazil,2012,26-30,Paraná,379
+Brazil,2012,26-30,Bahia,356
+Brazil,2012,26-30,Pernambuco,69
+Brazil,2012,26-30,Santa Catarina,295
+Brazil,2012,31-35,São Paulo,76
+Brazil,2012,31-35,Rio de Janeiro,147
+Brazil,2012,31-35,Minas Gerais,188
+Brazil,2012,31-35,Rio Grande do Sul,106
+Brazil,2012,31-35,Paraná,72
+Brazil,2012,31-35,Bahia,85
+Brazil,2012,31-35,Pernambuco,7
+Brazil,2012,31-35,Santa Catarina,208
+Brazil,2012,36-40,São Paulo,48
+Brazil,2012,36-40,Rio de Janeiro,44
+Brazil,2012,36-40,Minas Gerais,113
+Brazil,2012,36-40,Rio Grande do Sul,55
+Brazil,2012,36-40,Paraná,4
+Brazil,2012,36-40,Bahia,53
+Brazil,2012,36-40,Pernambuco,33
+Brazil,2012,36-40,Santa Catarina,6
+Brazil,2012,41-45,São Paulo,19
+Brazil,2012,41-45,Rio de Janeiro,21
+Brazil,2012,41-45,Minas Gerais,2
+Brazil,2012,41-45,Rio Grande do Sul,12
+Brazil,2012,41-45,Paraná,6
+Brazil,2012,41-45,Bahia,21
+Brazil,2012,41-45,Pernambuco,19
+Brazil,2012,41-45,Santa Catarina,25
+Brazil,2013,15-20,São Paulo,15
+Brazil,2013,15-20,Rio de Janeiro,4
+Brazil,2013,15-20,Minas Gerais,52
+Brazil,2013,15-20,Rio Grande do Sul,26
+Brazil,2013,15-20,Paraná,58
+Brazil,2013,15-20,Bahia,20
+Brazil,2013,15-20,Pernambuco,135
+Brazil,2013,15-20,Santa Catarina,60
+Brazil,2013,21-25,São Paulo,117
+Brazil,2013,21-25,Rio de Janeiro,106
+Brazil,2013,21-25,Minas Gerais,397
+Brazil,2013,21-25,Rio Grande do Sul,179
+Brazil,2013,21-25,Paraná,139
+Brazil,2013,21-25,Bahia,194
+Brazil,2013,21-25,Pernambuco,3
+Brazil,2013,21-25,Santa Catarina,80
+Brazil,2013,26-30,São Paulo,113
+Brazil,2013,26-30,Rio de Janeiro,125
+Brazil,2013,26-30,Minas Gerais,229
+Brazil,2013,26-30,Rio Grande do Sul,118
+Brazil,2013,26-30,Paraná,465
+Brazil,2013,26-30,Bahia,177
+Brazil,2013,26-30,Pernambuco,200
+Brazil,2013,26-30,Santa Catarina,132
+Brazil,2013,31-35,São Paulo,53
+Brazil,2013,31-35,Rio de Janeiro,74
+Brazil,2013,31-35,Minas Gerais,271
+Brazil,2013,31-35,Rio Grande do Sul,169
+Brazil,2013,31-35,Paraná,33
+Brazil,2013,31-35,Bahia,1
+Brazil,2013,31-35,Pernambuco,140
+Brazil,2013,31-35,Santa Catarina,80
+Brazil,2013,36-40,São Paulo,51
+Brazil,2013,36-40,Rio de Janeiro,105
+Brazil,2013,36-40,Minas Gerais,31
+Brazil,2013,36-40,Rio Grande do Sul,59
+Brazil,2013,36-40,Paraná,67
+Brazil,2013,36-40,Bahia,5
+Brazil,2013,36-40,Pernambuco,29
+Brazil,2013,36-40,Santa Catarina,45
+Brazil,2013,41-45,São Paulo,27
+Brazil,2013,41-45,Rio de Janeiro,11
+Brazil,2013,41-45,Minas Gerais,6
+Brazil,2013,41-45,Rio Grande do Sul,18
+Brazil,2013,41-45,Paraná,16
+Brazil,2013,41-45,Bahia,17
+Brazil,2013,41-45,Pernambuco,21
+Brazil,2013,41-45,Santa Catarina,7
+Brazil,2014,15-20,São Paulo,48
+Brazil,2014,15-20,Rio de Janeiro,42
+Brazil,2014,15-20,Minas Gerais,41
+Brazil,2014,15-20,Rio Grande do Sul,38
+Brazil,2014,15-20,Paraná,38
+Brazil,2014,15-20,Bahia,54
+Brazil,2014,15-20,Pernambuco,55
+Brazil,2014,15-20,Santa Catarina,54
+Brazil,2014,21-25,São Paulo,268
+Brazil,2014,21-25,Rio de Janeiro,90
+Brazil,2014,21-25,Minas Gerais,45
+Brazil,2014,21-25,Rio Grande do Sul,316
+Brazil,2014,21-25,Paraná,284
+Brazil,2014,21-25,Bahia,48
+Brazil,2014,21-25,Pernambuco,190
+Brazil,2014,21-25,Santa Catarina,75
+Brazil,2014,26-30,São Paulo,68
+Brazil,2014,26-30,Rio de Janeiro,60
+Brazil,2014,26-30,Minas Gerais,371
+Brazil,2014,26-30,Rio Grande do Sul,108
+Brazil,2014,26-30,Paraná,92
+Brazil,2014,26-30,Bahia,60
+Brazil,2014,26-30,Pernambuco,61
+Brazil,2014,26-30,Santa Catarina,606
+Brazil,2014,31-35,São Paulo,85
+Brazil,2014,31-35,Rio de Janeiro,13
+Brazil,2014,31-35,Minas Gerais,61
+Brazil,2014,31-35,Rio Grande do Sul,92
+Brazil,2014,31-35,Paraná,130
+Brazil,2014,31-35,Bahia,38
+Brazil,2014,31-35,Pernambuco,54
+Brazil,2014,31-35,Santa Catarina,300
+Brazil,2014,36-40,São Paulo,34
+Brazil,2014,36-40,Rio de Janeiro,46
+Brazil,2014,36-40,Minas Gerais,45
+Brazil,2014,36-40,Rio Grande do Sul,104
+Brazil,2014,36-40,Paraná,56
+Brazil,2014,36-40,Bahia,28
+Brazil,2014,36-40,Pernambuco,22
+Brazil,2014,36-40,Santa Catarina,41
+Brazil,2014,41-45,São Paulo,20
+Brazil,2014,41-45,Rio de Janeiro,9
+Brazil,2014,41-45,Minas Gerais,13
+Brazil,2014,41-45,Rio Grande do Sul,19
+Brazil,2014,41-45,Paraná,9
+Brazil,2014,41-45,Bahia,24
+Brazil,2014,41-45,Pernambuco,27
+Brazil,2014,41-45,Santa Catarina,7
+Brazil,2015,15-20,São Paulo,66
+Brazil,2015,15-20,Rio de Janeiro,41
+Brazil,2015,15-20,Minas Gerais,13
+Brazil,2015,15-20,Rio Grande do Sul,45
+Brazil,2015,15-20,Paraná,19
+Brazil,2015,15-20,Bahia,93
+Brazil,2015,15-20,Pernambuco,43
+Brazil,2015,15-20,Santa Catarina,17
+Brazil,2015,21-25,São Paulo,155
+Brazil,2015,21-25,Rio de Janeiro,141
+Brazil,2015,21-25,Minas Gerais,77
+Brazil,2015,21-25,Rio Grande do Sul,245
+Brazil,2015,21-25,Paraná,175
+Brazil,2015,21-25,Bahia,139
+Brazil,2015,21-25,Pernambuco,43
+Brazil,2015,21-25,Santa Catarina,126
+Brazil,2015,26-30,São Paulo,103
+Brazil,2015,26-30,Rio de Janeiro,30
+Brazil,2015,26-30,Minas Gerais,186
+Brazil,2015,26-30,Rio Grande do Sul,155
+Brazil,2015,26-30,Paraná,241
+Brazil,2015,26-30,Bahia,135
+Brazil,2015,26-30,Pernambuco,179
+Brazil,2015,26-30,Santa Catarina,329
+Brazil,2015,31-35,São Paulo,3
+Brazil,2015,31-35,Rio de Janeiro,125
+Brazil,2015,31-35,Minas Gerais,69
+Brazil,2015,31-35,Rio Grande do Sul,154
+Brazil,2015,31-35,Paraná,226
+Brazil,2015,31-35,Bahia,94
+Brazil,2015,31-35,Pernambuco,14
+Brazil,2015,31-35,Santa Catarina,171
+Brazil,2015,36-40,São Paulo,18
+Brazil,2015,36-40,Rio de Janeiro,5
+Brazil,2015,36-40,Minas Gerais,51
+Brazil,2015,36-40,Rio Grande do Sul,97
+Brazil,2015,36-40,Paraná,20
+Brazil,2015,36-40,Bahia,21
+Brazil,2015,36-40,Pernambuco,60
+Brazil,2015,36-40,Santa Catarina,81
+Brazil,2015,41-45,São Paulo,20
+Brazil,2015,41-45,Rio de Janeiro,16
+Brazil,2015,41-45,Minas Gerais,7
+Brazil,2015,41-45,Rio Grande do Sul,29
+Brazil,2015,41-45,Paraná,13
+Brazil,2015,41-45,Bahia,21
+Brazil,2015,41-45,Pernambuco,1
+Brazil,2015,41-45,Santa Catarina,15
+Brazil,2016,15-20,São Paulo,38
+Brazil,2016,15-20,Rio de Janeiro,24
+Brazil,2016,15-20,Minas Gerais,36
+Brazil,2016,15-20,Rio Grande do Sul,17
+Brazil,2016,15-20,Paraná,104
+Brazil,2016,15-20,Bahia,21
+Brazil,2016,15-20,Pernambuco,73
+Brazil,2016,15-20,Santa Catarina,35
+Brazil,2016,21-25,São Paulo,279
+Brazil,2016,21-25,Rio de Janeiro,135
+Brazil,2016,21-25,Minas Gerais,45
+Brazil,2016,21-25,Rio Grande do Sul,163
+Brazil,2016,21-25,Paraná,434
+Brazil,2016,21-25,Bahia,42
+Brazil,2016,21-25,Pernambuco,79
+Brazil,2016,21-25,Santa Catarina,97
+Brazil,2016,26-30,São Paulo,169
+Brazil,2016,26-30,Rio de Janeiro,87
+Brazil,2016,26-30,Minas Gerais,97
+Brazil,2016,26-30,Rio Grande do Sul,126
+Brazil,2016,26-30,Paraná,299
+Brazil,2016,26-30,Bahia,300
+Brazil,2016,26-30,Pernambuco,200
+Brazil,2016,26-30,Santa Catarina,242
+Brazil,2016,31-35,São Paulo,209
+Brazil,2016,31-35,Rio de Janeiro,34
+Brazil,2016,31-35,Minas Gerais,55
+Brazil,2016,31-35,Rio Grande do Sul,172
+Brazil,2016,31-35,Paraná,149
+Brazil,2016,31-35,Bahia,31
+Brazil,2016,31-35,Pernambuco,130
+Brazil,2016,31-35,Santa Catarina,53
+Brazil,2016,36-40,São Paulo,72
+Brazil,2016,36-40,Rio de Janeiro,6
+Brazil,2016,36-40,Minas Gerais,50
+Brazil,2016,36-40,Rio Grande do Sul,159
+Brazil,2016,36-40,Paraná,4
+Brazil,2016,36-40,Bahia,37
+Brazil,2016,36-40,Pernambuco,13
+Brazil,2016,36-40,Santa Catarina,19
+Brazil,2016,41-45,São Paulo,15
+Brazil,2016,41-45,Rio de Janeiro,19
+Brazil,2016,41-45,Minas Gerais,17
+Brazil,2016,41-45,Rio Grande do Sul,18
+Brazil,2016,41-45,Paraná,14
+Brazil,2016,41-45,Bahia,26
+Brazil,2016,41-45,Pernambuco,7
+Brazil,2016,41-45,Santa Catarina,11
+Brazil,2017,15-20,São Paulo,49
+Brazil,2017,15-20,Rio de Janeiro,5
+Brazil,2017,15-20,Minas Gerais,24
+Brazil,2017,15-20,Rio Grande do Sul,50
+Brazil,2017,15-20,Paraná,39
+Brazil,2017,15-20,Bahia,75
+Brazil,2017,15-20,Pernambuco,68
+Brazil,2017,15-20,Santa Catarina,48
+Brazil,2017,21-25,São Paulo,99
+Brazil,2017,21-25,Rio de Janeiro,118
+Brazil,2017,21-25,Minas Gerais,184
+Brazil,2017,21-25,Rio Grande do Sul,252
+Brazil,2017,21-25,Paraná,210
+Brazil,2017,21-25,Bahia,106
+Brazil,2017,21-25,Pernambuco,74
+Brazil,2017,21-25,Santa Catarina,70
+Brazil,2017,26-30,São Paulo,192
+Brazil,2017,26-30,Rio de Janeiro,162
+Brazil,2017,26-30,Minas Gerais,272
+Brazil,2017,26-30,Rio Grande do Sul,270
+Brazil,2017,26-30,Paraná,71
+Brazil,2017,26-30,Bahia,106
+Brazil,2017,26-30,Pernambuco,82
+Brazil,2017,26-30,Santa Catarina,361
+Brazil,2017,31-35,São Paulo,103
+Brazil,2017,31-35,Rio de Janeiro,137
+Brazil,2017,31-35,Minas Gerais,66
+Brazil,2017,31-35,Rio Grande do Sul,6
+Brazil,2017,31-35,Paraná,205
+Brazil,2017,31-35,Bahia,170
+Brazil,2017,31-35,Pernambuco,114
+Brazil,2017,31-35,Santa Catarina,42
+Brazil,2017,36-40,São Paulo,32
+Brazil,2017,36-40,Rio de Janeiro,70
+Brazil,2017,36-40,Minas Gerais,71
+Brazil,2017,36-40,Rio Grande do Sul,53
+Brazil,2017,36-40,Paraná,45
+Brazil,2017,36-40,Bahia,7
+Brazil,2017,36-40,Pernambuco,30
+Brazil,2017,36-40,Santa Catarina,80
+Brazil,2017,41-45,São Paulo,12
+Brazil,2017,41-45,Rio de Janeiro,23
+Brazil,2017,41-45,Minas Gerais,18
+Brazil,2017,41-45,Rio Grande do Sul,10
+Brazil,2017,41-45,Paraná,20
+Brazil,2017,41-45,Bahia,10
+Brazil,2017,41-45,Pernambuco,1
+Brazil,2017,41-45,Santa Catarina,13
+Brazil,2018,15-20,São Paulo,81
+Brazil,2018,15-20,Rio de Janeiro,42
+Brazil,2018,15-20,Minas Gerais,13
+Brazil,2018,15-20,Rio Grande do Sul,22
+Brazil,2018,15-20,Paraná,10
+Brazil,2018,15-20,Bahia,41
+Brazil,2018,15-20,Pernambuco,95
+Brazil,2018,15-20,Santa Catarina,67
+Brazil,2018,21-25,São Paulo,124
+Brazil,2018,21-25,Rio de Janeiro,312
+Brazil,2018,21-25,Minas Gerais,60
+Brazil,2018,21-25,Rio Grande do Sul,226
+Brazil,2018,21-25,Paraná,178
+Brazil,2018,21-25,Bahia,37
+Brazil,2018,21-25,Pernambuco,249
+Brazil,2018,21-25,Santa Catarina,112
+Brazil,2018,26-30,São Paulo,37
+Brazil,2018,26-30,Rio de Janeiro,192
+Brazil,2018,26-30,Minas Gerais,311
+Brazil,2018,26-30,Rio Grande do Sul,175
+Brazil,2018,26-30,Paraná,141
+Brazil,2018,26-30,Bahia,114
+Brazil,2018,26-30,Pernambuco,217
+Brazil,2018,26-30,Santa Catarina,170
+Brazil,2018,31-35,São Paulo,99
+Brazil,2018,31-35,Rio de Janeiro,201
+Brazil,2018,31-35,Minas Gerais,119
+Brazil,2018,31-35,Rio Grande do Sul,76
+Brazil,2018,31-35,Paraná,54
+Brazil,2018,31-35,Bahia,109
+Brazil,2018,31-35,Pernambuco,56
+Brazil,2018,31-35,Santa Catarina,162
+Brazil,2018,36-40,São Paulo,11
+Brazil,2018,36-40,Rio de Janeiro,64
+Brazil,2018,36-40,Minas Gerais,8
+Brazil,2018,36-40,Rio Grande do Sul,53
+Brazil,2018,36-40,Paraná,68
+Brazil,2018,36-40,Bahia,51
+Brazil,2018,36-40,Pernambuco,23
+Brazil,2018,36-40,Santa Catarina,55
+Brazil,2018,41-45,São Paulo,32
+Brazil,2018,41-45,Rio de Janeiro,24
+Brazil,2018,41-45,Minas Gerais,8
+Brazil,2018,41-45,Rio Grande do Sul,12
+Brazil,2018,41-45,Paraná,24
+Brazil,2018,41-45,Bahia,2
+Brazil,2018,41-45,Pernambuco,8
+Brazil,2018,41-45,Santa Catarina,19
+Brazil,2019,15-20,São Paulo,50
+Brazil,2019,15-20,Rio de Janeiro,39
+Brazil,2019,15-20,Minas Gerais,55
+Brazil,2019,15-20,Rio Grande do Sul,86
+Brazil,2019,15-20,Paraná,8
+Brazil,2019,15-20,Bahia,54
+Brazil,2019,15-20,Pernambuco,10
+Brazil,2019,15-20,Santa Catarina,27
+Brazil,2019,21-25,São Paulo,204
+Brazil,2019,21-25,Rio de Janeiro,269
+Brazil,2019,21-25,Minas Gerais,47
+Brazil,2019,21-25,Rio Grande do Sul,385
+Brazil,2019,21-25,Paraná,150
+Brazil,2019,21-25,Bahia,89
+Brazil,2019,21-25,Pernambuco,116
+Brazil,2019,21-25,Santa Catarina,77
+Brazil,2019,26-30,São Paulo,136
+Brazil,2019,26-30,Rio de Janeiro,128
+Brazil,2019,26-30,Minas Gerais,124
+Brazil,2019,26-30,Rio Grande do Sul,142
+Brazil,2019,26-30,Paraná,273
+Brazil,2019,26-30,Bahia,181
+Brazil,2019,26-30,Pernambuco,506
+Brazil,2019,26-30,Santa Catarina,111
+Brazil,2019,31-35,São Paulo,38
+Brazil,2019,31-35,Rio de Janeiro,74
+Brazil,2019,31-35,Minas Gerais,63
+Brazil,2019,31-35,Rio Grande do Sul,72
+Brazil,2019,31-35,Paraná,87
+Brazil,2019,31-35,Bahia,154
+Brazil,2019,31-35,Pernambuco,184
+Brazil,2019,31-35,Santa Catarina,154
+Brazil,2019,36-40,São Paulo,18
+Brazil,2019,36-40,Rio de Janeiro,19
+Brazil,2019,36-40,Minas Gerais,10
+Brazil,2019,36-40,Rio Grande do Sul,35
+Brazil,2019,36-40,Paraná,28
+Brazil,2019,36-40,Bahia,71
+Brazil,2019,36-40,Pernambuco,11
+Brazil,2019,36-40,Santa Catarina,139
+Brazil,2019,41-45,São Paulo,5
+Brazil,2019,41-45,Rio de Janeiro,25
+Brazil,2019,41-45,Minas Gerais,11
+Brazil,2019,41-45,Rio Grande do Sul,20
+Brazil,2019,41-45,Paraná,18
+Brazil,2019,41-45,Bahia,11
+Brazil,2019,41-45,Pernambuco,11
+Brazil,2019,41-45,Santa Catarina,15
+Brazil,2020,15-20,São Paulo,81
+Brazil,2020,15-20,Rio de Janeiro,20
+Brazil,2020,15-20,Minas Gerais,103
+Brazil,2020,15-20,Rio Grande do Sul,24
+Brazil,2020,15-20,Paraná,29
+Brazil,2020,15-20,Bahia,9
+Brazil,2020,15-20,Pernambuco,44
+Brazil,2020,15-20,Santa Catarina,30
+Brazil,2020,21-25,São Paulo,109
+Brazil,2020,21-25,Rio de Janeiro,61
+Brazil,2020,21-25,Minas Gerais,373
+Brazil,2020,21-25,Rio Grande do Sul,112
+Brazil,2020,21-25,Paraná,235
+Brazil,2020,21-25,Bahia,124
+Brazil,2020,21-25,Pernambuco,66
+Brazil,2020,21-25,Santa Catarina,145
+Brazil,2020,26-30,São Paulo,57
+Brazil,2020,26-30,Rio de Janeiro,151
+Brazil,2020,26-30,Minas Gerais,40
+Brazil,2020,26-30,Rio Grande do Sul,218
+Brazil,2020,26-30,Paraná,264
+Brazil,2020,26-30,Bahia,359
+Brazil,2020,26-30,Pernambuco,65
+Brazil,2020,26-30,Santa Catarina,243
+Brazil,2020,31-35,São Paulo,173
+Brazil,2020,31-35,Rio de Janeiro,19
+Brazil,2020,31-35,Minas Gerais,53
+Brazil,2020,31-35,Rio Grande do Sul,75
+Brazil,2020,31-35,Paraná,96
+Brazil,2020,31-35,Bahia,155
+Brazil,2020,31-35,Pernambuco,117
+Brazil,2020,31-35,Santa Catarina,116
+Brazil,2020,36-40,São Paulo,77
+Brazil,2020,36-40,Rio de Janeiro,77
+Brazil,2020,36-40,Minas Gerais,19
+Brazil,2020,36-40,Rio Grande do Sul,29
+Brazil,2020,36-40,Paraná,50
+Brazil,2020,36-40,Bahia,47
+Brazil,2020,36-40,Pernambuco,49
+Brazil,2020,36-40,Santa Catarina,22
+Brazil,2020,41-45,São Paulo,13
+Brazil,2020,41-45,Rio de Janeiro,33
+Brazil,2020,41-45,Minas Gerais,17
+Brazil,2020,41-45,Rio Grande do Sul,13
+Brazil,2020,41-45,Paraná,8
+Brazil,2020,41-45,Bahia,8
+Brazil,2020,41-45,Pernambuco,6
+Brazil,2020,41-45,Santa Catarina,9
+Brazil,2021,15-20,São Paulo,36
+Brazil,2021,15-20,Rio de Janeiro,74
+Brazil,2021,15-20,Minas Gerais,23
+Brazil,2021,15-20,Rio Grande do Sul,20
+Brazil,2021,15-20,Paraná,72
+Brazil,2021,15-20,Bahia,64
+Brazil,2021,15-20,Pernambuco,31
+Brazil,2021,15-20,Santa Catarina,61
+Brazil,2021,21-25,São Paulo,79
+Brazil,2021,21-25,Rio de Janeiro,183
+Brazil,2021,21-25,Minas Gerais,141
+Brazil,2021,21-25,Rio Grande do Sul,122
+Brazil,2021,21-25,Paraná,109
+Brazil,2021,21-25,Bahia,212
+Brazil,2021,21-25,Pernambuco,96
+Brazil,2021,21-25,Santa Catarina,284
+Brazil,2021,26-30,São Paulo,164
+Brazil,2021,26-30,Rio de Janeiro,273
+Brazil,2021,26-30,Minas Gerais,194
+Brazil,2021,26-30,Rio Grande do Sul,65
+Brazil,2021,26-30,Paraná,334
+Brazil,2021,26-30,Bahia,138
+Brazil,2021,26-30,Pernambuco,140
+Brazil,2021,26-30,Santa Catarina,213
+Brazil,2021,31-35,São Paulo,55
+Brazil,2021,31-35,Rio de Janeiro,27
+Brazil,2021,31-35,Minas Gerais,63
+Brazil,2021,31-35,Rio Grande do Sul,253
+Brazil,2021,31-35,Paraná,87
+Brazil,2021,31-35,Bahia,122
+Brazil,2021,31-35,Pernambuco,108
+Brazil,2021,31-35,Santa Catarina,134
+Brazil,2021,36-40,São Paulo,7
+Brazil,2021,36-40,Rio de Janeiro,88
+Brazil,2021,36-40,Minas Gerais,75
+Brazil,2021,36-40,Rio Grande do Sul,21
+Brazil,2021,36-40,Paraná,31
+Brazil,2021,36-40,Bahia,65
+Brazil,2021,36-40,Pernambuco,19
+Brazil,2021,36-40,Santa Catarina,22
+Brazil,2021,41-45,São Paulo,11
+Brazil,2021,41-45,Rio de Janeiro,24
+Brazil,2021,41-45,Minas Gerais,7
+Brazil,2021,41-45,Rio Grande do Sul,19
+Brazil,2021,41-45,Paraná,12
+Brazil,2021,41-45,Bahia,23
+Brazil,2021,41-45,Pernambuco,12
+Brazil,2021,41-45,Santa Catarina,7
+Brazil,2022,15-20,São Paulo,36
+Brazil,2022,15-20,Rio de Janeiro,60
+Brazil,2022,15-20,Minas Gerais,31
+Brazil,2022,15-20,Rio Grande do Sul,74
+Brazil,2022,15-20,Paraná,87
+Brazil,2022,15-20,Bahia,27
+Brazil,2022,15-20,Pernambuco,41
+Brazil,2022,15-20,Santa Catarina,38
+Brazil,2022,21-25,São Paulo,314
+Brazil,2022,21-25,Rio de Janeiro,291
+Brazil,2022,21-25,Minas Gerais,68
+Brazil,2022,21-25,Rio Grande do Sul,193
+Brazil,2022,21-25,Paraná,106
+Brazil,2022,21-25,Bahia,9
+Brazil,2022,21-25,Pernambuco,76
+Brazil,2022,21-25,Santa Catarina,74
+Brazil,2022,26-30,São Paulo,271
+Brazil,2022,26-30,Rio de Janeiro,207
+Brazil,2022,26-30,Minas Gerais,297
+Brazil,2022,26-30,Rio Grande do Sul,107
+Brazil,2022,26-30,Paraná,259
+Brazil,2022,26-30,Bahia,74
+Brazil,2022,26-30,Pernambuco,92
+Brazil,2022,26-30,Santa Catarina,149
+Brazil,2022,31-35,São Paulo,65
+Brazil,2022,31-35,Rio de Janeiro,37
+Brazil,2022,31-35,Minas Gerais,338
+Brazil,2022,31-35,Rio Grande do Sul,144
+Brazil,2022,31-35,Paraná,35
+Brazil,2022,31-35,Bahia,23
+Brazil,2022,31-35,Pernambuco,32
+Brazil,2022,31-35,Santa Catarina,114
+Brazil,2022,36-40,São Paulo,98
+Brazil,2022,36-40,Rio de Janeiro,67
+Brazil,2022,36-40,Minas Gerais,29
+Brazil,2022,36-40,Rio Grande do Sul,25
+Brazil,2022,36-40,Paraná,50
+Brazil,2022,36-40,Bahia,30
+Brazil,2022,36-40,Pernambuco,24
+Brazil,2022,36-40,Santa Catarina,52
+Brazil,2022,41-45,São Paulo,10
+Brazil,2022,41-45,Rio de Janeiro,16
+Brazil,2022,41-45,Minas Gerais,3
+Brazil,2022,41-45,Rio Grande do Sul,6
+Brazil,2022,41-45,Paraná,12
+Brazil,2022,41-45,Bahia,7
+Brazil,2022,41-45,Pernambuco,28
+Brazil,2022,41-45,Santa Catarina,33
+Brazil,2023,15-20,São Paulo,17
+Brazil,2023,15-20,Rio de Janeiro,49
+Brazil,2023,15-20,Minas Gerais,96
+Brazil,2023,15-20,Rio Grande do Sul,5
+Brazil,2023,15-20,Paraná,28
+Brazil,2023,15-20,Bahia,14
+Brazil,2023,15-20,Pernambuco,73
+Brazil,2023,15-20,Santa Catarina,51
+Brazil,2023,21-25,São Paulo,340
+Brazil,2023,21-25,Rio de Janeiro,146
+Brazil,2023,21-25,Minas Gerais,161
+Brazil,2023,21-25,Rio Grande do Sul,76
+Brazil,2023,21-25,Paraná,34
+Brazil,2023,21-25,Bahia,104
+Brazil,2023,21-25,Pernambuco,246
+Brazil,2023,21-25,Santa Catarina,9
+Brazil,2023,26-30,São Paulo,91
+Brazil,2023,26-30,Rio de Janeiro,99
+Brazil,2023,26-30,Minas Gerais,165
+Brazil,2023,26-30,Rio Grande do Sul,123
+Brazil,2023,26-30,Paraná,32
+Brazil,2023,26-30,Bahia,292
+Brazil,2023,26-30,Pernambuco,478
+Brazil,2023,26-30,Santa Catarina,278
+Brazil,2023,31-35,São Paulo,61
+Brazil,2023,31-35,Rio de Janeiro,115
+Brazil,2023,31-35,Minas Gerais,146
+Brazil,2023,31-35,Rio Grande do Sul,163
+Brazil,2023,31-35,Paraná,71
+Brazil,2023,31-35,Bahia,173
+Brazil,2023,31-35,Pernambuco,64
+Brazil,2023,31-35,Santa Catarina,33
+Brazil,2023,36-40,São Paulo,31
+Brazil,2023,36-40,Rio de Janeiro,72
+Brazil,2023,36-40,Minas Gerais,82
+Brazil,2023,36-40,Rio Grande do Sul,22
+Brazil,2023,36-40,Paraná,25
+Brazil,2023,36-40,Bahia,97
+Brazil,2023,36-40,Pernambuco,56
+Brazil,2023,36-40,Santa Catarina,3
+Brazil,2023,41-45,São Paulo,2
+Brazil,2023,41-45,Rio de Janeiro,15
+Brazil,2023,41-45,Minas Gerais,12
+Brazil,2023,41-45,Rio Grande do Sul,24
+Brazil,2023,41-45,Paraná,9
+Brazil,2023,41-45,Bahia,35
+Brazil,2023,41-45,Pernambuco,7
+Brazil,2023,41-45,Santa Catarina,12
+Brazil,2024,15-20,São Paulo,40
+Brazil,2024,15-20,Rio de Janeiro,99
+Brazil,2024,15-20,Minas Gerais,17
+Brazil,2024,15-20,Rio Grande do Sul,46
+Brazil,2024,15-20,Paraná,13
+Brazil,2024,15-20,Bahia,15
+Brazil,2024,15-20,Pernambuco,24
+Brazil,2024,15-20,Santa Catarina,73
+Brazil,2024,21-25,São Paulo,246
+Brazil,2024,21-25,Rio de Janeiro,147
+Brazil,2024,21-25,Minas Gerais,92
+Brazil,2024,21-25,Rio Grande do Sul,57
+Brazil,2024,21-25,Paraná,311
+Brazil,2024,21-25,Bahia,83
+Brazil,2024,21-25,Pernambuco,46
+Brazil,2024,21-25,Santa Catarina,350
+Brazil,2024,26-30,São Paulo,52
+Brazil,2024,26-30,Rio de Janeiro,236
+Brazil,2024,26-30,Minas Gerais,326
+Brazil,2024,26-30,Rio Grande do Sul,196
+Brazil,2024,26-30,Paraná,309
+Brazil,2024,26-30,Bahia,134
+Brazil,2024,26-30,Pernambuco,32
+Brazil,2024,26-30,Santa Catarina,76
+Brazil,2024,31-35,São Paulo,149
+Brazil,2024,31-35,Rio de Janeiro,137
+Brazil,2024,31-35,Minas Gerais,159
+Brazil,2024,31-35,Rio Grande do Sul,7
+Brazil,2024,31-35,Paraná,75
+Brazil,2024,31-35,Bahia,128
+Brazil,2024,31-35,Pernambuco,99
+Brazil,2024,31-35,Santa Catarina,24
+Brazil,2024,36-40,São Paulo,21
+Brazil,2024,36-40,Rio de Janeiro,112
+Brazil,2024,36-40,Minas Gerais,42
+Brazil,2024,36-40,Rio Grande do Sul,18
+Brazil,2024,36-40,Paraná,73
+Brazil,2024,36-40,Bahia,58
+Brazil,2024,36-40,Pernambuco,40
+Brazil,2024,36-40,Santa Catarina,30
+Brazil,2024,41-45,São Paulo,17
+Brazil,2024,41-45,Rio de Janeiro,9
+Brazil,2024,41-45,Minas Gerais,19
+Brazil,2024,41-45,Rio Grande do Sul,3
+Brazil,2024,41-45,Paraná,10
+Brazil,2024,41-45,Bahia,18
+Brazil,2024,41-45,Pernambuco,38
+Brazil,2024,41-45,Santa Catarina,9
+Brazil,2025,15-20,São Paulo,27
+Brazil,2025,15-20,Rio de Janeiro,79
+Brazil,2025,15-20,Minas Gerais,40
+Brazil,2025,15-20,Rio Grande do Sul,33
+Brazil,2025,15-20,Paraná,46
+Brazil,2025,15-20,Bahia,64
+Brazil,2025,15-20,Pernambuco,56
+Brazil,2025,15-20,Santa Catarina,53
+Brazil,2025,21-25,São Paulo,83
+Brazil,2025,21-25,Rio de Janeiro,300
+Brazil,2025,21-25,Minas Gerais,213
+Brazil,2025,21-25,Rio Grande do Sul,198
+Brazil,2025,21-25,Paraná,172
+Brazil,2025,21-25,Bahia,55
+Brazil,2025,21-25,Pernambuco,157
+Brazil,2025,21-25,Santa Catarina,143
+Brazil,2025,26-30,São Paulo,38
+Brazil,2025,26-30,Rio de Janeiro,253
+Brazil,2025,26-30,Minas Gerais,410
+Brazil,2025,26-30,Rio Grande do Sul,114
+Brazil,2025,26-30,Paraná,65
+Brazil,2025,26-30,Bahia,86
+Brazil,2025,26-30,Pernambuco,231
+Brazil,2025,26-30,Santa Catarina,228
+Brazil,2025,31-35,São Paulo,138
+Brazil,2025,31-35,Rio de Janeiro,115
+Brazil,2025,31-35,Minas Gerais,120
+Brazil,2025,31-35,Rio Grande do Sul,122
+Brazil,2025,31-35,Paraná,144
+Brazil,2025,31-35,Bahia,47
+Brazil,2025,31-35,Pernambuco,49
+Brazil,2025,31-35,Santa Catarina,175
+Brazil,2025,36-40,São Paulo,47
+Brazil,2025,36-40,Rio de Janeiro,116
+Brazil,2025,36-40,Minas Gerais,22
+Brazil,2025,36-40,Rio Grande do Sul,21
+Brazil,2025,36-40,Paraná,90
+Brazil,2025,36-40,Bahia,64
+Brazil,2025,36-40,Pernambuco,10
+Brazil,2025,36-40,Santa Catarina,22
+Brazil,2025,41-45,São Paulo,19
+Brazil,2025,41-45,Rio de Janeiro,17
+Brazil,2025,41-45,Minas Gerais,19
+Brazil,2025,41-45,Rio Grande do Sul,12
+Brazil,2025,41-45,Paraná,17
+Brazil,2025,41-45,Bahia,9
+Brazil,2025,41-45,Pernambuco,6
+Brazil,2025,41-45,Santa Catarina,13
+USA,1975,15-20,California,2
+USA,1975,15-20,Texas,16
+USA,1975,15-20,New York,8
+USA,1975,15-20,Illinois,6
+USA,1975,15-20,Pennsylvania,11
+USA,1975,15-20,New Jersey,6
+USA,1975,15-20,Georgia,7
+USA,1975,21-25,California,10
+USA,1975,21-25,Texas,26
+USA,1975,21-25,Florida,10
+USA,1975,21-25,New York,36
+USA,1975,21-25,Illinois,13
+USA,1975,21-25,Pennsylvania,13
+USA,1975,21-25,New Jersey,11
+USA,1975,21-25,Georgia,75
+USA,1975,26-30,California,47
+USA,1975,26-30,Texas,44
+USA,1975,26-30,Florida,28
+USA,1975,26-30,New York,13
+USA,1975,26-30,Illinois,47
+USA,1975,26-30,Pennsylvania,12
+USA,1975,26-30,New Jersey,42
+USA,1975,26-30,Georgia,16
+USA,1975,31-35,California,12
+USA,1975,31-35,Texas,7
+USA,1975,31-35,Florida,13
+USA,1975,31-35,New York,31
+USA,1975,31-35,Illinois,14
+USA,1975,31-35,Pennsylvania,12
+USA,1975,31-35,New Jersey,35
+USA,1975,31-35,Georgia,11
+USA,1975,36-40,California,9
+USA,1975,36-40,Texas,5
+USA,1975,36-40,Florida,14
+USA,1975,36-40,New York,10
+USA,1975,36-40,Illinois,4
+USA,1975,36-40,Pennsylvania,3
+USA,1975,36-40,New Jersey,9
+USA,1975,36-40,Georgia,1
+USA,1975,41-45,California,1
+USA,1975,41-45,Florida,6
+USA,1975,41-45,New York,2
+USA,1975,41-45,Illinois,2
+USA,1975,41-45,Pennsylvania,3
+USA,1975,41-45,New Jersey,1
+USA,1976,15-20,California,10
+USA,1976,15-20,Texas,9
+USA,1976,15-20,Florida,4
+USA,1976,15-20,New York,10
+USA,1976,15-20,Pennsylvania,10
+USA,1976,15-20,New Jersey,2
+USA,1976,15-20,Georgia,11
+USA,1976,21-25,California,33
+USA,1976,21-25,Texas,40
+USA,1976,21-25,Florida,20
+USA,1976,21-25,New York,35
+USA,1976,21-25,Illinois,12
+USA,1976,21-25,Pennsylvania,24
+USA,1976,21-25,New Jersey,18
+USA,1976,21-25,Georgia,26
+USA,1976,26-30,California,35
+USA,1976,26-30,Texas,5
+USA,1976,26-30,Florida,18
+USA,1976,26-30,New York,79
+USA,1976,26-30,Illinois,5
+USA,1976,26-30,Pennsylvania,20
+USA,1976,26-30,New Jersey,59
+USA,1976,26-30,Georgia,9
+USA,1976,31-35,California,12
+USA,1976,31-35,Texas,37
+USA,1976,31-35,Florida,20
+USA,1976,31-35,New York,11
+USA,1976,31-35,Illinois,20
+USA,1976,31-35,Pennsylvania,25
+USA,1976,31-35,New Jersey,2
+USA,1976,31-35,Georgia,21
+USA,1976,36-40,California,11
+USA,1976,36-40,Texas,4
+USA,1976,36-40,Florida,4
+USA,1976,36-40,New York,7
+USA,1976,36-40,Illinois,4
+USA,1976,36-40,Pennsylvania,6
+USA,1976,36-40,New Jersey,9
+USA,1976,36-40,Georgia,10
+USA,1976,41-45,California,1
+USA,1976,41-45,Texas,2
+USA,1976,41-45,New York,4
+USA,1976,41-45,Illinois,3
+USA,1976,41-45,Pennsylvania,3
+USA,1976,41-45,New Jersey,5
+USA,1977,15-20,California,2
+USA,1977,15-20,Texas,3
+USA,1977,15-20,Florida,5
+USA,1977,15-20,New York,5
+USA,1977,15-20,Illinois,4
+USA,1977,15-20,Pennsylvania,10
+USA,1977,15-20,New Jersey,11
+USA,1977,15-20,Georgia,13
+USA,1977,21-25,California,13
+USA,1977,21-25,Texas,8
+USA,1977,21-25,Florida,22
+USA,1977,21-25,New York,33
+USA,1977,21-25,Illinois,40
+USA,1977,21-25,Pennsylvania,37
+USA,1977,21-25,New Jersey,15
+USA,1977,21-25,Georgia,10
+USA,1977,26-30,California,81
+USA,1977,26-30,Texas,19
+USA,1977,26-30,Florida,10
+USA,1977,26-30,New York,20
+USA,1977,26-30,Illinois,8
+USA,1977,26-30,Pennsylvania,58
+USA,1977,26-30,New Jersey,6
+USA,1977,26-30,Georgia,16
+USA,1977,31-35,California,21
+USA,1977,31-35,Texas,2
+USA,1977,31-35,Florida,23
+USA,1977,31-35,New York,27
+USA,1977,31-35,Illinois,20
+USA,1977,31-35,Pennsylvania,4
+USA,1977,31-35,New Jersey,40
+USA,1977,31-35,Georgia,12
+USA,1977,36-40,California,8
+USA,1977,36-40,Texas,7
+USA,1977,36-40,Florida,4
+USA,1977,36-40,New York,5
+USA,1977,36-40,Illinois,8
+USA,1977,36-40,Pennsylvania,10
+USA,1977,36-40,New Jersey,3
+USA,1977,36-40,Georgia,8
+USA,1977,41-45,California,3
+USA,1977,41-45,Texas,1
+USA,1977,41-45,Florida,2
+USA,1977,41-45,New York,2
+USA,1977,41-45,Illinois,1
+USA,1977,41-45,Pennsylvania,1
+USA,1977,41-45,Georgia,6
+USA,1978,15-20,California,15
+USA,1978,15-20,Texas,9
+USA,1978,15-20,Florida,11
+USA,1978,15-20,New York,9
+USA,1978,15-20,Illinois,4
+USA,1978,15-20,Pennsylvania,2
+USA,1978,15-20,Georgia,3
+USA,1978,21-25,California,18
+USA,1978,21-25,Texas,17
+USA,1978,21-25,Florida,40
+USA,1978,21-25,New York,19
+USA,1978,21-25,Illinois,13
+USA,1978,21-25,Pennsylvania,42
+USA,1978,21-25,New Jersey,10
+USA,1978,21-25,Georgia,31
+USA,1978,26-30,California,27
+USA,1978,26-30,Texas,41
+USA,1978,26-30,Florida,7
+USA,1978,26-30,New York,52
+USA,1978,26-30,Illinois,68
+USA,1978,26-30,Pennsylvania,8
+USA,1978,26-30,New Jersey,15
+USA,1978,26-30,Georgia,30
+USA,1978,31-35,California,26
+USA,1978,31-35,Texas,23
+USA,1978,31-35,Florida,18
+USA,1978,31-35,New York,4
+USA,1978,31-35,Illinois,10
+USA,1978,31-35,Pennsylvania,28
+USA,1978,31-35,New Jersey,13
+USA,1978,31-35,Georgia,14
+USA,1978,36-40,California,7
+USA,1978,36-40,Texas,13
+USA,1978,36-40,Florida,11
+USA,1978,36-40,New York,6
+USA,1978,36-40,Illinois,13
+USA,1978,36-40,New Jersey,4
+USA,1978,36-40,Georgia,4
+USA,1978,41-45,California,3
+USA,1978,41-45,Texas,1
+USA,1978,41-45,Florida,3
+USA,1978,41-45,Illinois,1
+USA,1978,41-45,New Jersey,1
+USA,1978,41-45,Georgia,4
+USA,1979,15-20,California,12
+USA,1979,15-20,Texas,12
+USA,1979,15-20,Florida,12
+USA,1979,15-20,New York,1
+USA,1979,15-20,Illinois,11
+USA,1979,15-20,Pennsylvania,2
+USA,1979,15-20,New Jersey,8
+USA,1979,15-20,Georgia,4
+USA,1979,21-25,California,11
+USA,1979,21-25,Texas,27
+USA,1979,21-25,Florida,29
+USA,1979,21-25,New York,46
+USA,1979,21-25,Illinois,34
+USA,1979,21-25,Pennsylvania,11
+USA,1979,21-25,New Jersey,21
+USA,1979,21-25,Georgia,20
+USA,1979,26-30,California,20
+USA,1979,26-30,Texas,10
+USA,1979,26-30,Florida,36
+USA,1979,26-30,New York,71
+USA,1979,26-30,Illinois,14
+USA,1979,26-30,Pennsylvania,53
+USA,1979,26-30,New Jersey,4
+USA,1979,26-30,Georgia,38
+USA,1979,31-35,California,8
+USA,1979,31-35,Texas,21
+USA,1979,31-35,Florida,22
+USA,1979,31-35,New York,13
+USA,1979,31-35,Illinois,18
+USA,1979,31-35,Pennsylvania,23
+USA,1979,31-35,New Jersey,13
+USA,1979,31-35,Georgia,32
+USA,1979,36-40,California,10
+USA,1979,36-40,Texas,2
+USA,1979,36-40,Florida,11
+USA,1979,36-40,New York,6
+USA,1979,36-40,Illinois,10
+USA,1979,36-40,Pennsylvania,3
+USA,1979,36-40,New Jersey,4
+USA,1979,36-40,Georgia,9
+USA,1979,41-45,California,1
+USA,1979,41-45,Florida,6
+USA,1979,41-45,New York,2
+USA,1979,41-45,Illinois,1
+USA,1979,41-45,Pennsylvania,3
+USA,1979,41-45,New Jersey,1
+USA,1979,41-45,Georgia,4
+USA,1980,15-20,California,6
+USA,1980,15-20,Texas,2
+USA,1980,15-20,Florida,6
+USA,1980,15-20,New York,12
+USA,1980,15-20,Illinois,1
+USA,1980,15-20,Pennsylvania,6
+USA,1980,15-20,New Jersey,26
+USA,1980,15-20,Georgia,2
+USA,1980,21-25,California,19
+USA,1980,21-25,Texas,45
+USA,1980,21-25,Florida,42
+USA,1980,21-25,New York,20
+USA,1980,21-25,Illinois,20
+USA,1980,21-25,Pennsylvania,9
+USA,1980,21-25,New Jersey,21
+USA,1980,21-25,Georgia,5
+USA,1980,26-30,California,17
+USA,1980,26-30,Texas,53
+USA,1980,26-30,Florida,33
+USA,1980,26-30,New York,1
+USA,1980,26-30,Illinois,75
+USA,1980,26-30,Pennsylvania,12
+USA,1980,26-30,New Jersey,35
+USA,1980,26-30,Georgia,28
+USA,1980,31-35,California,35
+USA,1980,31-35,Texas,15
+USA,1980,31-35,Florida,5
+USA,1980,31-35,New York,7
+USA,1980,31-35,Illinois,21
+USA,1980,31-35,Pennsylvania,31
+USA,1980,31-35,New Jersey,9
+USA,1980,31-35,Georgia,17
+USA,1980,36-40,California,4
+USA,1980,36-40,Texas,7
+USA,1980,36-40,Florida,8
+USA,1980,36-40,Illinois,13
+USA,1980,36-40,Pennsylvania,11
+USA,1980,36-40,New Jersey,16
+USA,1980,36-40,Georgia,1
+USA,1980,41-45,California,2
+USA,1980,41-45,Texas,2
+USA,1980,41-45,Florida,1
+USA,1980,41-45,New York,2
+USA,1980,41-45,Illinois,1
+USA,1980,41-45,Pennsylvania,1
+USA,1980,41-45,New Jersey,6
+USA,1980,41-45,Georgia,1
+USA,1981,15-20,California,1
+USA,1981,15-20,Texas,5
+USA,1981,15-20,Florida,6
+USA,1981,15-20,New York,3
+USA,1981,15-20,Illinois,8
+USA,1981,15-20,Pennsylvania,12
+USA,1981,15-20,New Jersey,17
+USA,1981,15-20,Georgia,1
+USA,1981,21-25,California,46
+USA,1981,21-25,Texas,23
+USA,1981,21-25,Florida,36
+USA,1981,21-25,New York,30
+USA,1981,21-25,Illinois,10
+USA,1981,21-25,Pennsylvania,27
+USA,1981,21-25,New Jersey,12
+USA,1981,21-25,Georgia,20
+USA,1981,26-30,California,30
+USA,1981,26-30,Texas,2
+USA,1981,26-30,Florida,20
+USA,1981,26-30,New York,9
+USA,1981,26-30,Illinois,58
+USA,1981,26-30,Pennsylvania,3
+USA,1981,26-30,New Jersey,87
+USA,1981,26-30,Georgia,10
+USA,1981,31-35,California,8
+USA,1981,31-35,Texas,19
+USA,1981,31-35,Florida,10
+USA,1981,31-35,New York,4
+USA,1981,31-35,Illinois,7
+USA,1981,31-35,Pennsylvania,19
+USA,1981,31-35,New Jersey,51
+USA,1981,31-35,Georgia,12
+USA,1981,36-40,California,15
+USA,1981,36-40,Texas,14
+USA,1981,36-40,Florida,3
+USA,1981,36-40,New York,4
+USA,1981,36-40,Illinois,2
+USA,1981,36-40,Pennsylvania,5
+USA,1981,36-40,New Jersey,7
+USA,1981,36-40,Georgia,4
+USA,1981,41-45,California,3
+USA,1981,41-45,Texas,3
+USA,1981,41-45,Florida,4
+USA,1981,41-45,Illinois,2
+USA,1981,41-45,Pennsylvania,1
+USA,1981,41-45,Georgia,3
+USA,1982,15-20,California,15
+USA,1982,15-20,Texas,2
+USA,1982,15-20,New York,5
+USA,1982,15-20,Illinois,5
+USA,1982,15-20,Pennsylvania,7
+USA,1982,15-20,New Jersey,7
+USA,1982,15-20,Georgia,14
+USA,1982,21-25,California,36
+USA,1982,21-25,Texas,9
+USA,1982,21-25,Florida,46
+USA,1982,21-25,New York,17
+USA,1982,21-25,Illinois,12
+USA,1982,21-25,Pennsylvania,17
+USA,1982,21-25,New Jersey,43
+USA,1982,21-25,Georgia,11
+USA,1982,26-30,California,16
+USA,1982,26-30,Texas,27
+USA,1982,26-30,Florida,10
+USA,1982,26-30,New York,64
+USA,1982,26-30,Illinois,29
+USA,1982,26-30,Pennsylvania,39
+USA,1982,26-30,New Jersey,42
+USA,1982,26-30,Georgia,15
+USA,1982,31-35,California,34
+USA,1982,31-35,Texas,6
+USA,1982,31-35,Florida,7
+USA,1982,31-35,New York,18
+USA,1982,31-35,Illinois,23
+USA,1982,31-35,Pennsylvania,3
+USA,1982,31-35,New Jersey,43
+USA,1982,31-35,Georgia,11
+USA,1982,36-40,California,16
+USA,1982,36-40,Texas,5
+USA,1982,36-40,Florida,16
+USA,1982,36-40,New York,5
+USA,1982,36-40,Pennsylvania,10
+USA,1982,36-40,Georgia,4
+USA,1982,41-45,California,5
+USA,1982,41-45,Florida,4
+USA,1982,41-45,New York,2
+USA,1982,41-45,Illinois,3
+USA,1982,41-45,New Jersey,2
+USA,1983,15-20,California,8
+USA,1983,15-20,Texas,2
+USA,1983,15-20,Florida,14
+USA,1983,15-20,New York,1
+USA,1983,15-20,Illinois,9
+USA,1983,15-20,Pennsylvania,3
+USA,1983,15-20,New Jersey,12
+USA,1983,15-20,Georgia,4
+USA,1983,21-25,California,41
+USA,1983,21-25,Texas,19
+USA,1983,21-25,Florida,32
+USA,1983,21-25,New York,55
+USA,1983,21-25,Illinois,14
+USA,1983,21-25,Pennsylvania,3
+USA,1983,21-25,New Jersey,8
+USA,1983,21-25,Georgia,31
+USA,1983,26-30,California,30
+USA,1983,26-30,Texas,15
+USA,1983,26-30,Florida,44
+USA,1983,26-30,New York,17
+USA,1983,26-30,Illinois,82
+USA,1983,26-30,Pennsylvania,11
+USA,1983,26-30,New Jersey,7
+USA,1983,26-30,Georgia,22
+USA,1983,31-35,California,21
+USA,1983,31-35,Texas,26
+USA,1983,31-35,Florida,22
+USA,1983,31-35,New York,11
+USA,1983,31-35,Illinois,18
+USA,1983,31-35,Pennsylvania,1
+USA,1983,31-35,New Jersey,33
+USA,1983,31-35,Georgia,18
+USA,1983,36-40,California,6
+USA,1983,36-40,Texas,2
+USA,1983,36-40,Florida,6
+USA,1983,36-40,New York,17
+USA,1983,36-40,Illinois,8
+USA,1983,36-40,Pennsylvania,9
+USA,1983,36-40,New Jersey,11
+USA,1983,36-40,Georgia,1
+USA,1983,41-45,California,5
+USA,1983,41-45,New York,1
+USA,1983,41-45,Illinois,2
+USA,1983,41-45,Pennsylvania,4
+USA,1983,41-45,New Jersey,5
+USA,1983,41-45,Georgia,1
+USA,1984,15-20,California,2
+USA,1984,15-20,Texas,7
+USA,1984,15-20,Florida,11
+USA,1984,15-20,New York,8
+USA,1984,15-20,Illinois,6
+USA,1984,15-20,Pennsylvania,19
+USA,1984,15-20,New Jersey,5
+USA,1984,15-20,Georgia,5
+USA,1984,21-25,California,2
+USA,1984,21-25,Texas,14
+USA,1984,21-25,Florida,33
+USA,1984,21-25,New York,10
+USA,1984,21-25,Illinois,42
+USA,1984,21-25,Pennsylvania,4
+USA,1984,21-25,New Jersey,41
+USA,1984,21-25,Georgia,40
+USA,1984,26-30,California,20
+USA,1984,26-30,Texas,29
+USA,1984,26-30,Florida,2
+USA,1984,26-30,New York,27
+USA,1984,26-30,Illinois,46
+USA,1984,26-30,Pennsylvania,36
+USA,1984,26-30,New Jersey,54
+USA,1984,26-30,Georgia,30
+USA,1984,31-35,California,17
+USA,1984,31-35,Texas,27
+USA,1984,31-35,Florida,19
+USA,1984,31-35,New York,13
+USA,1984,31-35,Illinois,30
+USA,1984,31-35,Pennsylvania,11
+USA,1984,31-35,New Jersey,25
+USA,1984,31-35,Georgia,3
+USA,1984,36-40,California,2
+USA,1984,36-40,Texas,12
+USA,1984,36-40,Florida,17
+USA,1984,36-40,New York,7
+USA,1984,36-40,Illinois,5
+USA,1984,36-40,Pennsylvania,2
+USA,1984,36-40,New Jersey,4
+USA,1984,36-40,Georgia,6
+USA,1984,41-45,California,5
+USA,1984,41-45,Texas,2
+USA,1984,41-45,Florida,1
+USA,1984,41-45,New York,1
+USA,1984,41-45,Illinois,3
+USA,1984,41-45,Pennsylvania,3
+USA,1984,41-45,New Jersey,1
+USA,1984,41-45,Georgia,1
+USA,1985,15-20,California,9
+USA,1985,15-20,Texas,6
+USA,1985,15-20,Florida,1
+USA,1985,15-20,New York,3
+USA,1985,15-20,Illinois,17
+USA,1985,15-20,Pennsylvania,4
+USA,1985,15-20,New Jersey,11
+USA,1985,15-20,Georgia,3
+USA,1985,21-25,California,38
+USA,1985,21-25,Texas,10
+USA,1985,21-25,Florida,24
+USA,1985,21-25,New York,46
+USA,1985,21-25,Illinois,55
+USA,1985,21-25,Pennsylvania,26
+USA,1985,21-25,New Jersey,13
+USA,1985,21-25,Georgia,10
+USA,1985,26-30,California,5
+USA,1985,26-30,Texas,16
+USA,1985,26-30,Florida,16
+USA,1985,26-30,New York,14
+USA,1985,26-30,Illinois,40
+USA,1985,26-30,Pennsylvania,64
+USA,1985,26-30,New Jersey,39
+USA,1985,26-30,Georgia,30
+USA,1985,31-35,California,8
+USA,1985,31-35,Texas,7
+USA,1985,31-35,Florida,27
+USA,1985,31-35,New York,22
+USA,1985,31-35,Illinois,14
+USA,1985,31-35,Pennsylvania,7
+USA,1985,31-35,New Jersey,18
+USA,1985,31-35,Georgia,30
+USA,1985,36-40,California,4
+USA,1985,36-40,Texas,16
+USA,1985,36-40,Florida,9
+USA,1985,36-40,Illinois,1
+USA,1985,36-40,Pennsylvania,4
+USA,1985,36-40,New Jersey,22
+USA,1985,36-40,Georgia,2
+USA,1985,41-45,Texas,7
+USA,1985,41-45,Florida,2
+USA,1985,41-45,New York,4
+USA,1985,41-45,Illinois,4
+USA,1985,41-45,Georgia,1
+USA,1986,15-20,California,9
+USA,1986,15-20,Texas,1
+USA,1986,15-20,Florida,1
+USA,1986,15-20,New York,4
+USA,1986,15-20,Illinois,9
+USA,1986,15-20,Pennsylvania,12
+USA,1986,15-20,New Jersey,1
+USA,1986,15-20,Georgia,17
+USA,1986,21-25,California,3
+USA,1986,21-25,Texas,18
+USA,1986,21-25,Florida,7
+USA,1986,21-25,New York,27
+USA,1986,21-25,Illinois,8
+USA,1986,21-25,Pennsylvania,61
+USA,1986,21-25,New Jersey,26
+USA,1986,21-25,Georgia,39
+USA,1986,26-30,California,16
+USA,1986,26-30,Texas,14
+USA,1986,26-30,Florida,50
+USA,1986,26-30,New York,43
+USA,1986,26-30,Illinois,1
+USA,1986,26-30,Pennsylvania,37
+USA,1986,26-30,New Jersey,7
+USA,1986,26-30,Georgia,66
+USA,1986,31-35,California,3
+USA,1986,31-35,Texas,6
+USA,1986,31-35,Florida,15
+USA,1986,31-35,New York,1
+USA,1986,31-35,Illinois,20
+USA,1986,31-35,Pennsylvania,49
+USA,1986,31-35,New Jersey,13
+USA,1986,31-35,Georgia,26
+USA,1986,36-40,California,1
+USA,1986,36-40,Texas,8
+USA,1986,36-40,Florida,2
+USA,1986,36-40,New York,7
+USA,1986,36-40,Illinois,3
+USA,1986,36-40,Pennsylvania,22
+USA,1986,36-40,New Jersey,8
+USA,1986,36-40,Georgia,3
+USA,1986,41-45,California,1
+USA,1986,41-45,Texas,4
+USA,1986,41-45,Florida,1
+USA,1986,41-45,Illinois,2
+USA,1986,41-45,Pennsylvania,4
+USA,1986,41-45,New Jersey,4
+USA,1987,15-20,California,13
+USA,1987,15-20,Texas,20
+USA,1987,15-20,Florida,6
+USA,1987,15-20,New York,4
+USA,1987,15-20,Illinois,3
+USA,1987,15-20,Pennsylvania,3
+USA,1987,15-20,New Jersey,4
+USA,1987,15-20,Georgia,9
+USA,1987,21-25,California,11
+USA,1987,21-25,Texas,2
+USA,1987,21-25,Florida,35
+USA,1987,21-25,New York,17
+USA,1987,21-25,Illinois,18
+USA,1987,21-25,Pennsylvania,5
+USA,1987,21-25,New Jersey,28
+USA,1987,21-25,Georgia,74
+USA,1987,26-30,California,17
+USA,1987,26-30,Texas,35
+USA,1987,26-30,Florida,37
+USA,1987,26-30,New York,59
+USA,1987,26-30,Illinois,20
+USA,1987,26-30,Pennsylvania,16
+USA,1987,26-30,New Jersey,57
+USA,1987,26-30,Georgia,30
+USA,1987,31-35,California,17
+USA,1987,31-35,Texas,23
+USA,1987,31-35,Florida,20
+USA,1987,31-35,New York,9
+USA,1987,31-35,Illinois,19
+USA,1987,31-35,Pennsylvania,18
+USA,1987,31-35,New Jersey,18
+USA,1987,31-35,Georgia,14
+USA,1987,36-40,California,9
+USA,1987,36-40,Texas,14
+USA,1987,36-40,Florida,7
+USA,1987,36-40,New York,3
+USA,1987,36-40,Illinois,3
+USA,1987,36-40,New Jersey,13
+USA,1987,36-40,Georgia,7
+USA,1987,41-45,California,3
+USA,1987,41-45,Texas,1
+USA,1987,41-45,New York,1
+USA,1987,41-45,Illinois,2
+USA,1987,41-45,Pennsylvania,2
+USA,1987,41-45,New Jersey,5
+USA,1987,41-45,Georgia,4
+USA,1988,15-20,California,5
+USA,1988,15-20,Texas,13
+USA,1988,15-20,Florida,7
+USA,1988,15-20,New York,1
+USA,1988,15-20,Illinois,7
+USA,1988,15-20,Pennsylvania,5
+USA,1988,15-20,New Jersey,15
+USA,1988,15-20,Georgia,2
+USA,1988,21-25,California,72
+USA,1988,21-25,Texas,26
+USA,1988,21-25,Florida,7
+USA,1988,21-25,New York,30
+USA,1988,21-25,Illinois,11
+USA,1988,21-25,Pennsylvania,17
+USA,1988,21-25,New Jersey,34
+USA,1988,21-25,Georgia,22
+USA,1988,26-30,California,24
+USA,1988,26-30,Texas,19
+USA,1988,26-30,Florida,28
+USA,1988,26-30,New York,37
+USA,1988,26-30,Illinois,47
+USA,1988,26-30,Pennsylvania,16
+USA,1988,26-30,New Jersey,28
+USA,1988,26-30,Georgia,29
+USA,1988,31-35,California,11
+USA,1988,31-35,Texas,13
+USA,1988,31-35,New York,26
+USA,1988,31-35,Illinois,18
+USA,1988,31-35,Pennsylvania,34
+USA,1988,31-35,New Jersey,34
+USA,1988,31-35,Georgia,6
+USA,1988,36-40,California,14
+USA,1988,36-40,Texas,5
+USA,1988,36-40,Florida,4
+USA,1988,36-40,New York,14
+USA,1988,36-40,Illinois,5
+USA,1988,36-40,Pennsylvania,5
+USA,1988,36-40,New Jersey,2
+USA,1988,36-40,Georgia,12
+USA,1988,41-45,Texas,2
+USA,1988,41-45,Florida,5
+USA,1988,41-45,New York,1
+USA,1988,41-45,Illinois,2
+USA,1988,41-45,Pennsylvania,3
+USA,1988,41-45,New Jersey,2
+USA,1989,15-20,California,8
+USA,1989,15-20,Texas,4
+USA,1989,15-20,Florida,9
+USA,1989,15-20,New York,6
+USA,1989,15-20,Illinois,2
+USA,1989,15-20,Pennsylvania,13
+USA,1989,15-20,New Jersey,4
+USA,1989,15-20,Georgia,17
+USA,1989,21-25,California,22
+USA,1989,21-25,Texas,32
+USA,1989,21-25,Florida,36
+USA,1989,21-25,New York,37
+USA,1989,21-25,Illinois,5
+USA,1989,21-25,Pennsylvania,33
+USA,1989,21-25,New Jersey,13
+USA,1989,21-25,Georgia,38
+USA,1989,26-30,California,27
+USA,1989,26-30,Texas,46
+USA,1989,26-30,Florida,4
+USA,1989,26-30,New York,29
+USA,1989,26-30,Illinois,87
+USA,1989,26-30,Pennsylvania,2
+USA,1989,26-30,New Jersey,4
+USA,1989,26-30,Georgia,36
+USA,1989,31-35,California,3
+USA,1989,31-35,Texas,19
+USA,1989,31-35,Florida,9
+USA,1989,31-35,New York,29
+USA,1989,31-35,Illinois,27
+USA,1989,31-35,Pennsylvania,10
+USA,1989,31-35,New Jersey,34
+USA,1989,31-35,Georgia,12
+USA,1989,36-40,California,2
+USA,1989,36-40,Texas,1
+USA,1989,36-40,Florida,19
+USA,1989,36-40,New York,10
+USA,1989,36-40,Illinois,9
+USA,1989,36-40,Pennsylvania,2
+USA,1989,36-40,New Jersey,11
+USA,1989,36-40,Georgia,6
+USA,1989,41-45,California,1
+USA,1989,41-45,Texas,2
+USA,1989,41-45,Florida,4
+USA,1989,41-45,New York,1
+USA,1989,41-45,Illinois,4
+USA,1989,41-45,Pennsylvania,4
+USA,1989,41-45,New Jersey,1
+USA,1989,41-45,Georgia,1
+USA,1990,15-20,California,3
+USA,1990,15-20,Texas,11
+USA,1990,15-20,Florida,7
+USA,1990,15-20,New York,3
+USA,1990,15-20,Illinois,13
+USA,1990,15-20,Pennsylvania,6
+USA,1990,15-20,New Jersey,12
+USA,1990,15-20,Georgia,8
+USA,1990,21-25,California,17
+USA,1990,21-25,Texas,69
+USA,1990,21-25,Florida,21
+USA,1990,21-25,New York,22
+USA,1990,21-25,Illinois,9
+USA,1990,21-25,Pennsylvania,3
+USA,1990,21-25,New Jersey,65
+USA,1990,21-25,Georgia,4
+USA,1990,26-30,California,55
+USA,1990,26-30,Texas,12
+USA,1990,26-30,Florida,29
+USA,1990,26-30,New York,35
+USA,1990,26-30,Illinois,3
+USA,1990,26-30,Pennsylvania,34
+USA,1990,26-30,New Jersey,29
+USA,1990,26-30,Georgia,39
+USA,1990,31-35,California,12
+USA,1990,31-35,Texas,30
+USA,1990,31-35,Florida,60
+USA,1990,31-35,Illinois,16
+USA,1990,31-35,Pennsylvania,8
+USA,1990,31-35,New Jersey,1
+USA,1990,31-35,Georgia,18
+USA,1990,36-40,California,21
+USA,1990,36-40,Texas,3
+USA,1990,36-40,Florida,4
+USA,1990,36-40,New York,4
+USA,1990,36-40,Illinois,6
+USA,1990,36-40,Pennsylvania,6
+USA,1990,36-40,New Jersey,6
+USA,1990,36-40,Georgia,6
+USA,1990,41-45,Texas,1
+USA,1990,41-45,Florida,2
+USA,1990,41-45,New York,5
+USA,1990,41-45,Illinois,1
+USA,1990,41-45,Pennsylvania,4
+USA,1990,41-45,New Jersey,2
+USA,1990,41-45,Georgia,2
+USA,1991,15-20,California,20
+USA,1991,15-20,Texas,8
+USA,1991,15-20,Florida,5
+USA,1991,15-20,New York,5
+USA,1991,15-20,Illinois,9
+USA,1991,15-20,Pennsylvania,4
+USA,1991,15-20,New Jersey,1
+USA,1991,15-20,Georgia,4
+USA,1991,21-25,California,4
+USA,1991,21-25,Texas,32
+USA,1991,21-25,Florida,15
+USA,1991,21-25,New York,52
+USA,1991,21-25,Illinois,47
+USA,1991,21-25,Pennsylvania,15
+USA,1991,21-25,New Jersey,17
+USA,1991,21-25,Georgia,45
+USA,1991,26-30,California,31
+USA,1991,26-30,Texas,10
+USA,1991,26-30,Florida,39
+USA,1991,26-30,New York,12
+USA,1991,26-30,Illinois,14
+USA,1991,26-30,Pennsylvania,57
+USA,1991,26-30,New Jersey,38
+USA,1991,26-30,Georgia,79
+USA,1991,31-35,California,22
+USA,1991,31-35,Texas,26
+USA,1991,31-35,Florida,10
+USA,1991,31-35,New York,9
+USA,1991,31-35,Illinois,4
+USA,1991,31-35,Pennsylvania,31
+USA,1991,31-35,New Jersey,9
+USA,1991,31-35,Georgia,30
+USA,1991,36-40,California,6
+USA,1991,36-40,Texas,4
+USA,1991,36-40,Florida,9
+USA,1991,36-40,New York,9
+USA,1991,36-40,Illinois,7
+USA,1991,36-40,Pennsylvania,12
+USA,1991,36-40,New Jersey,5
+USA,1991,36-40,Georgia,5
+USA,1991,41-45,California,1
+USA,1991,41-45,Texas,3
+USA,1991,41-45,Florida,1
+USA,1991,41-45,New York,5
+USA,1991,41-45,Illinois,3
+USA,1991,41-45,New Jersey,2
+USA,1991,41-45,Georgia,1
+USA,1992,15-20,California,2
+USA,1992,15-20,Texas,4
+USA,1992,15-20,Florida,2
+USA,1992,15-20,New York,8
+USA,1992,15-20,Illinois,8
+USA,1992,15-20,Pennsylvania,13
+USA,1992,15-20,New Jersey,6
+USA,1992,15-20,Georgia,12
+USA,1992,21-25,California,22
+USA,1992,21-25,Texas,20
+USA,1992,21-25,Florida,48
+USA,1992,21-25,New York,61
+USA,1992,21-25,Illinois,20
+USA,1992,21-25,Pennsylvania,16
+USA,1992,21-25,New Jersey,16
+USA,1992,21-25,Georgia,6
+USA,1992,26-30,California,57
+USA,1992,26-30,Texas,26
+USA,1992,26-30,Florida,23
+USA,1992,26-30,New York,32
+USA,1992,26-30,Illinois,9
+USA,1992,26-30,Pennsylvania,7
+USA,1992,26-30,New Jersey,53
+USA,1992,26-30,Georgia,68
+USA,1992,31-35,California,26
+USA,1992,31-35,Texas,21
+USA,1992,31-35,Florida,7
+USA,1992,31-35,New York,32
+USA,1992,31-35,Illinois,32
+USA,1992,31-35,Pennsylvania,5
+USA,1992,31-35,New Jersey,5
+USA,1992,31-35,Georgia,5
+USA,1992,36-40,California,4
+USA,1992,36-40,Texas,1
+USA,1992,36-40,Florida,3
+USA,1992,36-40,New York,13
+USA,1992,36-40,Pennsylvania,4
+USA,1992,36-40,New Jersey,9
+USA,1992,36-40,Georgia,25
+USA,1992,41-45,California,2
+USA,1992,41-45,Texas,4
+USA,1992,41-45,Florida,1
+USA,1992,41-45,Illinois,2
+USA,1992,41-45,Pennsylvania,3
+USA,1992,41-45,New Jersey,1
+USA,1992,41-45,Georgia,3
+USA,1993,15-20,California,2
+USA,1993,15-20,Texas,7
+USA,1993,15-20,Florida,7
+USA,1993,15-20,New York,2
+USA,1993,15-20,Illinois,14
+USA,1993,15-20,Pennsylvania,10
+USA,1993,15-20,New Jersey,8
+USA,1993,15-20,Georgia,13
+USA,1993,21-25,California,20
+USA,1993,21-25,Texas,19
+USA,1993,21-25,Florida,3
+USA,1993,21-25,New York,20
+USA,1993,21-25,Illinois,14
+USA,1993,21-25,Pennsylvania,9
+USA,1993,21-25,New Jersey,59
+USA,1993,21-25,Georgia,62
+USA,1993,26-30,California,38
+USA,1993,26-30,Texas,15
+USA,1993,26-30,Florida,52
+USA,1993,26-30,New York,17
+USA,1993,26-30,Illinois,86
+USA,1993,26-30,Pennsylvania,15
+USA,1993,26-30,New Jersey,19
+USA,1993,26-30,Georgia,14
+USA,1993,31-35,California,27
+USA,1993,31-35,Texas,11
+USA,1993,31-35,Florida,14
+USA,1993,31-35,New York,22
+USA,1993,31-35,Illinois,7
+USA,1993,31-35,Pennsylvania,33
+USA,1993,31-35,New Jersey,13
+USA,1993,31-35,Georgia,8
+USA,1993,36-40,California,6
+USA,1993,36-40,Texas,18
+USA,1993,36-40,Florida,7
+USA,1993,36-40,New York,7
+USA,1993,36-40,Illinois,3
+USA,1993,36-40,Pennsylvania,2
+USA,1993,36-40,New Jersey,7
+USA,1993,36-40,Georgia,4
+USA,1993,41-45,Texas,3
+USA,1993,41-45,Florida,3
+USA,1993,41-45,Illinois,5
+USA,1993,41-45,Pennsylvania,1
+USA,1993,41-45,New Jersey,2
+USA,1994,15-20,California,3
+USA,1994,15-20,Texas,8
+USA,1994,15-20,Florida,7
+USA,1994,15-20,New York,1
+USA,1994,15-20,Illinois,6
+USA,1994,15-20,Pennsylvania,18
+USA,1994,15-20,New Jersey,6
+USA,1994,15-20,Georgia,6
+USA,1994,21-25,California,52
+USA,1994,21-25,Texas,43
+USA,1994,21-25,Florida,3
+USA,1994,21-25,New York,41
+USA,1994,21-25,Illinois,16
+USA,1994,21-25,Pennsylvania,36
+USA,1994,21-25,New Jersey,5
+USA,1994,21-25,Georgia,12
+USA,1994,26-30,California,44
+USA,1994,26-30,Texas,27
+USA,1994,26-30,Florida,46
+USA,1994,26-30,New York,30
+USA,1994,26-30,Illinois,19
+USA,1994,26-30,Pennsylvania,41
+USA,1994,26-30,New Jersey,32
+USA,1994,26-30,Georgia,29
+USA,1994,31-35,California,10
+USA,1994,31-35,Texas,19
+USA,1994,31-35,Florida,4
+USA,1994,31-35,New York,10
+USA,1994,31-35,Illinois,35
+USA,1994,31-35,Pennsylvania,23
+USA,1994,31-35,New Jersey,13
+USA,1994,31-35,Georgia,21
+USA,1994,36-40,California,23
+USA,1994,36-40,Texas,12
+USA,1994,36-40,Florida,9
+USA,1994,36-40,New York,3
+USA,1994,36-40,Illinois,2
+USA,1994,36-40,Pennsylvania,1
+USA,1994,36-40,New Jersey,4
+USA,1994,36-40,Georgia,6
+USA,1994,41-45,California,3
+USA,1994,41-45,Texas,3
+USA,1994,41-45,Florida,2
+USA,1994,41-45,New York,1
+USA,1994,41-45,Illinois,2
+USA,1994,41-45,Pennsylvania,2
+USA,1994,41-45,New Jersey,1
+USA,1994,41-45,Georgia,4
+USA,1995,15-20,California,10
+USA,1995,15-20,Texas,5
+USA,1995,15-20,Florida,5
+USA,1995,15-20,New York,16
+USA,1995,15-20,Pennsylvania,8
+USA,1995,15-20,New Jersey,18
+USA,1995,15-20,Georgia,3
+USA,1995,21-25,California,29
+USA,1995,21-25,Texas,6
+USA,1995,21-25,Florida,14
+USA,1995,21-25,New York,65
+USA,1995,21-25,Illinois,52
+USA,1995,21-25,Pennsylvania,4
+USA,1995,21-25,New Jersey,10
+USA,1995,21-25,Georgia,39
+USA,1995,26-30,California,26
+USA,1995,26-30,Texas,7
+USA,1995,26-30,Florida,56
+USA,1995,26-30,New York,4
+USA,1995,26-30,Illinois,64
+USA,1995,26-30,Pennsylvania,47
+USA,1995,26-30,New Jersey,77
+USA,1995,31-35,California,29
+USA,1995,31-35,Texas,37
+USA,1995,31-35,Florida,21
+USA,1995,31-35,New York,16
+USA,1995,31-35,Illinois,6
+USA,1995,31-35,Pennsylvania,39
+USA,1995,31-35,New Jersey,1
+USA,1995,31-35,Georgia,3
+USA,1995,36-40,California,15
+USA,1995,36-40,Texas,5
+USA,1995,36-40,Florida,6
+USA,1995,36-40,New York,1
+USA,1995,36-40,Illinois,10
+USA,1995,36-40,New Jersey,5
+USA,1995,36-40,Georgia,21
+USA,1995,41-45,California,3
+USA,1995,41-45,Texas,5
+USA,1995,41-45,New York,1
+USA,1995,41-45,Pennsylvania,2
+USA,1995,41-45,New Jersey,3
+USA,1995,41-45,Georgia,3
+USA,1996,15-20,California,7
+USA,1996,15-20,Texas,11
+USA,1996,15-20,Florida,1
+USA,1996,15-20,New York,1
+USA,1996,15-20,Illinois,4
+USA,1996,15-20,Pennsylvania,8
+USA,1996,15-20,New Jersey,22
+USA,1996,15-20,Georgia,13
+USA,1996,21-25,California,40
+USA,1996,21-25,Texas,16
+USA,1996,21-25,Florida,24
+USA,1996,21-25,New York,25
+USA,1996,21-25,Illinois,38
+USA,1996,21-25,Pennsylvania,23
+USA,1996,21-25,New Jersey,21
+USA,1996,21-25,Georgia,18
+USA,1996,26-30,California,35
+USA,1996,26-30,Texas,32
+USA,1996,26-30,Florida,35
+USA,1996,26-30,New York,4
+USA,1996,26-30,Illinois,19
+USA,1996,26-30,Pennsylvania,16
+USA,1996,26-30,New Jersey,65
+USA,1996,26-30,Georgia,43
+USA,1996,31-35,California,30
+USA,1996,31-35,Texas,13
+USA,1996,31-35,Florida,1
+USA,1996,31-35,New York,8
+USA,1996,31-35,Illinois,13
+USA,1996,31-35,Pennsylvania,27
+USA,1996,31-35,New Jersey,5
+USA,1996,31-35,Georgia,61
+USA,1996,36-40,California,5
+USA,1996,36-40,Texas,13
+USA,1996,36-40,New York,3
+USA,1996,36-40,Illinois,8
+USA,1996,36-40,Pennsylvania,3
+USA,1996,36-40,New Jersey,9
+USA,1996,36-40,Georgia,26
+USA,1996,41-45,California,5
+USA,1996,41-45,Texas,2
+USA,1996,41-45,Florida,1
+USA,1996,41-45,New York,1
+USA,1996,41-45,Illinois,3
+USA,1996,41-45,Pennsylvania,2
+USA,1996,41-45,New Jersey,1
+USA,1996,41-45,Georgia,2
+USA,1997,15-20,California,8
+USA,1997,15-20,Texas,15
+USA,1997,15-20,Florida,4
+USA,1997,15-20,New York,6
+USA,1997,15-20,Pennsylvania,25
+USA,1997,15-20,New Jersey,8
+USA,1997,15-20,Georgia,1
+USA,1997,21-25,California,5
+USA,1997,21-25,Texas,28
+USA,1997,21-25,Florida,10
+USA,1997,21-25,New York,32
+USA,1997,21-25,Illinois,46
+USA,1997,21-25,Pennsylvania,34
+USA,1997,21-25,New Jersey,48
+USA,1997,21-25,Georgia,23
+USA,1997,26-30,California,33
+USA,1997,26-30,Texas,23
+USA,1997,26-30,Florida,20
+USA,1997,26-30,New York,33
+USA,1997,26-30,Illinois,67
+USA,1997,26-30,Pennsylvania,11
+USA,1997,26-30,New Jersey,22
+USA,1997,26-30,Georgia,52
+USA,1997,31-35,California,19
+USA,1997,31-35,Texas,17
+USA,1997,31-35,Florida,32
+USA,1997,31-35,New York,6
+USA,1997,31-35,Illinois,44
+USA,1997,31-35,Pennsylvania,35
+USA,1997,31-35,New Jersey,10
+USA,1997,31-35,Georgia,9
+USA,1997,36-40,California,3
+USA,1997,36-40,Texas,9
+USA,1997,36-40,Florida,4
+USA,1997,36-40,New York,8
+USA,1997,36-40,Illinois,4
+USA,1997,36-40,Pennsylvania,15
+USA,1997,36-40,New Jersey,15
+USA,1997,36-40,Georgia,4
+USA,1997,41-45,California,6
+USA,1997,41-45,Texas,1
+USA,1997,41-45,Florida,4
+USA,1997,41-45,New York,3
+USA,1997,41-45,Pennsylvania,1
+USA,1997,41-45,New Jersey,2
+USA,1997,41-45,Georgia,1
+USA,1998,15-20,California,3
+USA,1998,15-20,Texas,5
+USA,1998,15-20,Florida,9
+USA,1998,15-20,New York,3
+USA,1998,15-20,Illinois,22
+USA,1998,15-20,Pennsylvania,14
+USA,1998,15-20,New Jersey,5
+USA,1998,15-20,Georgia,7
+USA,1998,21-25,California,8
+USA,1998,21-25,Texas,63
+USA,1998,21-25,Florida,30
+USA,1998,21-25,New York,3
+USA,1998,21-25,Illinois,36
+USA,1998,21-25,Pennsylvania,21
+USA,1998,21-25,New Jersey,33
+USA,1998,21-25,Georgia,38
+USA,1998,26-30,California,31
+USA,1998,26-30,Texas,6
+USA,1998,26-30,Florida,46
+USA,1998,26-30,New York,31
+USA,1998,26-30,Illinois,23
+USA,1998,26-30,Pennsylvania,20
+USA,1998,26-30,New Jersey,86
+USA,1998,26-30,Georgia,30
+USA,1998,31-35,California,13
+USA,1998,31-35,Texas,7
+USA,1998,31-35,Florida,8
+USA,1998,31-35,New York,48
+USA,1998,31-35,Illinois,12
+USA,1998,31-35,Pennsylvania,41
+USA,1998,31-35,New Jersey,23
+USA,1998,31-35,Georgia,15
+USA,1998,36-40,California,3
+USA,1998,36-40,Texas,2
+USA,1998,36-40,Florida,4
+USA,1998,36-40,New York,16
+USA,1998,36-40,Illinois,9
+USA,1998,36-40,Pennsylvania,2
+USA,1998,36-40,New Jersey,21
+USA,1998,36-40,Georgia,4
+USA,1998,41-45,California,3
+USA,1998,41-45,Texas,3
+USA,1998,41-45,Florida,1
+USA,1998,41-45,New York,1
+USA,1998,41-45,Illinois,1
+USA,1998,41-45,Pennsylvania,3
+USA,1998,41-45,New Jersey,5
+USA,1998,41-45,Georgia,2
+USA,1999,15-20,California,9
+USA,1999,15-20,Texas,17
+USA,1999,15-20,Florida,9
+USA,1999,15-20,New York,11
+USA,1999,15-20,Illinois,2
+USA,1999,15-20,Pennsylvania,10
+USA,1999,15-20,New Jersey,1
+USA,1999,15-20,Georgia,5
+USA,1999,21-25,California,60
+USA,1999,21-25,Texas,15
+USA,1999,21-25,Florida,34
+USA,1999,21-25,New York,28
+USA,1999,21-25,Illinois,12
+USA,1999,21-25,Pennsylvania,70
+USA,1999,21-25,New Jersey,26
+USA,1999,21-25,Georgia,11
+USA,1999,26-30,California,8
+USA,1999,26-30,Texas,26
+USA,1999,26-30,Florida,24
+USA,1999,26-30,New York,10
+USA,1999,26-30,Illinois,30
+USA,1999,26-30,Pennsylvania,4
+USA,1999,26-30,New Jersey,101
+USA,1999,26-30,Georgia,62
+USA,1999,31-35,California,49
+USA,1999,31-35,Texas,19
+USA,1999,31-35,Florida,19
+USA,1999,31-35,New York,40
+USA,1999,31-35,Illinois,11
+USA,1999,31-35,Pennsylvania,11
+USA,1999,31-35,New Jersey,17
+USA,1999,31-35,Georgia,7
+USA,1999,36-40,California,4
+USA,1999,36-40,Texas,21
+USA,1999,36-40,Florida,3
+USA,1999,36-40,New York,12
+USA,1999,36-40,Illinois,5
+USA,1999,36-40,Pennsylvania,2
+USA,1999,36-40,New Jersey,23
+USA,1999,36-40,Georgia,3
+USA,1999,41-45,Texas,3
+USA,1999,41-45,Florida,2
+USA,1999,41-45,New York,3
+USA,1999,41-45,Illinois,1
+USA,1999,41-45,Pennsylvania,2
+USA,1999,41-45,New Jersey,6
+USA,1999,41-45,Georgia,3
+USA,2000,15-20,California,6
+USA,2000,15-20,Florida,9
+USA,2000,15-20,New York,2
+USA,2000,15-20,Illinois,10
+USA,2000,15-20,Pennsylvania,6
+USA,2000,15-20,New Jersey,9
+USA,2000,15-20,Georgia,19
+USA,2000,21-25,California,22
+USA,2000,21-25,Texas,10
+USA,2000,21-25,Florida,59
+USA,2000,21-25,New York,83
+USA,2000,21-25,Illinois,6
+USA,2000,21-25,Pennsylvania,27
+USA,2000,21-25,New Jersey,1
+USA,2000,21-25,Georgia,31
+USA,2000,26-30,California,20
+USA,2000,26-30,Texas,38
+USA,2000,26-30,Florida,28
+USA,2000,26-30,New York,49
+USA,2000,26-30,Illinois,114
+USA,2000,26-30,Pennsylvania,14
+USA,2000,26-30,New Jersey,10
+USA,2000,26-30,Georgia,42
+USA,2000,31-35,California,9
+USA,2000,31-35,Texas,13
+USA,2000,31-35,Florida,27
+USA,2000,31-35,New York,17
+USA,2000,31-35,Illinois,31
+USA,2000,31-35,Pennsylvania,43
+USA,2000,31-35,New Jersey,18
+USA,2000,31-35,Georgia,7
+USA,2000,36-40,California,10
+USA,2000,36-40,Texas,5
+USA,2000,36-40,Florida,19
+USA,2000,36-40,New York,1
+USA,2000,36-40,Illinois,6
+USA,2000,36-40,Pennsylvania,19
+USA,2000,36-40,New Jersey,7
+USA,2000,36-40,Georgia,5
+USA,2000,41-45,California,6
+USA,2000,41-45,Florida,3
+USA,2000,41-45,New York,1
+USA,2000,41-45,Illinois,1
+USA,2000,41-45,Pennsylvania,5
+USA,2000,41-45,New Jersey,2
+USA,2000,41-45,Georgia,1
+USA,2001,15-20,California,8
+USA,2001,15-20,Texas,9
+USA,2001,15-20,Florida,11
+USA,2001,15-20,New York,7
+USA,2001,15-20,Illinois,2
+USA,2001,15-20,Pennsylvania,9
+USA,2001,15-20,New Jersey,13
+USA,2001,15-20,Georgia,8
+USA,2001,21-25,California,59
+USA,2001,21-25,Texas,50
+USA,2001,21-25,Florida,23
+USA,2001,21-25,New York,40
+USA,2001,21-25,Illinois,9
+USA,2001,21-25,Pennsylvania,17
+USA,2001,21-25,New Jersey,39
+USA,2001,21-25,Georgia,28
+USA,2001,26-30,California,9
+USA,2001,26-30,Texas,60
+USA,2001,26-30,Florida,30
+USA,2001,26-30,New York,23
+USA,2001,26-30,Illinois,3
+USA,2001,26-30,Pennsylvania,31
+USA,2001,26-30,New Jersey,66
+USA,2001,26-30,Georgia,50
+USA,2001,31-35,California,7
+USA,2001,31-35,Texas,9
+USA,2001,31-35,Florida,26
+USA,2001,31-35,New York,31
+USA,2001,31-35,Illinois,21
+USA,2001,31-35,Pennsylvania,30
+USA,2001,31-35,New Jersey,7
+USA,2001,31-35,Georgia,29
+USA,2001,36-40,California,15
+USA,2001,36-40,Texas,7
+USA,2001,36-40,Florida,3
+USA,2001,36-40,New York,9
+USA,2001,36-40,Illinois,4
+USA,2001,36-40,Pennsylvania,10
+USA,2001,36-40,New Jersey,22
+USA,2001,36-40,Georgia,4
+USA,2001,41-45,Texas,7
+USA,2001,41-45,Florida,2
+USA,2001,41-45,New York,5
+USA,2001,41-45,Illinois,1
+USA,2001,41-45,Pennsylvania,1
+USA,2001,41-45,New Jersey,5
+USA,2001,41-45,Georgia,1
+USA,2002,15-20,California,6
+USA,2002,15-20,Texas,2
+USA,2002,15-20,Florida,11
+USA,2002,15-20,New York,9
+USA,2002,15-20,Illinois,2
+USA,2002,15-20,Pennsylvania,5
+USA,2002,15-20,New Jersey,6
+USA,2002,15-20,Georgia,31
+USA,2002,21-25,California,16
+USA,2002,21-25,Texas,14
+USA,2002,21-25,Florida,31
+USA,2002,21-25,New York,28
+USA,2002,21-25,Illinois,12
+USA,2002,21-25,Pennsylvania,33
+USA,2002,21-25,New Jersey,55
+USA,2002,21-25,Georgia,43
+USA,2002,26-30,California,8
+USA,2002,26-30,Texas,11
+USA,2002,26-30,Florida,59
+USA,2002,26-30,New York,27
+USA,2002,26-30,Illinois,47
+USA,2002,26-30,Pennsylvania,17
+USA,2002,26-30,New Jersey,52
+USA,2002,26-30,Georgia,54
+USA,2002,31-35,California,21
+USA,2002,31-35,Texas,15
+USA,2002,31-35,Florida,24
+USA,2002,31-35,New York,10
+USA,2002,31-35,Illinois,43
+USA,2002,31-35,Pennsylvania,16
+USA,2002,31-35,New Jersey,56
+USA,2002,31-35,Georgia,4
+USA,2002,36-40,California,9
+USA,2002,36-40,Texas,15
+USA,2002,36-40,Florida,9
+USA,2002,36-40,New York,2
+USA,2002,36-40,Illinois,6
+USA,2002,36-40,Pennsylvania,9
+USA,2002,36-40,New Jersey,15
+USA,2002,36-40,Georgia,10
+USA,2002,41-45,California,1
+USA,2002,41-45,Texas,3
+USA,2002,41-45,Florida,6
+USA,2002,41-45,New York,3
+USA,2002,41-45,Illinois,2
+USA,2002,41-45,Pennsylvania,3
+USA,2002,41-45,New Jersey,4
+USA,2002,41-45,Georgia,1
+USA,2003,15-20,Texas,4
+USA,2003,15-20,Florida,12
+USA,2003,15-20,New York,14
+USA,2003,15-20,Illinois,6
+USA,2003,15-20,Pennsylvania,17
+USA,2003,15-20,New Jersey,2
+USA,2003,15-20,Georgia,20
+USA,2003,21-25,California,23
+USA,2003,21-25,Texas,41
+USA,2003,21-25,Florida,60
+USA,2003,21-25,New York,11
+USA,2003,21-25,Illinois,21
+USA,2003,21-25,Pennsylvania,59
+USA,2003,21-25,New Jersey,34
+USA,2003,21-25,Georgia,31
+USA,2003,26-30,California,20
+USA,2003,26-30,Texas,40
+USA,2003,26-30,Florida,47
+USA,2003,26-30,New York,35
+USA,2003,26-30,Illinois,63
+USA,2003,26-30,Pennsylvania,80
+USA,2003,26-30,New Jersey,26
+USA,2003,26-30,Georgia,19
+USA,2003,31-35,California,8
+USA,2003,31-35,Texas,18
+USA,2003,31-35,Florida,21
+USA,2003,31-35,New York,48
+USA,2003,31-35,Illinois,24
+USA,2003,31-35,Pennsylvania,13
+USA,2003,31-35,New Jersey,17
+USA,2003,31-35,Georgia,18
+USA,2003,36-40,California,14
+USA,2003,36-40,Texas,13
+USA,2003,36-40,Florida,13
+USA,2003,36-40,New York,10
+USA,2003,36-40,Illinois,2
+USA,2003,36-40,Pennsylvania,5
+USA,2003,36-40,New Jersey,15
+USA,2003,36-40,Georgia,5
+USA,2003,41-45,California,3
+USA,2003,41-45,Texas,1
+USA,2003,41-45,Florida,3
+USA,2003,41-45,New York,1
+USA,2003,41-45,Illinois,1
+USA,2003,41-45,Pennsylvania,1
+USA,2003,41-45,New Jersey,5
+USA,2003,41-45,Georgia,4
+USA,2004,15-20,California,10
+USA,2004,15-20,Texas,9
+USA,2004,15-20,Florida,11
+USA,2004,15-20,New York,5
+USA,2004,15-20,Illinois,3
+USA,2004,15-20,Pennsylvania,23
+USA,2004,15-20,New Jersey,12
+USA,2004,15-20,Georgia,1
+USA,2004,21-25,California,4
+USA,2004,21-25,Texas,9
+USA,2004,21-25,Florida,30
+USA,2004,21-25,New York,29
+USA,2004,21-25,Illinois,45
+USA,2004,21-25,Pennsylvania,55
+USA,2004,21-25,New Jersey,86
+USA,2004,21-25,Georgia,12
+USA,2004,26-30,California,34
+USA,2004,26-30,Texas,20
+USA,2004,26-30,Florida,9
+USA,2004,26-30,New York,87
+USA,2004,26-30,Illinois,4
+USA,2004,26-30,Pennsylvania,57
+USA,2004,26-30,New Jersey,31
+USA,2004,26-30,Georgia,88
+USA,2004,31-35,California,7
+USA,2004,31-35,Texas,18
+USA,2004,31-35,Florida,35
+USA,2004,31-35,New York,9
+USA,2004,31-35,Illinois,28
+USA,2004,31-35,Pennsylvania,21
+USA,2004,31-35,New Jersey,34
+USA,2004,31-35,Georgia,40
+USA,2004,36-40,California,6
+USA,2004,36-40,Texas,6
+USA,2004,36-40,Florida,10
+USA,2004,36-40,New York,14
+USA,2004,36-40,Illinois,10
+USA,2004,36-40,Pennsylvania,13
+USA,2004,36-40,New Jersey,11
+USA,2004,36-40,Georgia,5
+USA,2004,41-45,California,1
+USA,2004,41-45,Texas,2
+USA,2004,41-45,Florida,6
+USA,2004,41-45,Illinois,11
+USA,2004,41-45,New Jersey,3
+USA,2005,15-20,California,10
+USA,2005,15-20,Texas,7
+USA,2005,15-20,Florida,21
+USA,2005,15-20,New York,10
+USA,2005,15-20,Illinois,16
+USA,2005,15-20,Pennsylvania,3
+USA,2005,15-20,New Jersey,4
+USA,2005,15-20,Georgia,7
+USA,2005,21-25,California,32
+USA,2005,21-25,Texas,27
+USA,2005,21-25,Florida,18
+USA,2005,21-25,New York,13
+USA,2005,21-25,Illinois,43
+USA,2005,21-25,Pennsylvania,51
+USA,2005,21-25,New Jersey,18
+USA,2005,21-25,Georgia,72
+USA,2005,26-30,California,74
+USA,2005,26-30,Texas,54
+USA,2005,26-30,Florida,48
+USA,2005,26-30,New York,25
+USA,2005,26-30,Illinois,22
+USA,2005,26-30,Pennsylvania,30
+USA,2005,26-30,New Jersey,25
+USA,2005,26-30,Georgia,21
+USA,2005,31-35,California,17
+USA,2005,31-35,Texas,21
+USA,2005,31-35,Florida,13
+USA,2005,31-35,New York,23
+USA,2005,31-35,Illinois,27
+USA,2005,31-35,Pennsylvania,41
+USA,2005,31-35,New Jersey,17
+USA,2005,31-35,Georgia,9
+USA,2005,36-40,California,16
+USA,2005,36-40,Texas,7
+USA,2005,36-40,Florida,14
+USA,2005,36-40,New York,7
+USA,2005,36-40,Illinois,4
+USA,2005,36-40,Pennsylvania,7
+USA,2005,36-40,New Jersey,6
+USA,2005,36-40,Georgia,8
+USA,2005,41-45,California,1
+USA,2005,41-45,Texas,1
+USA,2005,41-45,Florida,5
+USA,2005,41-45,New York,8
+USA,2005,41-45,Illinois,4
+USA,2005,41-45,New Jersey,1
+USA,2006,15-20,California,8
+USA,2006,15-20,Texas,25
+USA,2006,15-20,Florida,2
+USA,2006,15-20,Illinois,4
+USA,2006,15-20,Pennsylvania,17
+USA,2006,15-20,New Jersey,7
+USA,2006,15-20,Georgia,9
+USA,2006,21-25,California,13
+USA,2006,21-25,Texas,60
+USA,2006,21-25,Florida,54
+USA,2006,21-25,New York,9
+USA,2006,21-25,Illinois,33
+USA,2006,21-25,Pennsylvania,22
+USA,2006,21-25,New Jersey,20
+USA,2006,21-25,Georgia,33
+USA,2006,26-30,California,23
+USA,2006,26-30,Texas,53
+USA,2006,26-30,Florida,32
+USA,2006,26-30,New York,40
+USA,2006,26-30,Illinois,3
+USA,2006,26-30,Pennsylvania,92
+USA,2006,26-30,New Jersey,39
+USA,2006,26-30,Georgia,31
+USA,2006,31-35,California,4
+USA,2006,31-35,Texas,31
+USA,2006,31-35,Florida,58
+USA,2006,31-35,New York,15
+USA,2006,31-35,Illinois,41
+USA,2006,31-35,Pennsylvania,2
+USA,2006,31-35,New Jersey,19
+USA,2006,31-35,Georgia,32
+USA,2006,36-40,California,4
+USA,2006,36-40,Texas,10
+USA,2006,36-40,Florida,5
+USA,2006,36-40,New York,13
+USA,2006,36-40,Illinois,6
+USA,2006,36-40,Pennsylvania,13
+USA,2006,36-40,New Jersey,14
+USA,2006,36-40,Georgia,6
+USA,2006,41-45,California,3
+USA,2006,41-45,Texas,1
+USA,2006,41-45,New York,5
+USA,2006,41-45,Illinois,9
+USA,2006,41-45,Pennsylvania,2
+USA,2006,41-45,Georgia,2
+USA,2007,15-20,California,6
+USA,2007,15-20,Texas,6
+USA,2007,15-20,Florida,26
+USA,2007,15-20,New York,5
+USA,2007,15-20,Illinois,6
+USA,2007,15-20,Pennsylvania,6
+USA,2007,15-20,New Jersey,8
+USA,2007,15-20,Georgia,10
+USA,2007,21-25,California,33
+USA,2007,21-25,Texas,34
+USA,2007,21-25,Florida,88
+USA,2007,21-25,New York,12
+USA,2007,21-25,Illinois,42
+USA,2007,21-25,Pennsylvania,16
+USA,2007,21-25,New Jersey,14
+USA,2007,21-25,Georgia,58
+USA,2007,26-30,California,59
+USA,2007,26-30,Texas,27
+USA,2007,26-30,Florida,87
+USA,2007,26-30,New York,9
+USA,2007,26-30,Illinois,24
+USA,2007,26-30,Pennsylvania,22
+USA,2007,26-30,New Jersey,70
+USA,2007,26-30,Georgia,39
+USA,2007,31-35,California,55
+USA,2007,31-35,Texas,30
+USA,2007,31-35,Florida,9
+USA,2007,31-35,New York,16
+USA,2007,31-35,Illinois,22
+USA,2007,31-35,Pennsylvania,9
+USA,2007,31-35,New Jersey,12
+USA,2007,31-35,Georgia,39
+USA,2007,36-40,California,7
+USA,2007,36-40,Texas,2
+USA,2007,36-40,Florida,7
+USA,2007,36-40,New York,12
+USA,2007,36-40,Illinois,12
+USA,2007,36-40,Pennsylvania,5
+USA,2007,36-40,New Jersey,6
+USA,2007,36-40,Georgia,27
+USA,2007,41-45,California,3
+USA,2007,41-45,Texas,8
+USA,2007,41-45,Florida,2
+USA,2007,41-45,New York,1
+USA,2007,41-45,Illinois,1
+USA,2007,41-45,Pennsylvania,3
+USA,2007,41-45,Georgia,3
+USA,2008,15-20,California,12
+USA,2008,15-20,Texas,12
+USA,2008,15-20,Florida,15
+USA,2008,15-20,New York,2
+USA,2008,15-20,Illinois,9
+USA,2008,15-20,Pennsylvania,17
+USA,2008,15-20,New Jersey,4
+USA,2008,15-20,Georgia,6
+USA,2008,21-25,California,44
+USA,2008,21-25,Texas,30
+USA,2008,21-25,Florida,62
+USA,2008,21-25,New York,3
+USA,2008,21-25,Illinois,22
+USA,2008,21-25,Pennsylvania,69
+USA,2008,21-25,New Jersey,15
+USA,2008,21-25,Georgia,43
+USA,2008,26-30,California,50
+USA,2008,26-30,Texas,9
+USA,2008,26-30,Florida,40
+USA,2008,26-30,New York,84
+USA,2008,26-30,Illinois,18
+USA,2008,26-30,Pennsylvania,6
+USA,2008,26-30,New Jersey,92
+USA,2008,26-30,Georgia,68
+USA,2008,31-35,California,15
+USA,2008,31-35,Texas,2
+USA,2008,31-35,Florida,24
+USA,2008,31-35,New York,14
+USA,2008,31-35,Illinois,49
+USA,2008,31-35,Pennsylvania,6
+USA,2008,31-35,New Jersey,58
+USA,2008,31-35,Georgia,18
+USA,2008,36-40,California,5
+USA,2008,36-40,Texas,1
+USA,2008,36-40,Florida,13
+USA,2008,36-40,New York,16
+USA,2008,36-40,Illinois,4
+USA,2008,36-40,Pennsylvania,26
+USA,2008,36-40,New Jersey,8
+USA,2008,36-40,Georgia,1
+USA,2008,41-45,California,2
+USA,2008,41-45,Texas,2
+USA,2008,41-45,Florida,6
+USA,2008,41-45,New York,5
+USA,2008,41-45,Illinois,2
+USA,2008,41-45,Pennsylvania,4
+USA,2008,41-45,New Jersey,1
+USA,2008,41-45,Georgia,2
+USA,2009,15-20,California,20
+USA,2009,15-20,Texas,1
+USA,2009,15-20,Florida,5
+USA,2009,15-20,New York,4
+USA,2009,15-20,Illinois,11
+USA,2009,15-20,Pennsylvania,14
+USA,2009,15-20,New Jersey,13
+USA,2009,15-20,Georgia,8
+USA,2009,21-25,California,33
+USA,2009,21-25,Texas,62
+USA,2009,21-25,Florida,57
+USA,2009,21-25,New York,17
+USA,2009,21-25,Illinois,16
+USA,2009,21-25,Pennsylvania,16
+USA,2009,21-25,New Jersey,42
+USA,2009,21-25,Georgia,40
+USA,2009,26-30,California,32
+USA,2009,26-30,Texas,18
+USA,2009,26-30,Florida,55
+USA,2009,26-30,New York,61
+USA,2009,26-30,Illinois,110
+USA,2009,26-30,Pennsylvania,25
+USA,2009,26-30,New Jersey,26
+USA,2009,26-30,Georgia,7
+USA,2009,31-35,California,52
+USA,2009,31-35,Texas,66
+USA,2009,31-35,Florida,33
+USA,2009,31-35,New York,10
+USA,2009,31-35,Illinois,10
+USA,2009,31-35,Pennsylvania,4
+USA,2009,31-35,New Jersey,12
+USA,2009,31-35,Georgia,26
+USA,2009,36-40,California,10
+USA,2009,36-40,Texas,2
+USA,2009,36-40,Florida,1
+USA,2009,36-40,New York,5
+USA,2009,36-40,Illinois,3
+USA,2009,36-40,Pennsylvania,16
+USA,2009,36-40,New Jersey,11
+USA,2009,36-40,Georgia,39
+USA,2009,41-45,California,5
+USA,2009,41-45,Texas,3
+USA,2009,41-45,Florida,2
+USA,2009,41-45,New York,1
+USA,2009,41-45,Illinois,4
+USA,2009,41-45,Pennsylvania,4
+USA,2009,41-45,New Jersey,2
+USA,2009,41-45,Georgia,3
+USA,2010,15-20,California,17
+USA,2010,15-20,Florida,23
+USA,2010,15-20,New York,29
+USA,2010,15-20,Illinois,2
+USA,2010,15-20,Pennsylvania,14
+USA,2010,15-20,New Jersey,3
+USA,2010,15-20,Georgia,4
+USA,2010,21-25,California,20
+USA,2010,21-25,Texas,42
+USA,2010,21-25,Florida,66
+USA,2010,21-25,New York,53
+USA,2010,21-25,Illinois,33
+USA,2010,21-25,Pennsylvania,5
+USA,2010,21-25,New Jersey,22
+USA,2010,21-25,Georgia,20
+USA,2010,26-30,California,45
+USA,2010,26-30,Texas,31
+USA,2010,26-30,Florida,23
+USA,2010,26-30,New York,83
+USA,2010,26-30,Illinois,23
+USA,2010,26-30,Pennsylvania,8
+USA,2010,26-30,New Jersey,22
+USA,2010,26-30,Georgia,83
+USA,2010,31-35,California,48
+USA,2010,31-35,Texas,29
+USA,2010,31-35,Florida,9
+USA,2010,31-35,New York,12
+USA,2010,31-35,Illinois,7
+USA,2010,31-35,Pennsylvania,35
+USA,2010,31-35,New Jersey,9
+USA,2010,31-35,Georgia,59
+USA,2010,36-40,California,2
+USA,2010,36-40,Texas,23
+USA,2010,36-40,Florida,1
+USA,2010,36-40,New York,22
+USA,2010,36-40,Illinois,2
+USA,2010,36-40,Pennsylvania,8
+USA,2010,36-40,New Jersey,5
+USA,2010,36-40,Georgia,15
+USA,2010,41-45,California,2
+USA,2010,41-45,Texas,2
+USA,2010,41-45,Florida,9
+USA,2010,41-45,New York,4
+USA,2010,41-45,Illinois,4
+USA,2010,41-45,Pennsylvania,1
+USA,2010,41-45,New Jersey,2
+USA,2010,41-45,Georgia,1
+USA,2011,15-20,California,14
+USA,2011,15-20,Texas,20
+USA,2011,15-20,Florida,3
+USA,2011,15-20,New York,27
+USA,2011,15-20,Illinois,3
+USA,2011,15-20,Pennsylvania,3
+USA,2011,15-20,New Jersey,11
+USA,2011,15-20,Georgia,10
+USA,2011,21-25,California,45
+USA,2011,21-25,Texas,53
+USA,2011,21-25,Florida,16
+USA,2011,21-25,New York,89
+USA,2011,21-25,Illinois,31
+USA,2011,21-25,Pennsylvania,43
+USA,2011,21-25,New Jersey,6
+USA,2011,21-25,Georgia,14
+USA,2011,26-30,California,23
+USA,2011,26-30,Texas,19
+USA,2011,26-30,Florida,87
+USA,2011,26-30,New York,63
+USA,2011,26-30,Illinois,42
+USA,2011,26-30,Pennsylvania,52
+USA,2011,26-30,New Jersey,12
+USA,2011,26-30,Georgia,46
+USA,2011,31-35,California,17
+USA,2011,31-35,Texas,55
+USA,2011,31-35,Florida,17
+USA,2011,31-35,New York,36
+USA,2011,31-35,Illinois,4
+USA,2011,31-35,Pennsylvania,8
+USA,2011,31-35,New Jersey,31
+USA,2011,31-35,Georgia,18
+USA,2011,36-40,California,19
+USA,2011,36-40,Texas,8
+USA,2011,36-40,Florida,11
+USA,2011,36-40,New York,19
+USA,2011,36-40,Illinois,9
+USA,2011,36-40,Pennsylvania,5
+USA,2011,36-40,New Jersey,5
+USA,2011,36-40,Georgia,17
+USA,2011,41-45,California,4
+USA,2011,41-45,Texas,7
+USA,2011,41-45,Florida,3
+USA,2011,41-45,New York,1
+USA,2011,41-45,Pennsylvania,4
+USA,2011,41-45,Georgia,5
+USA,2012,15-20,California,5
+USA,2012,15-20,Texas,13
+USA,2012,15-20,Florida,10
+USA,2012,15-20,New York,6
+USA,2012,15-20,Illinois,9
+USA,2012,15-20,Pennsylvania,13
+USA,2012,15-20,New Jersey,28
+USA,2012,15-20,Georgia,2
+USA,2012,21-25,California,24
+USA,2012,21-25,Texas,17
+USA,2012,21-25,Florida,52
+USA,2012,21-25,New York,72
+USA,2012,21-25,Illinois,17
+USA,2012,21-25,Pennsylvania,39
+USA,2012,21-25,New Jersey,29
+USA,2012,21-25,Georgia,33
+USA,2012,26-30,California,21
+USA,2012,26-30,Texas,9
+USA,2012,26-30,Florida,99
+USA,2012,26-30,New York,78
+USA,2012,26-30,Illinois,35
+USA,2012,26-30,Pennsylvania,16
+USA,2012,26-30,New Jersey,33
+USA,2012,26-30,Georgia,54
+USA,2012,31-35,California,17
+USA,2012,31-35,Texas,47
+USA,2012,31-35,Florida,7
+USA,2012,31-35,New York,29
+USA,2012,31-35,Illinois,11
+USA,2012,31-35,Pennsylvania,57
+USA,2012,31-35,New Jersey,10
+USA,2012,31-35,Georgia,24
+USA,2012,36-40,California,6
+USA,2012,36-40,Texas,6
+USA,2012,36-40,Florida,5
+USA,2012,36-40,New York,2
+USA,2012,36-40,Illinois,18
+USA,2012,36-40,Pennsylvania,15
+USA,2012,36-40,New Jersey,6
+USA,2012,36-40,Georgia,24
+USA,2012,41-45,California,2
+USA,2012,41-45,Texas,4
+USA,2012,41-45,Florida,3
+USA,2012,41-45,New York,4
+USA,2012,41-45,Illinois,2
+USA,2012,41-45,Pennsylvania,5
+USA,2012,41-45,New Jersey,3
+USA,2012,41-45,Georgia,3
+USA,2013,15-20,California,13
+USA,2013,15-20,Texas,4
+USA,2013,15-20,Florida,12
+USA,2013,15-20,New York,15
+USA,2013,15-20,Illinois,12
+USA,2013,15-20,Pennsylvania,16
+USA,2013,15-20,New Jersey,8
+USA,2013,15-20,Georgia,9
+USA,2013,21-25,California,55
+USA,2013,21-25,Texas,33
+USA,2013,21-25,Florida,64
+USA,2013,21-25,New York,31
+USA,2013,21-25,Illinois,11
+USA,2013,21-25,Pennsylvania,96
+USA,2013,21-25,New Jersey,20
+USA,2013,21-25,Georgia,8
+USA,2013,26-30,California,73
+USA,2013,26-30,Texas,65
+USA,2013,26-30,Florida,54
+USA,2013,26-30,New York,11
+USA,2013,26-30,Illinois,8
+USA,2013,26-30,Pennsylvania,60
+USA,2013,26-30,New Jersey,21
+USA,2013,26-30,Georgia,97
+USA,2013,31-35,California,5
+USA,2013,31-35,Texas,21
+USA,2013,31-35,Florida,32
+USA,2013,31-35,New York,25
+USA,2013,31-35,Illinois,20
+USA,2013,31-35,Pennsylvania,38
+USA,2013,31-35,New Jersey,23
+USA,2013,31-35,Georgia,35
+USA,2013,36-40,California,1
+USA,2013,36-40,Texas,5
+USA,2013,36-40,Florida,2
+USA,2013,36-40,New York,23
+USA,2013,36-40,Illinois,11
+USA,2013,36-40,Pennsylvania,18
+USA,2013,36-40,New Jersey,14
+USA,2013,36-40,Georgia,10
+USA,2013,41-45,Texas,6
+USA,2013,41-45,Florida,3
+USA,2013,41-45,New York,2
+USA,2013,41-45,Illinois,5
+USA,2013,41-45,Pennsylvania,8
+USA,2013,41-45,New Jersey,1
+USA,2013,41-45,Georgia,4
+USA,2014,15-20,California,6
+USA,2014,15-20,Texas,28
+USA,2014,15-20,Florida,11
+USA,2014,15-20,New York,6
+USA,2014,15-20,Illinois,3
+USA,2014,15-20,Pennsylvania,17
+USA,2014,15-20,New Jersey,14
+USA,2014,15-20,Georgia,13
+USA,2014,21-25,California,57
+USA,2014,21-25,Texas,12
+USA,2014,21-25,Florida,46
+USA,2014,21-25,New York,63
+USA,2014,21-25,Illinois,21
+USA,2014,21-25,Pennsylvania,27
+USA,2014,21-25,New Jersey,41
+USA,2014,21-25,Georgia,31
+USA,2014,26-30,California,63
+USA,2014,26-30,Texas,43
+USA,2014,26-30,Florida,16
+USA,2014,26-30,New York,87
+USA,2014,26-30,Illinois,25
+USA,2014,26-30,Pennsylvania,107
+USA,2014,26-30,New Jersey,46
+USA,2014,26-30,Georgia,11
+USA,2014,31-35,California,27
+USA,2014,31-35,Texas,31
+USA,2014,31-35,Florida,31
+USA,2014,31-35,New York,26
+USA,2014,31-35,Illinois,35
+USA,2014,31-35,Pennsylvania,30
+USA,2014,31-35,New Jersey,30
+USA,2014,31-35,Georgia,14
+USA,2014,36-40,California,7
+USA,2014,36-40,Texas,7
+USA,2014,36-40,Florida,18
+USA,2014,36-40,New York,7
+USA,2014,36-40,Illinois,29
+USA,2014,36-40,Pennsylvania,2
+USA,2014,36-40,New Jersey,11
+USA,2014,36-40,Georgia,11
+USA,2014,41-45,California,6
+USA,2014,41-45,Texas,2
+USA,2014,41-45,Florida,2
+USA,2014,41-45,New York,7
+USA,2014,41-45,New Jersey,5
+USA,2014,41-45,Georgia,4
+USA,2015,15-20,California,24
+USA,2015,15-20,Texas,7
+USA,2015,15-20,Florida,3
+USA,2015,15-20,New York,13
+USA,2015,15-20,Illinois,9
+USA,2015,15-20,Pennsylvania,20
+USA,2015,15-20,New Jersey,9
+USA,2015,15-20,Georgia,10
+USA,2015,21-25,California,3
+USA,2015,21-25,Texas,25
+USA,2015,21-25,Florida,105
+USA,2015,21-25,New York,47
+USA,2015,21-25,Illinois,44
+USA,2015,21-25,Pennsylvania,31
+USA,2015,21-25,New Jersey,27
+USA,2015,21-25,Georgia,51
+USA,2015,26-30,California,143
+USA,2015,26-30,Texas,33
+USA,2015,26-30,Florida,27
+USA,2015,26-30,New York,33
+USA,2015,26-30,Illinois,18
+USA,2015,26-30,Pennsylvania,20
+USA,2015,26-30,New Jersey,24
+USA,2015,26-30,Georgia,90
+USA,2015,31-35,California,14
+USA,2015,31-35,Texas,21
+USA,2015,31-35,Florida,54
+USA,2015,31-35,New York,11
+USA,2015,31-35,Illinois,52
+USA,2015,31-35,Pennsylvania,23
+USA,2015,31-35,New Jersey,6
+USA,2015,31-35,Georgia,16
+USA,2015,36-40,California,11
+USA,2015,36-40,Texas,2
+USA,2015,36-40,Florida,12
+USA,2015,36-40,New York,4
+USA,2015,36-40,Illinois,16
+USA,2015,36-40,Pennsylvania,13
+USA,2015,36-40,New Jersey,22
+USA,2015,36-40,Georgia,10
+USA,2015,41-45,California,5
+USA,2015,41-45,Texas,3
+USA,2015,41-45,Florida,4
+USA,2015,41-45,New York,3
+USA,2015,41-45,Illinois,4
+USA,2015,41-45,Pennsylvania,4
+USA,2015,41-45,New Jersey,1
+USA,2015,41-45,Georgia,2
+USA,2016,15-20,California,16
+USA,2016,15-20,Texas,6
+USA,2016,15-20,Florida,15
+USA,2016,15-20,New York,6
+USA,2016,15-20,Illinois,6
+USA,2016,15-20,Pennsylvania,19
+USA,2016,15-20,New Jersey,11
+USA,2016,15-20,Georgia,8
+USA,2016,21-25,California,38
+USA,2016,21-25,Texas,18
+USA,2016,21-25,Florida,78
+USA,2016,21-25,New York,40
+USA,2016,21-25,Illinois,31
+USA,2016,21-25,Pennsylvania,25
+USA,2016,21-25,New Jersey,80
+USA,2016,21-25,Georgia,27
+USA,2016,26-30,California,83
+USA,2016,26-30,Texas,43
+USA,2016,26-30,Florida,72
+USA,2016,26-30,New York,17
+USA,2016,26-30,Illinois,27
+USA,2016,26-30,Pennsylvania,25
+USA,2016,26-30,New Jersey,27
+USA,2016,26-30,Georgia,67
+USA,2016,31-35,California,41
+USA,2016,31-35,Texas,41
+USA,2016,31-35,Florida,3
+USA,2016,31-35,New York,24
+USA,2016,31-35,Illinois,56
+USA,2016,31-35,Pennsylvania,37
+USA,2016,31-35,New Jersey,8
+USA,2016,31-35,Georgia,24
+USA,2016,36-40,California,3
+USA,2016,36-40,Texas,11
+USA,2016,36-40,Florida,6
+USA,2016,36-40,New York,26
+USA,2016,36-40,Illinois,10
+USA,2016,36-40,Pennsylvania,19
+USA,2016,36-40,New Jersey,8
+USA,2016,36-40,Georgia,2
+USA,2016,41-45,California,3
+USA,2016,41-45,Texas,4
+USA,2016,41-45,Florida,9
+USA,2016,41-45,New York,4
+USA,2016,41-45,Illinois,5
+USA,2016,41-45,Pennsylvania,3
+USA,2016,41-45,Georgia,3
+USA,2017,15-20,California,20
+USA,2017,15-20,Texas,8
+USA,2017,15-20,Florida,11
+USA,2017,15-20,New York,9
+USA,2017,15-20,Illinois,5
+USA,2017,15-20,Pennsylvania,8
+USA,2017,15-20,New Jersey,16
+USA,2017,15-20,Georgia,25
+USA,2017,21-25,California,9
+USA,2017,21-25,Texas,40
+USA,2017,21-25,Florida,21
+USA,2017,21-25,New York,13
+USA,2017,21-25,Illinois,43
+USA,2017,21-25,Pennsylvania,54
+USA,2017,21-25,New Jersey,18
+USA,2017,21-25,Georgia,103
+USA,2017,26-30,California,110
+USA,2017,26-30,Texas,103
+USA,2017,26-30,Florida,25
+USA,2017,26-30,New York,22
+USA,2017,26-30,Illinois,7
+USA,2017,26-30,Pennsylvania,23
+USA,2017,26-30,New Jersey,42
+USA,2017,26-30,Georgia,52
+USA,2017,31-35,California,43
+USA,2017,31-35,Texas,7
+USA,2017,31-35,Florida,8
+USA,2017,31-35,New York,19
+USA,2017,31-35,Illinois,52
+USA,2017,31-35,Pennsylvania,10
+USA,2017,31-35,New Jersey,19
+USA,2017,31-35,Georgia,70
+USA,2017,36-40,California,12
+USA,2017,36-40,Texas,7
+USA,2017,36-40,Florida,3
+USA,2017,36-40,New York,41
+USA,2017,36-40,Illinois,10
+USA,2017,36-40,Pennsylvania,10
+USA,2017,36-40,New Jersey,7
+USA,2017,36-40,Georgia,11
+USA,2017,41-45,California,4
+USA,2017,41-45,Texas,1
+USA,2017,41-45,Florida,6
+USA,2017,41-45,New York,10
+USA,2017,41-45,Pennsylvania,1
+USA,2017,41-45,New Jersey,1
+USA,2017,41-45,Georgia,5
+USA,2018,15-20,California,4
+USA,2018,15-20,Texas,18
+USA,2018,15-20,Florida,18
+USA,2018,15-20,New York,5
+USA,2018,15-20,Illinois,11
+USA,2018,15-20,Pennsylvania,14
+USA,2018,15-20,New Jersey,13
+USA,2018,15-20,Georgia,7
+USA,2018,21-25,California,24
+USA,2018,21-25,Texas,35
+USA,2018,21-25,Florida,74
+USA,2018,21-25,New York,37
+USA,2018,21-25,Illinois,47
+USA,2018,21-25,Pennsylvania,50
+USA,2018,21-25,New Jersey,61
+USA,2018,21-25,Georgia,13
+USA,2018,26-30,California,30
+USA,2018,26-30,Texas,102
+USA,2018,26-30,Florida,80
+USA,2018,26-30,New York,37
+USA,2018,26-30,Illinois,25
+USA,2018,26-30,Pennsylvania,94
+USA,2018,26-30,New Jersey,51
+USA,2018,26-30,Georgia,16
+USA,2018,31-35,California,12
+USA,2018,31-35,Texas,38
+USA,2018,31-35,Florida,21
+USA,2018,31-35,New York,17
+USA,2018,31-35,Illinois,37
+USA,2018,31-35,Pennsylvania,34
+USA,2018,31-35,New Jersey,39
+USA,2018,31-35,Georgia,9
+USA,2018,36-40,California,9
+USA,2018,36-40,Texas,11
+USA,2018,36-40,Florida,6
+USA,2018,36-40,New York,13
+USA,2018,36-40,Illinois,17
+USA,2018,36-40,Pennsylvania,12
+USA,2018,36-40,New Jersey,8
+USA,2018,36-40,Georgia,18
+USA,2018,41-45,California,7
+USA,2018,41-45,Texas,2
+USA,2018,41-45,Florida,3
+USA,2018,41-45,New York,8
+USA,2018,41-45,Illinois,1
+USA,2018,41-45,Pennsylvania,3
+USA,2018,41-45,New Jersey,2
+USA,2018,41-45,Georgia,4
+USA,2019,15-20,California,19
+USA,2019,15-20,Texas,3
+USA,2019,15-20,Florida,22
+USA,2019,15-20,New York,10
+USA,2019,15-20,Illinois,14
+USA,2019,15-20,Pennsylvania,5
+USA,2019,15-20,New Jersey,12
+USA,2019,15-20,Georgia,17
+USA,2019,21-25,California,26
+USA,2019,21-25,Texas,11
+USA,2019,21-25,Florida,70
+USA,2019,21-25,New York,28
+USA,2019,21-25,Illinois,16
+USA,2019,21-25,Pennsylvania,120
+USA,2019,21-25,New Jersey,19
+USA,2019,21-25,Georgia,37
+USA,2019,26-30,California,24
+USA,2019,26-30,Texas,27
+USA,2019,26-30,Florida,19
+USA,2019,26-30,New York,88
+USA,2019,26-30,Illinois,126
+USA,2019,26-30,Pennsylvania,19
+USA,2019,26-30,New Jersey,16
+USA,2019,26-30,Georgia,51
+USA,2019,31-35,California,14
+USA,2019,31-35,Texas,40
+USA,2019,31-35,Florida,35
+USA,2019,31-35,New York,65
+USA,2019,31-35,Illinois,7
+USA,2019,31-35,Pennsylvania,47
+USA,2019,31-35,New Jersey,18
+USA,2019,31-35,Georgia,19
+USA,2019,36-40,California,16
+USA,2019,36-40,Texas,8
+USA,2019,36-40,Florida,22
+USA,2019,36-40,New York,10
+USA,2019,36-40,Illinois,1
+USA,2019,36-40,Pennsylvania,24
+USA,2019,36-40,New Jersey,6
+USA,2019,36-40,Georgia,2
+USA,2019,41-45,California,3
+USA,2019,41-45,Texas,1
+USA,2019,41-45,Florida,3
+USA,2019,41-45,New York,3
+USA,2019,41-45,Illinois,1
+USA,2019,41-45,Pennsylvania,6
+USA,2019,41-45,New Jersey,5
+USA,2019,41-45,Georgia,7
+USA,2020,15-20,California,6
+USA,2020,15-20,Texas,4
+USA,2020,15-20,Florida,14
+USA,2020,15-20,New York,9
+USA,2020,15-20,Illinois,16
+USA,2020,15-20,Pennsylvania,27
+USA,2020,15-20,New Jersey,13
+USA,2020,15-20,Georgia,17
+USA,2020,21-25,California,44
+USA,2020,21-25,Texas,58
+USA,2020,21-25,Florida,53
+USA,2020,21-25,New York,26
+USA,2020,21-25,Illinois,14
+USA,2020,21-25,Pennsylvania,39
+USA,2020,21-25,New Jersey,55
+USA,2020,21-25,Georgia,58
+USA,2020,26-30,California,60
+USA,2020,26-30,Texas,51
+USA,2020,26-30,Florida,11
+USA,2020,26-30,New York,23
+USA,2020,26-30,Illinois,194
+USA,2020,26-30,Pennsylvania,22
+USA,2020,26-30,New Jersey,36
+USA,2020,26-30,Georgia,39
+USA,2020,31-35,California,20
+USA,2020,31-35,Texas,16
+USA,2020,31-35,Florida,30
+USA,2020,31-35,New York,47
+USA,2020,31-35,Illinois,12
+USA,2020,31-35,Pennsylvania,16
+USA,2020,31-35,New Jersey,22
+USA,2020,31-35,Georgia,54
+USA,2020,36-40,California,37
+USA,2020,36-40,Texas,7
+USA,2020,36-40,New York,6
+USA,2020,36-40,Illinois,3
+USA,2020,36-40,Pennsylvania,17
+USA,2020,36-40,New Jersey,16
+USA,2020,36-40,Georgia,16
+USA,2020,41-45,California,10
+USA,2020,41-45,Texas,4
+USA,2020,41-45,Florida,1
+USA,2020,41-45,New York,5
+USA,2020,41-45,Illinois,2
+USA,2020,41-45,Pennsylvania,4
+USA,2020,41-45,New Jersey,6
+USA,2020,41-45,Georgia,2
+USA,2021,15-20,California,5
+USA,2021,15-20,Texas,17
+USA,2021,15-20,Florida,16
+USA,2021,15-20,New York,13
+USA,2021,15-20,Illinois,9
+USA,2021,15-20,Pennsylvania,14
+USA,2021,15-20,New Jersey,6
+USA,2021,15-20,Georgia,16
+USA,2021,21-25,California,66
+USA,2021,21-25,Texas,17
+USA,2021,21-25,Florida,99
+USA,2021,21-25,New York,9
+USA,2021,21-25,Illinois,65
+USA,2021,21-25,Pennsylvania,33
+USA,2021,21-25,New Jersey,15
+USA,2021,21-25,Georgia,38
+USA,2021,26-30,California,67
+USA,2021,26-30,Texas,27
+USA,2021,26-30,Florida,61
+USA,2021,26-30,New York,40
+USA,2021,26-30,Illinois,42
+USA,2021,26-30,Pennsylvania,39
+USA,2021,26-30,New Jersey,42
+USA,2021,26-30,Georgia,78
+USA,2021,31-35,California,30
+USA,2021,31-35,Texas,39
+USA,2021,31-35,Florida,48
+USA,2021,31-35,New York,10
+USA,2021,31-35,Illinois,84
+USA,2021,31-35,Pennsylvania,18
+USA,2021,31-35,New Jersey,30
+USA,2021,31-35,Georgia,4
+USA,2021,36-40,California,6
+USA,2021,36-40,Texas,19
+USA,2021,36-40,Florida,10
+USA,2021,36-40,New York,10
+USA,2021,36-40,Illinois,20
+USA,2021,36-40,Pennsylvania,18
+USA,2021,36-40,New Jersey,6
+USA,2021,36-40,Georgia,7
+USA,2021,41-45,California,1
+USA,2021,41-45,Texas,1
+USA,2021,41-45,Florida,1
+USA,2021,41-45,New York,3
+USA,2021,41-45,Illinois,10
+USA,2021,41-45,Pennsylvania,4
+USA,2021,41-45,New Jersey,1
+USA,2021,41-45,Georgia,11
+USA,2022,15-20,California,27
+USA,2022,15-20,Texas,9
+USA,2022,15-20,Florida,1
+USA,2022,15-20,New York,12
+USA,2022,15-20,Illinois,19
+USA,2022,15-20,Pennsylvania,9
+USA,2022,15-20,New Jersey,14
+USA,2022,15-20,Georgia,8
+USA,2022,21-25,California,32
+USA,2022,21-25,Texas,59
+USA,2022,21-25,Florida,101
+USA,2022,21-25,New York,13
+USA,2022,21-25,Illinois,14
+USA,2022,21-25,Pennsylvania,9
+USA,2022,21-25,New Jersey,40
+USA,2022,21-25,Georgia,51
+USA,2022,26-30,California,104
+USA,2022,26-30,Texas,26
+USA,2022,26-30,Florida,89
+USA,2022,26-30,New York,26
+USA,2022,26-30,Illinois,7
+USA,2022,26-30,Pennsylvania,19
+USA,2022,26-30,New Jersey,86
+USA,2022,26-30,Georgia,43
+USA,2022,31-35,California,14
+USA,2022,31-35,Texas,17
+USA,2022,31-35,Florida,43
+USA,2022,31-35,New York,24
+USA,2022,31-35,Illinois,20
+USA,2022,31-35,Pennsylvania,101
+USA,2022,31-35,New Jersey,17
+USA,2022,31-35,Georgia,22
+USA,2022,36-40,California,7
+USA,2022,36-40,Texas,19
+USA,2022,36-40,Florida,17
+USA,2022,36-40,New York,19
+USA,2022,36-40,Illinois,14
+USA,2022,36-40,Pennsylvania,17
+USA,2022,36-40,New Jersey,11
+USA,2022,36-40,Georgia,3
+USA,2022,41-45,Texas,8
+USA,2022,41-45,Florida,1
+USA,2022,41-45,New York,3
+USA,2022,41-45,Illinois,1
+USA,2022,41-45,Pennsylvania,5
+USA,2022,41-45,New Jersey,6
+USA,2022,41-45,Georgia,7
+USA,2023,15-20,California,9
+USA,2023,15-20,Texas,10
+USA,2023,15-20,Florida,7
+USA,2023,15-20,New York,6
+USA,2023,15-20,Illinois,5
+USA,2023,15-20,Pennsylvania,9
+USA,2023,15-20,New Jersey,12
+USA,2023,15-20,Georgia,43
+USA,2023,21-25,California,36
+USA,2023,21-25,Texas,51
+USA,2023,21-25,Florida,22
+USA,2023,21-25,New York,44
+USA,2023,21-25,Illinois,66
+USA,2023,21-25,Pennsylvania,19
+USA,2023,21-25,New Jersey,37
+USA,2023,21-25,Georgia,61
+USA,2023,26-30,California,67
+USA,2023,26-30,Texas,55
+USA,2023,26-30,Florida,38
+USA,2023,26-30,Illinois,34
+USA,2023,26-30,Pennsylvania,46
+USA,2023,26-30,New Jersey,147
+USA,2023,26-30,Georgia,51
+USA,2023,31-35,California,4
+USA,2023,31-35,Texas,32
+USA,2023,31-35,Florida,20
+USA,2023,31-35,New York,19
+USA,2023,31-35,Illinois,31
+USA,2023,31-35,Pennsylvania,28
+USA,2023,31-35,New Jersey,52
+USA,2023,31-35,Georgia,39
+USA,2023,36-40,California,2
+USA,2023,36-40,Texas,21
+USA,2023,36-40,Florida,30
+USA,2023,36-40,New York,7
+USA,2023,36-40,Illinois,8
+USA,2023,36-40,Pennsylvania,10
+USA,2023,36-40,New Jersey,4
+USA,2023,36-40,Georgia,27
+USA,2023,41-45,California,2
+USA,2023,41-45,Texas,4
+USA,2023,41-45,Florida,1
+USA,2023,41-45,New York,2
+USA,2023,41-45,Illinois,11
+USA,2023,41-45,Pennsylvania,1
+USA,2023,41-45,New Jersey,8
+USA,2023,41-45,Georgia,4
+USA,2024,15-20,California,12
+USA,2024,15-20,Texas,7
+USA,2024,15-20,Florida,13
+USA,2024,15-20,New York,9
+USA,2024,15-20,Illinois,14
+USA,2024,15-20,Pennsylvania,21
+USA,2024,15-20,New Jersey,17
+USA,2024,15-20,Georgia,2
+USA,2024,21-25,California,60
+USA,2024,21-25,Texas,41
+USA,2024,21-25,Florida,66
+USA,2024,21-25,New York,25
+USA,2024,21-25,Illinois,46
+USA,2024,21-25,Pennsylvania,44
+USA,2024,21-25,New Jersey,22
+USA,2024,21-25,Georgia,34
+USA,2024,26-30,California,66
+USA,2024,26-30,Texas,21
+USA,2024,26-30,Florida,34
+USA,2024,26-30,New York,176
+USA,2024,26-30,Illinois,73
+USA,2024,26-30,Pennsylvania,18
+USA,2024,26-30,New Jersey,67
+USA,2024,26-30,Georgia,5
+USA,2024,31-35,California,33
+USA,2024,31-35,Texas,12
+USA,2024,31-35,Florida,24
+USA,2024,31-35,New York,40
+USA,2024,31-35,Illinois,25
+USA,2024,31-35,Pennsylvania,75
+USA,2024,31-35,New Jersey,33
+USA,2024,31-35,Georgia,23
+USA,2024,36-40,California,9
+USA,2024,36-40,Texas,25
+USA,2024,36-40,Florida,8
+USA,2024,36-40,New York,39
+USA,2024,36-40,Illinois,12
+USA,2024,36-40,Pennsylvania,4
+USA,2024,36-40,New Jersey,14
+USA,2024,36-40,Georgia,2
+USA,2024,41-45,California,2
+USA,2024,41-45,Texas,8
+USA,2024,41-45,New York,4
+USA,2024,41-45,Illinois,2
+USA,2024,41-45,Pennsylvania,7
+USA,2024,41-45,New Jersey,5
+USA,2024,41-45,Georgia,4
+USA,2025,15-20,California,6
+USA,2025,15-20,Texas,5
+USA,2025,15-20,Florida,12
+USA,2025,15-20,New York,13
+USA,2025,15-20,Illinois,34
+USA,2025,15-20,Pennsylvania,20
+USA,2025,15-20,New Jersey,6
+USA,2025,15-20,Georgia,9
+USA,2025,21-25,California,42
+USA,2025,21-25,Texas,55
+USA,2025,21-25,Florida,52
+USA,2025,21-25,New York,47
+USA,2025,21-25,Illinois,59
+USA,2025,21-25,Pennsylvania,63
+USA,2025,21-25,New Jersey,23
+USA,2025,21-25,Georgia,32
+USA,2025,26-30,California,28
+USA,2025,26-30,Texas,37
+USA,2025,26-30,Florida,31
+USA,2025,26-30,New York,115
+USA,2025,26-30,Illinois,65
+USA,2025,26-30,Pennsylvania,21
+USA,2025,26-30,New Jersey,19
+USA,2025,26-30,Georgia,117
+USA,2025,31-35,California,20
+USA,2025,31-35,Texas,10
+USA,2025,31-35,Florida,39
+USA,2025,31-35,New York,39
+USA,2025,31-35,Illinois,15
+USA,2025,31-35,Pennsylvania,53
+USA,2025,31-35,New Jersey,53
+USA,2025,31-35,Georgia,18
+USA,2025,36-40,California,22
+USA,2025,36-40,Texas,9
+USA,2025,36-40,Florida,2
+USA,2025,36-40,New York,21
+USA,2025,36-40,Illinois,5
+USA,2025,36-40,Pennsylvania,14
+USA,2025,36-40,New Jersey,21
+USA,2025,36-40,Georgia,8
+USA,2025,41-45,California,12
+USA,2025,41-45,Texas,1
+USA,2025,41-45,Florida,1
+USA,2025,41-45,New York,11
+USA,2025,41-45,Illinois,1
+USA,2025,41-45,Pennsylvania,5
+USA,2025,41-45,New Jersey,3
+USA,2025,41-45,Georgia,2
